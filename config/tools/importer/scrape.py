@@ -185,6 +185,24 @@ def guess_tags(title: str) -> list:
     return sorted(list(tags))
 
 
+# A complete, self-consistent browser header set. Some publishers (taste.com.au
+# and other News Corp sites behind Akamai) answer 403 when a browser
+# User-Agent arrives without the headers a browser always sends.
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                  "AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
+              "image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "en-AU,en;q=0.9,en;q=0.8",
+    "Upgrade-Insecure-Requests": "1",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
+}
+
+
 def download_image(image_url: str, source_url: str, save_path: Path) -> bool:
     if not image_url:
         return False
@@ -194,9 +212,11 @@ def download_image(image_url: str, source_url: str, save_path: Path) -> bool:
     elif not image_url.startswith("http"):
         image_url = urljoin(source_url, image_url)
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                      "AppleWebKit/537.36 (KHTML, like Gecko) "
-                      "Chrome/120.0.0.0 Safari/537.36",
+        **BROWSER_HEADERS,
+        "Accept": "image/avif,image/webp,image/png,image/*,*/*;q=0.8",
+        "Sec-Fetch-Dest": "image",
+        "Sec-Fetch-Mode": "no-cors",
+        "Sec-Fetch-Site": "same-site",
         "Referer": source_url,
     }
     try:
@@ -452,12 +472,21 @@ def meta_image(html: str) -> str:
 
 
 def fetch_recipe(url: str) -> dict:
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                      "AppleWebKit/537.36 (KHTML, like Gecko) "
-                      "Chrome/120.0.0.0 Safari/537.36"
-    }
-    response = requests.get(url, headers=headers, timeout=30)
+    # A session keeps the cookies some sites set while redirecting a bot check.
+    session = requests.Session()
+    session.headers.update(BROWSER_HEADERS)
+    response = session.get(url, timeout=30)
+    if response.status_code in (401, 403):
+        raise RuntimeError(
+            f"{urlparse(url).netloc} refused the request (HTTP {response.status_code}); "
+            "the page may be blocked for automated access — open it in a browser "
+            "and check"
+        )
+    if response.status_code == 404:
+        raise RuntimeError(
+            f"{urlparse(url).netloc} returned 404 Not Found — the recipe page does "
+            "not exist; check the URL in a browser"
+        )
     response.raise_for_status()
     html = response.text
 
