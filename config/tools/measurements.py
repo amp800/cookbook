@@ -69,8 +69,8 @@ def normalize_text(text: str) -> str:
         if unit.startswith(("tsp", "teaspoon")):
             return f"{_fmt(amount * 5)} mL"
         # A bare cup is retained as requested; this represents the household UK cup.
-        return f"{match.group(1).strip()} cup" + ("s" if amount != 1 and unit.startswith("cup") else "")
-    text = re.sub(r"(?<![\w.])(\d+(?:\.\d+)?(?:\s+\d+/\d+)?|[½⅓⅔¼¾⅛⅜⅝⅞])\s*(cups?|tablespoons?|tbsp|teaspoons?|tsp)\b", volume, text, flags=re.I)
+        return f"{match.group(1).strip()} cup" + ("s" if amount > 1 and unit.startswith("cup") else "")
+    text = re.sub(r"(?<![\w.])(\d+\s+\d+/\d+|\d+/\d+|\d+(?:\.\d+)?|[½⅓⅔¼¾⅛⅜⅝⅞])\s*(cups?|tablespoons?|tbsp|teaspoons?|tsp)\b", volume, text, flags=re.I)
 
     def weight(match):
         amount = _fraction(match.group(1))
@@ -78,7 +78,7 @@ def normalize_text(text: str) -> str:
         if amount is None:
             return match.group(0)
         return f"{_fmt(amount * (453.592 if unit.startswith(('lb', 'pound')) else 28.3495))} g"
-    text = re.sub(r"(?<![\w.])(\d+(?:\.\d+)?(?:\s+\d+/\d+)?|[½⅓⅔¼¾⅛⅜⅝⅞])\s*(lbs?|pounds?|ounces?|oz)\b", weight, text, flags=re.I)
+    text = re.sub(r"(?<![\w.])(\d+\s+\d+/\d+|\d+/\d+|\d+(?:\.\d+)?|[½⅓⅔¼¾⅛⅜⅝⅞])\s*(lbs?|pounds?|ounces?|oz)\b", weight, text, flags=re.I)
     return _abbreviate_units(text)
 
 

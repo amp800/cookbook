@@ -57,8 +57,12 @@ def format_ingredients(ingredients) -> list:
 
 def format_instructions(instructions) -> list:
     items = _ensure_str_list(instructions)
+    steps: list = []
+    # Some sites return every step in one newline-separated string.
+    for item in items:
+        steps.extend(line for line in str(item).splitlines() if line.strip())
     cleaned = []
-    for step in items:
+    for step in steps:
         step = str(step).strip()
         if not step:
             continue
