@@ -475,24 +475,57 @@ def meta_image(html: str) -> str:
     return ""
 
 
+READER_PREFIX = "https://r.jina.ai/"
+
+
+def _fetch_bot_blocked_page(session, url: str) -> str:
+    """Read a page through a reader when the host refuses this network.
+
+    GitHub Actions runners use cloud addresses that some publishers
+    (taste.com.au, behind Akamai) answer with 403. The reader fetches from its
+    own network and returns the page HTML, which the normal extraction can use.
+    """
+    try:
+        response = session.get(
+            READER_PREFIX + url, headers={"X-Return-Format": "html"}, timeout=60
+        )
+        response.raise_for_status()
+        if "<html" in response.text[:2000].lower():
+            return response.text
+        print("Reader fallback returned no HTML", file=sys.stderr)
+    except Exception as e:
+        print(f"Reader fallback failed: {e}", file=sys.stderr)
+    return ""
+
+
 def fetch_recipe(url: str) -> dict:
     # A session keeps the cookies some sites set while redirecting a bot check.
     session = requests.Session()
     session.headers.update(BROWSER_HEADERS)
     response = session.get(url, timeout=30)
+    html = ""
     if response.status_code in (401, 403):
-        raise RuntimeError(
-            f"{urlparse(url).netloc} refused the request (HTTP {response.status_code}); "
-            "the page may be blocked for automated access — open it in a browser "
-            "and check"
-        )
-    if response.status_code == 404:
-        raise RuntimeError(
-            f"{urlparse(url).netloc} returned 404 Not Found — the recipe page does "
-            "not exist; check the URL in a browser"
-        )
-    response.raise_for_status()
-    html = response.text
+        html = _fetch_bot_blocked_page(session, url)
+        if html:
+            print(
+                f"{urlparse(url).netloc} refused this network "
+                f"(HTTP {response.status_code}); read the page through a reader instead",
+                file=sys.stderr,
+            )
+    if not html:
+        if response.status_code in (401, 403):
+            raise RuntimeError(
+                f"{urlparse(url).netloc} refused the request (HTTP {response.status_code}); "
+                "the page may be blocked for automated access — open it in a browser "
+                "and check"
+            )
+        if response.status_code == 404:
+            raise RuntimeError(
+                f"{urlparse(url).netloc} returned 404 Not Found — the recipe page does "
+                "not exist; check the URL in a browser"
+            )
+        response.raise_for_status()
+        html = response.text
 
     data: dict = {}
     scraper = None
