@@ -69,8 +69,13 @@ layout: default
           </div>
         {% endif %}
       </div>
-      {% if page.tags and page.tags.size > 0 %}
+      {% assign show_tags_row = page.untried %}
+      {% if page.tags and page.tags.size > 0 %}{% assign show_tags_row = true %}{% endif %}
+      {% if show_tags_row %}
       <div class="recipe-tags">
+        {% if page.untried %}
+          <span class="recipe-tag recipe-tag-untried">Untried</span>
+        {% endif %}
         {% for tag in page.tags %}
           <span class="recipe-tag">{{ tag }}</span>
         {% endfor %}
@@ -173,6 +178,7 @@ layout: default
   "total_time": {{ page.total_time | jsonify }},
   "image": {{ page.image | jsonify }},
   "tags": {{ page.tags | jsonify }},
+  "untried": {{ page.untried | jsonify }},
   "ingredients": {{ page.ingredients | jsonify }},
   "directions": {{ page.directions | jsonify }},
   "notes": {{ page.notes | jsonify }},
@@ -232,6 +238,14 @@ layout: default
             <label for="edit-tags">Tags <span class="editor-hint">comma or space separated</span></label>
             <input type="text" id="edit-tags" autocomplete="off" />
           </div>
+        </div>
+
+        <div class="editor-field">
+          <label class="editor-toggle" for="edit-untried">
+            <input type="checkbox" id="edit-untried" />
+            <span class="editor-toggle-track" aria-hidden="true"></span>
+            <span class="editor-toggle-text">Untried <span class="editor-hint">untick after you cook it</span></span>
+          </label>
         </div>
 
         <div class="editor-field">
@@ -475,6 +489,13 @@ layout: default
     background: #000;
     color: #fff;
     border-radius: 2px;
+  }
+
+  .recipe-tag-untried {
+    background: #E63946;
+    color: #fff;
+    border: 2px solid #000;
+    padding: 1px 8px;
   }
 
   .recipe-description,
@@ -783,6 +804,74 @@ layout: default
     letter-spacing: 0;
     font-size: 0.75rem;
     margin-left: 6px;
+  }
+
+  .editor-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    user-select: none;
+    width: fit-content;
+  }
+
+  .editor-toggle input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    pointer-events: none;
+  }
+
+  .editor-toggle-track {
+    position: relative;
+    width: 52px;
+    height: 30px;
+    flex-shrink: 0;
+    background: #fff;
+    border: 3px solid #000;
+    border-radius: 999px;
+    transition: background 0.15s, border-color 0.15s;
+  }
+
+  .editor-toggle-track::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #000;
+    transition: transform 0.15s, background 0.15s;
+  }
+
+  .editor-toggle input[type="checkbox"]:checked + .editor-toggle-track {
+    background: #E63946;
+    border-color: #E63946;
+  }
+
+  .editor-toggle input[type="checkbox"]:checked + .editor-toggle-track::after {
+    transform: translateX(22px);
+    background: #fff;
+  }
+
+  .editor-toggle input[type="checkbox"]:focus-visible + .editor-toggle-track {
+    outline: 3px solid #000;
+    outline-offset: 2px;
+  }
+
+  .editor-toggle-text {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #000;
   }
 
   .editor-field input,
@@ -1478,6 +1567,7 @@ function enterEditMode() {
   document.getElementById('edit-cook').value = data.cook_time || '';
   document.getElementById('edit-total').value = data.total_time || '';
   document.getElementById('edit-tags').value = normalizeTags(data.tags).join(', ');
+  document.getElementById('edit-untried').checked = !!data.untried;
   document.getElementById('edit-ingredients').value = Array.isArray(data.ingredients) ? data.ingredients.join('\n') : '';
   document.getElementById('edit-directions').value = Array.isArray(data.directions) ? data.directions.join('\n') : '';
   document.getElementById('edit-notes').value = Array.isArray(data.notes) ? data.notes.join('\n') : '';
@@ -1542,6 +1632,7 @@ function buildEditPayload() {
     cook_time: document.getElementById('edit-cook').value.trim(),
     total_time: document.getElementById('edit-total').value.trim(),
     tags: document.getElementById('edit-tags').value.split(/[\s,]+/).map(function (s) { return s.trim(); }).filter(function (s) { return s.length > 0; }),
+    untried: document.getElementById('edit-untried').checked,
     ingredients: linesFromTextarea('edit-ingredients'),
     directions: linesFromTextarea('edit-directions'),
     notes: linesFromTextarea('edit-notes')

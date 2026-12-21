@@ -6,6 +6,7 @@ structure:
 
     ---
     date_added: 2026-02-01
+    untried: true
     layout: recipe
     title: "One-Pot Salmon, Spinach and Lentil Salad"
     image: one-pot-salmon-bowl.jpg
@@ -53,6 +54,7 @@ SECTION = "# ---"
 # meta section (before ingredients) so they are never dropped.
 HEADER_KEYS = [
     "date_added",
+    "untried",
     "layout",
     "title",
     "image",

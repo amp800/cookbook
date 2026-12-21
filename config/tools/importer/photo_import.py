@@ -9,7 +9,7 @@ no credit card), asks it to read the recipe and return it as structured
 JSON, writes _recipes/<slug>.md, and renames the photo to match the slug.
 
 Usage:
-  python config/tools/importer/photo_import.py --image photo-import-123.jpg --tags "chicken quick"
+  python config/tools/importer/photo_import.py --image photo-import-123.jpg --tags "chicken quick" --untried true
 
 Requires the GEMINI_API_KEY env var (GitHub Actions secret).
 """
@@ -151,7 +151,9 @@ def main():
     parser = argparse.ArgumentParser(description="Import a recipe from a photo via Gemini vision")
     parser.add_argument("--image", required=True, help="photo filename inside recipe_images/")
     parser.add_argument("--tags", default="")
+    parser.add_argument("--untried", default="true", choices=("true", "false"))
     args = parser.parse_args()
+    untried = args.untried.lower() == "true"
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -215,6 +217,9 @@ def main():
         "directions": directions,
         "notes": notes,
     }
+    if untried:
+        fm["untried"] = True
+
     for key in ("description", "yield", "prep_time", "cook_time", "total_time"):
         value = str(data.get(key) or "").strip()
         if value:

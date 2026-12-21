@@ -9,7 +9,7 @@ Usage:
 The payload is a JSON object with the editable fields:
 
   title, description, yield, prep_time, cook_time, total_time,
-  tags (list), ingredients (list), directions (list)
+  untried (boolean), tags (list), ingredients (list), directions (list)
 
 Fields that are NOT user-editable (original_url, date_added, layout, the
 markdown body, and any unknown front matter keys) are preserved verbatim from
@@ -35,6 +35,7 @@ from time_utils import derive_times
 EDITABLE_KEYS = {
     "title", "description", "yield", "yields", "servings", "prep_time",
     "cook_time", "total_time", "image", "tags", "ingredients", "directions", "notes",
+    "untried",
 }
 
 
@@ -117,6 +118,10 @@ def build_front_matter(existing: dict, data: dict) -> dict:
     date_added = existing.get("date_added")
     if date_added:
         fm["date_added"] = date_added
+
+    untried = data.get("untried")
+    if untried is True or (isinstance(untried, str) and untried.strip().lower() == "true"):
+        fm["untried"] = True
 
     yield_value = str(data.get("yield") or "").strip()
     if not yield_value:

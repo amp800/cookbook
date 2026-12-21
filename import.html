@@ -72,6 +72,72 @@ permalink: /import/
     gap: 6px;
   }
 
+  .toggle-field {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    user-select: none;
+    width: fit-content;
+  }
+  .toggle-field input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+  }
+  .toggle-track {
+    position: relative;
+    width: 52px;
+    height: 30px;
+    flex-shrink: 0;
+    background: #fff;
+    border: 3px solid #000;
+    border-radius: 999px;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .toggle-track::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #000;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .toggle-field input:checked + .toggle-track {
+    background: #E63946;
+    border-color: #E63946;
+  }
+  .toggle-field input:checked + .toggle-track::after {
+    transform: translateX(22px);
+    background: #fff;
+  }
+  .toggle-field input:focus-visible + .toggle-track {
+    outline: 3px solid #000;
+    outline-offset: 2px;
+  }
+  .toggle-text {
+    font-family: 'Jost', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #000;
+  }
+  .toggle-text .hint {
+    font-weight: 400;
+    color: #888;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.75rem;
+    margin-left: 8px;
+  }
+
   label {
     font-family: 'Jost', sans-serif;
     font-size: 0.7rem;
@@ -321,6 +387,14 @@ permalink: /import/
           <input type="text" id="tags" name="tags" placeholder="quick weeknight" />
         </div>
 
+        <div class="field-group">
+          <label class="toggle-field" for="untried">
+            <input type="checkbox" id="untried" checked />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-text">Untried <span class="hint">mark this import as not cooked yet</span></span>
+          </label>
+        </div>
+
         <div class="submit-row">
           <button type="submit" class="import-btn" id="import-btn">Import Recipe</button>
           <span id="import-status"></span>
@@ -348,6 +422,14 @@ permalink: /import/
         <div class="field-group">
           <label for="photo-tags">Tags <span class="hint">space-separated</span></label>
           <input type="text" id="photo-tags" placeholder="quick weeknight" />
+        </div>
+
+        <div class="field-group">
+          <label class="toggle-field" for="photo-untried">
+            <input type="checkbox" id="photo-untried" checked />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-text">Untried <span class="hint">mark this import as not cooked yet</span></span>
+          </label>
         </div>
 
         <div class="submit-row">
@@ -414,6 +496,7 @@ async function importRecipe(e) {
   var inputs = {
     url:  document.getElementById('url').value.trim(),
     tags: document.getElementById('tags').value.trim(),
+    untried: document.getElementById('untried').checked ? 'true' : 'false',
   };
 
   try {
@@ -535,6 +618,7 @@ async function importPhoto(e) {
     await triggerWorkflow('photo-import.yml', {
       image: filename,
       tags: tagsInput.value.trim(),
+      untried: document.getElementById('photo-untried').checked ? 'true' : 'false',
     });
 
     status.textContent = '✓ Workflow started — Gemini reads the recipe from your photo, and it will appear in about 1–2 minutes.';
@@ -543,6 +627,7 @@ async function importPhoto(e) {
     photoInput.value = '';
     preview.hidden = true;
     name.textContent = '';
+    document.getElementById('photo-untried').checked = true;
   } catch (err) {
     status.textContent = '✗ ' + err.message;
     status.className = 'err';

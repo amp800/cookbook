@@ -19,6 +19,7 @@ layout: default
       <span class="sort-label">Sort:</span>
       <button class="sort-btn active" data-sort="date">Recently Added</button>
       <button class="sort-btn" data-sort="time">Quickest</button>
+      <button class="filter-btn" id="untried-filter" type="button" aria-pressed="false">Untried only</button>
     </div>
 
     <div class="recipe-grid">
@@ -50,13 +51,17 @@ layout: default
       <a href="{{ post.url | relative_url }}" class="recipe-card"
          data-search="{{ search_text | strip_html | strip_newlines | downcase | escape }}"
          data-date="{{ post.date_added | date: '%s' }}"
-         data-time="{{ post.total_time | default: post.cook_time | default: 9999 }}">
+         data-time="{{ post.total_time | default: post.cook_time | default: 9999 }}"
+         data-untried="{% if post.untried %}true{% else %}false{% endif %}">
         
         <div class="card-image-box">
           <div class="card-image" style="background-image: url('{{ site.baseurl }}/recipe_images/{{ post.image }}');"></div>
           {% unless post.image %}
             <div class="no-image-pattern">NO IMG</div>
           {% endunless %}
+          {% if post.untried %}
+            <span class="card-untried-badge">Untried</span>
+          {% endif %}
         </div>
 
         <div class="card-text">
@@ -188,12 +193,30 @@ layout: default
   }
 
   .card-image-box {
+    position: relative;
     height: 220px;
     width: 100%;
     border-bottom: 4px solid #000;
     background: #ddd;
     overflow: hidden;
     border-radius: 3px 3px 0 0;
+  }
+
+  .card-untried-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.6rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    background: #E63946;
+    color: #fff;
+    border: 2px solid #000;
+    border-radius: 3px;
   }
 
   .card-image {
@@ -354,7 +377,8 @@ layout: default
     margin-right: 4px;
   }
 
-  .sort-btn {
+  .sort-btn,
+  .filter-btn {
     font-family: 'Jost', sans-serif;
     font-size: 0.7rem;
     font-weight: 900;
@@ -369,12 +393,24 @@ layout: default
     transition: background 0.15s, color 0.15s, border-color 0.15s;
   }
 
+  .filter-btn {
+    margin-left: 12px;
+    border-color: #E63946;
+    color: #E63946;
+  }
+
   .sort-btn:hover {
     background: #000;
     color: #fff;
   }
 
-  .sort-btn.active {
+  .filter-btn:hover {
+    background: #E63946;
+    color: #fff;
+  }
+
+  .sort-btn.active,
+  .filter-btn.active {
     background: #E63946;
     border-color: #E63946;
     color: #fff;
@@ -398,12 +434,14 @@ layout: default
 </style>
 
 <script>
-// Search filter
+// Search and untried filter
 (function () {
   var input = document.getElementById('recipe-search');
   var clearBtn = document.getElementById('search-clear');
   var searchBar = input.closest('.search-bar');
   var grid = document.querySelector('.recipe-grid');
+  var untriedBtn = document.getElementById('untried-filter');
+  var untriedOnly = false;
 
   // Insert a no-results message element once
   var noResults = document.createElement('p');
@@ -417,10 +455,15 @@ layout: default
     var visible = 0;
     cards.forEach(function (card) {
       var searchableText = card.dataset.search || '';
-      var show = !query || searchableText.indexOf(query) !== -1;
+      var matchesSearch = !query || searchableText.indexOf(query) !== -1;
+      var matchesUntried = !untriedOnly || card.dataset.untried === 'true';
+      var show = matchesSearch && matchesUntried;
       card.style.display = show ? '' : 'none';
       if (show) visible++;
     });
+    noResults.textContent = (untriedOnly && !query)
+      ? 'No untried recipes — nice work!'
+      : 'No recipes match your search.';
     noResults.style.display = visible === 0 ? 'block' : 'none';
     searchBar.classList.toggle('has-value', query.length > 0);
   }
@@ -431,6 +474,14 @@ layout: default
     filterCards();
     input.focus();
   });
+  if (untriedBtn) {
+    untriedBtn.addEventListener('click', function () {
+      untriedOnly = !untriedOnly;
+      untriedBtn.classList.toggle('active', untriedOnly);
+      untriedBtn.setAttribute('aria-pressed', untriedOnly ? 'true' : 'false');
+      filterCards();
+    });
+  }
 })();
 
 // Sort bar

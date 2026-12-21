@@ -3,7 +3,8 @@ Standalone recipe scraper — called by GitHub Actions import-recipe workflow.
 Usage:
   python config/tools/importer/scrape.py \
     --url "https://..." \
-    --tags "chicken quick"
+    --tags "chicken quick" \
+    --untried true
 Writes _recipes/<slug>.md and recipe_images/<slug>.<ext> relative to the repo root.
 """
 import argparse
@@ -592,7 +593,7 @@ def fetch_recipe(url: str) -> dict:
 
 
 def build_markdown(data: dict, image_ref: str, user_tags: list,
-                   original_url: str) -> str:
+                   original_url: str, untried: bool = False) -> str:
     auto_tags = guess_tags(data.get("title"))
     all_tags = sorted(list(set(auto_tags + (user_tags or []))))
     from datetime import date
@@ -607,6 +608,8 @@ def build_markdown(data: dict, image_ref: str, user_tags: list,
         "ingredients": format_ingredients(data.get("ingredients")),
         "directions": format_instructions(data.get("instructions")),
     }
+    if untried:
+        fm["untried"] = True
     for key in ["description", "yield", "prep_time", "cook_time", "total_time"]:
         val = data.get(key)
         if val:
@@ -622,9 +625,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Scrape a recipe URL and write markdown")
     parser.add_argument("--url", required=True)
     parser.add_argument("--tags", default="")
+    parser.add_argument("--untried", default="true", choices=("true", "false"))
     args = parser.parse_args()
 
     user_tags = [t.strip() for t in args.tags.split() if t.strip()]
+    untried = args.untried.lower() == "true"
 
     print(f"Fetching recipe from {args.url}…")
     try:
@@ -663,7 +668,9 @@ def main() -> None:
                 image_save_path.unlink(missing_ok=True)
             print("Image download failed — recipe will have no image")
 
-    md_content = build_markdown(data, image_ref, user_tags, original_url=args.url)
+    md_content = build_markdown(
+        data, image_ref, user_tags, original_url=args.url, untried=untried
+    )
     recipes_dir = REPO_ROOT / "_recipes"
     recipes_dir.mkdir(parents=True, exist_ok=True)
     out_path = recipes_dir / filename
