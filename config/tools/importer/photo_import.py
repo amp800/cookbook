@@ -37,7 +37,7 @@ from recipe_frontmatter import render_recipe_markdown  # noqa: E402
 GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
-PROMPT = """You are a recipe digitization assistant. A photo of a printed cookbook or magazine recipe page is attached. Read the recipe carefully and return ONLY valid JSON with exactly these fields:
+PROMPT = """You are a recipe digitization assistant. A recipe document is attached: a photo of a printed cookbook or magazine page, or a PDF of a recipe web page or printed recipe. Read the recipe carefully and return ONLY valid JSON with exactly these fields:
 - "title": the recipe name (string)
 - "description": a short one-to-two sentence "what/why" description of the dish, written like a friendly cookbook intro (string)
 - "yield": how many servings it makes, e.g. "4 servings" (string; use null if not stated)
@@ -69,6 +69,7 @@ def mime_for(path: Path) -> str:
         ".jpeg": "image/jpeg",
         ".png": "image/png",
         ".webp": "image/webp",
+        ".pdf": "application/pdf",
     }.get(path.suffix.lower(), "image/jpeg")
 
 

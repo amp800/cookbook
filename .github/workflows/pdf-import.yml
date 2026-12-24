@@ -1,0 +1,63 @@
+name: Import Recipe from PDF
+
+on:
+  workflow_dispatch:
+    inputs:
+      pdf:
+        description: "PDF filename in recipe_images/ (already uploaded by the browser)"
+        required: true
+      tags:
+        description: "Space-separated tags (e.g. chicken quick)"
+        required: false
+        default: ""
+      untried:
+        description: "Mark recipe as untried"
+        type: boolean
+        default: true
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests pyyaml
+
+      - name: Import recipe from PDF
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python config/tools/importer/pdf_import.py \
+            --pdf "${{ inputs.pdf }}" \
+            --tags "${{ inputs.tags }}" \
+            --untried "${{ inputs.untried }}"
+
+      - name: Commit recipe
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Import recipe from PDF"
+          file_pattern: "_recipes/*.md recipe_images/*"
+          skip_dirty_check: "true"
+
+      # The PDF is only an input for Gemini. Remove it from the repo after
+      # the import, whether the import succeeded or failed.
+      - name: Remove temporary PDF
+        if: always()
+        run: |
+          git rm -f --ignore-unmatch "recipe_images/${{ inputs.pdf }}" >/dev/null 2>&1 || true
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name="cookbook-bot" \
+              -c user.email="actions@users.noreply.github.com" \
+              commit -m "Remove temporary PDF import"
+          git pull --rebase origin main || true
+          git push || true

@@ -368,7 +368,7 @@ permalink: /import/
       <div id="pat-status"></div>
       <p style="font-family:'Jost',sans-serif;font-size:0.75rem;color:#888;margin:12px 0 0;">
         Classic token needs <strong>repo</strong> + <strong>workflow</strong> scopes (or fine-grained
-        <em>Contents: read/write</em> + <em>Actions: write</em>) — photo import uploads the photo to the repo too.
+        <em>Contents: read/write</em> + <em>Actions: write</em>) — photo and PDF import upload the file to the repo too.
         <a href="https://github.com/settings/tokens" target="_blank">Create one here →</a>
       </p>
     </div>
@@ -404,16 +404,18 @@ permalink: /import/
 
     <!-- Import from photo -->
     <div class="import-section">
-      <h2>Import from Photo</h2>
-      <p class="import-section-intro">Snap a photo of a printed cookbook or magazine page — Gemini vision (free, no cost) reads the recipe straight off the page, and your photo becomes the recipe image.</p>
+      <h2>Import from Photo or PDF</h2>
+      <p class="import-section-intro">Snap a photo of a printed cookbook or magazine page, or print a recipe web page to PDF and choose it here — Gemini (free, no cost) reads the recipe from either. Your photo becomes the recipe image; a PDF is used only to read the recipe.</p>
       <form class="import-form" onsubmit="importPhoto(event)">
         <div class="field-group">
-          <label for="photo-input">Photo <span class="hint">take a live photo or pick from your library</span></label>
+          <label for="photo-input">Photo or PDF <span class="hint">take a live photo, pick from your library, or choose a PDF</span></label>
           <div class="photo-picker">
             <input type="file" id="photo-input" accept="image/*" style="display:none;" />
             <input type="file" id="photo-camera-input" accept="image/*" capture="environment" style="display:none;" />
+            <input type="file" id="pdf-input" accept="application/pdf,.pdf" style="display:none;" />
             <button type="button" class="photo-choose-btn" onclick="document.getElementById('photo-camera-input').click()">Take Photo</button>
             <button type="button" class="photo-choose-btn" onclick="document.getElementById('photo-input').click()">From Gallery</button>
+            <button type="button" class="photo-choose-btn" onclick="document.getElementById('pdf-input').click()">From PDF</button>
             <img id="photo-preview" class="photo-preview" alt="Recipe photo preview" hidden />
             <span class="photo-name" id="photo-name"></span>
           </div>
@@ -442,7 +444,8 @@ permalink: /import/
     <div class="workflow-note">
       Recipes are imported via 
       <a href="https://github.com/amp800/cookbook/actions/workflows/import-recipe.yml" target="_blank">URL import</a> or
-      <a href="https://github.com/amp800/cookbook/actions/workflows/photo-import.yml" target="_blank">photo import</a>
+      <a href="https://github.com/amp800/cookbook/actions/workflows/photo-import.yml" target="_blank">photo import</a>, or
+      <a href="https://github.com/amp800/cookbook/actions/workflows/pdf-import.yml" target="_blank">PDF import</a>
       GitHub Actions. You can monitor progress there. The page rebuilds automatically once the workflow commits the file.
     </div>
   </main>
@@ -517,23 +520,36 @@ var photoFile = null;
 
 // Photo picker preview — shared by the "Take Photo" (camera) and
 // "Choose from Library" (gallery) inputs on mobile.
+function isPdfFile(file) {
+  return !!file && (file.type === 'application/pdf' || /\.pdf$/i.test(file.name || ''));
+}
+
 function handlePhotoChosen(input) {
   var preview = document.getElementById('photo-preview');
   var name = document.getElementById('photo-name');
+  var btn = document.getElementById('photo-import-btn');
   photoFile = input.files && input.files[0];
   if (photoFile) {
     name.textContent = photoFile.name + ' (' + Math.round(photoFile.size / 1024) + ' KB)';
     if (preview.src) URL.revokeObjectURL(preview.src);
-    preview.src = URL.createObjectURL(photoFile);
-    preview.hidden = false;
+    if (isPdfFile(photoFile)) {
+      preview.removeAttribute('src');
+      preview.hidden = true;
+    } else {
+      preview.src = URL.createObjectURL(photoFile);
+      preview.hidden = false;
+    }
+    if (btn) btn.textContent = isPdfFile(photoFile) ? 'Import from PDF' : 'Import from Photo';
   } else {
     photoFile = null;
     preview.hidden = true;
     name.textContent = '';
+    if (btn) btn.textContent = 'Import from Photo';
   }
 }
 document.getElementById('photo-input').addEventListener('change', function () { handlePhotoChosen(this); });
 document.getElementById('photo-camera-input').addEventListener('change', function () { handlePhotoChosen(this); });
+document.getElementById('pdf-input').addEventListener('change', function () { handlePhotoChosen(this); });
 
 // Downscale the phone photo so the repo upload stays small and fast.
 function processPhoto(file) {
@@ -541,7 +557,7 @@ function processPhoto(file) {
 }
 
 // Upload the compressed photo to images/ via the GitHub Contents API.
-async function uploadPhoto(filename, blob) {
+async function uploadPhoto(filename, blob, message) {
   var token = getPAT();
   var content = await blobToBase64(blob);
   var resp = await fetch(
@@ -553,7 +569,7 @@ async function uploadPhoto(filename, blob) {
         'Accept': 'application/vnd.github.v3+json',
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ message: 'Upload photo for recipe import', content: content, branch: 'main' }),
+      body: JSON.stringify({ message: message || 'Upload photo for recipe import', content: content, branch: 'main' }),
     }
   );
   if (!resp.ok) {
@@ -596,37 +612,53 @@ async function importPhoto(e) {
   var preview = document.getElementById('photo-preview');
   var name = document.getElementById('photo-name');
   var photoInput = document.getElementById('photo-input');
+  var pdfInput = document.getElementById('pdf-input');
+  var pdf = isPdfFile(photoFile);
 
   if (!photoFile) {
-    status.textContent = 'Choose a photo first';
+    status.textContent = 'Choose a photo or PDF first';
     status.className = '';
     return;
   }
 
   btn.disabled = true;
-  status.textContent = 'Preparing photo…';
+  status.textContent = pdf ? 'Preparing PDF…' : 'Preparing photo…';
   status.className = '';
   var filename = null;
   try {
-    var blob = await processPhoto(photoFile);
-    filename = 'photo-import-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7) + '.jpg';
-
-    status.textContent = 'Uploading photo…';
-    await uploadPhoto(filename, blob);
-
-    status.textContent = 'Queuing workflow…';
-    await triggerWorkflow('photo-import.yml', {
-      image: filename,
-      tags: tagsInput.value.trim(),
-      untried: document.getElementById('photo-untried').checked ? 'true' : 'false',
-    });
-
-    status.textContent = '✓ Workflow started — Gemini reads the recipe from your photo, and it will appear in about 1–2 minutes.';
+    var tags = tagsInput.value.trim();
+    var untried = document.getElementById('photo-untried').checked ? 'true' : 'false';
+    if (pdf) {
+      filename = 'pdf-import-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7) + '.pdf';
+      status.textContent = 'Uploading PDF…';
+      await uploadPhoto(filename, photoFile, 'Upload PDF for recipe import');
+      status.textContent = 'Queuing workflow…';
+      await triggerWorkflow('pdf-import.yml', {
+        pdf: filename,
+        tags: tags,
+        untried: untried,
+      });
+      status.textContent = '✓ Workflow started — Gemini reads the recipe from your PDF, and it will appear in about 1–2 minutes.';
+    } else {
+      var blob = await processPhoto(photoFile);
+      filename = 'photo-import-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7) + '.jpg';
+      status.textContent = 'Uploading photo…';
+      await uploadPhoto(filename, blob);
+      status.textContent = 'Queuing workflow…';
+      await triggerWorkflow('photo-import.yml', {
+        image: filename,
+        tags: tags,
+        untried: untried,
+      });
+      status.textContent = '✓ Workflow started — Gemini reads the recipe from your photo, and it will appear in about 1–2 minutes.';
+    }
     status.className = 'ok';
     photoFile = null;
     photoInput.value = '';
+    pdfInput.value = '';
     preview.hidden = true;
     name.textContent = '';
+    btn.textContent = 'Import from Photo';
     document.getElementById('photo-untried').checked = true;
   } catch (err) {
     status.textContent = '✗ ' + err.message;
