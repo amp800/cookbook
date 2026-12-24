@@ -561,6 +561,140 @@ def _fetch_wayback_page(session, url: str) -> str:
     return ""
 
 
+def _fetch_reader_text(session, url: str) -> str:
+    """Read a page through the reader's text mode.
+
+    The reader renders the page in a browser that can pass some bot
+    challenges. Its HTML mode returns the challenge page for Cloudflare
+    sites, but its text mode returns the rendered page text.
+    """
+    for _ in range(2):
+        try:
+            response = session.get(
+                READER_PREFIX + url,
+                headers={"X-No-Cache": "true", "X-Return-Format": "text"},
+                timeout=90,
+            )
+            response.raise_for_status()
+            text = response.text
+            if text and not _looks_blocked(text) and "security verification" not in text.lower():
+                return text
+            print("Reader text fallback returned a bot challenge page", file=sys.stderr)
+        except Exception as e:
+            print(f"Reader text fallback failed: {e}", file=sys.stderr)
+    return ""
+
+
+TEXT_STOP_HEADINGS = {
+    "ingredients", "instructions", "directions", "method", "notes",
+    "equipment", "prep time", "cook time", "total time", "servings",
+}
+
+TEXT_JUNK_LINES = {
+    "print", "pin", "rate", "save", "go back", "email", "link",
+    "recipe image", "image", "smaller", "normal", "larger",
+    "jump to recipe", "skip to recipe", "jump to video",
+}
+
+
+def _text_recipe(text: str, url: str = "") -> dict:
+    """Extract a recipe from the reader's plain-text page output."""
+    lines = [clean_text(line) for line in (text or "").splitlines()]
+    lines = [line for line in lines if line]
+
+    def heading_index(name: str, start: int = 0) -> int:
+        for i in range(start, len(lines)):
+            if lines[i].lower().rstrip(":") == name:
+                return i
+        return -1
+
+    ing_idx = heading_index("ingredients")
+    if ing_idx < 0:
+        return {}
+    instr_idx = -1
+    for name in ("instructions", "directions", "method"):
+        instr_idx = heading_index(name, ing_idx + 1)
+        if instr_idx >= 0:
+            break
+    if instr_idx < 0:
+        return {}
+
+    ingredients: list = []
+    for line in lines[ing_idx + 1:instr_idx]:
+        low = line.lower().rstrip(":")
+        if low in TEXT_STOP_HEADINGS:
+            break
+        if low in TEXT_JUNK_LINES or low.startswith(("go back", "smaller", "jump to")):
+            continue
+        ingredients.append(line)
+
+    instructions: list = []
+    for line in lines[instr_idx + 1:]:
+        low = line.lower().rstrip(":")
+        if low in ("ingredients", "instructions", "directions", "method", "notes", "equipment"):
+            break
+        if low.startswith(("information from your device", "do not sell or share", "privacy policy", "terms of content use", "subscribe to newsletter")):
+            break
+        instructions.append(line)
+
+    if not ingredients or not instructions:
+        return {}
+
+    # Title: the first title-like line before the ingredients list, working
+    # backwards past meta labels, numbers and the description paragraph.
+    skip_title = {
+        "prep time", "cook time", "total time", "chill time", "servings",
+        "equipment", "notes", "print", "pin", "rate", "save", "email",
+        "link", "go back email link print", "smaller", "normal", "larger",
+    }
+    time_words = {
+        "hr", "hrs", "hour", "hours", "min", "mins", "minute", "minutes",
+        "sec", "secs", "second", "seconds", "smaller", "normal", "larger",
+    }
+
+    def is_timeish(line: str) -> bool:
+        tokens = re.findall(r"[a-z]+|\d+", line.lower())
+        return not tokens or all(t.isdigit() or t in time_words for t in tokens)
+
+    title = ""
+    for line in reversed(lines[:ing_idx]):
+        low = line.lower().rstrip(":")
+        if low in skip_title or low.startswith(("servings", "serves", "yield", "course", "cuisine", "keyword", "calories", "author", "cost", "go back", "smaller")):
+            continue
+        if is_timeish(line):
+            continue
+        if line.endswith((".", "!", "?")) and len(line) > 50:
+            continue
+        if len(line) < 3 or "|" in line:
+            continue
+        title = line
+        break
+    if not title:
+        slug = url.rstrip("/#").rsplit("/", 1)[-1]
+        title = slug.replace("-", " " ).replace("_", " ").strip().title() or "Untitled Recipe"
+
+    data = {
+        "title": title,
+        "ingredients": ingredients,
+        "instructions": instructions,
+    }
+    match = re.search(r"(?im)^servings?\s*:\s*(.+)$", text)
+    if match:
+        data["yield"] = match.group(1).strip()
+    return data
+
+
+def _fetch_reader_text_recipe(session, url: str) -> dict:
+    text = _fetch_reader_text(session, url)
+    if not text:
+        return {}
+    try:
+        return _text_recipe(text, url)
+    except Exception as e:
+        print(f"Warning: text recipe extraction failed: {e}", file=sys.stderr)
+        return {}
+
+
 def _fetch_bot_blocked_page(session, url: str) -> tuple:
     """Read a page when the host refuses this network directly.
 
@@ -592,31 +726,41 @@ def fetch_recipe(url: str) -> dict:
                 f"(HTTP {response.status_code}); read the page through {source} instead",
                 file=sys.stderr,
             )
+    data: dict = {}
     if not html:
         if response.status_code in (401, 403):
-            raise RuntimeError(
-                f"{urlparse(url).netloc} refused the request (HTTP {response.status_code}); "
-                "the page may be blocked for automated access — open it in a browser "
-                "and check"
-            )
-        if response.status_code == 404:
+            data = _fetch_reader_text_recipe(session, url)
+            if data:
+                print(
+                    f"{urlparse(url).netloc} refused this network "
+                    f"(HTTP {response.status_code}); read the page through a reader as text instead",
+                    file=sys.stderr,
+                )
+            else:
+                raise RuntimeError(
+                    f"{urlparse(url).netloc} refused the request (HTTP {response.status_code}); "
+                    "the page may be blocked for automated access — open it in a browser "
+                    "and check"
+                )
+        elif response.status_code == 404:
             raise RuntimeError(
                 f"{urlparse(url).netloc} returned 404 Not Found — the recipe page does "
                 "not exist; check the URL in a browser"
             )
-        response.raise_for_status()
-        html = response.text
+        else:
+            response.raise_for_status()
+            html = response.text
 
-    data: dict = {}
     scraper = None
-    try:
-        scraper = scrape_html(html, url, supported_only=False)
-    except Exception as e:
-        print(
-            f"recipe-scrapers could not read this page ({e}); "
-            "trying page extraction instead",
-            file=sys.stderr,
-        )
+    if html:
+        try:
+            scraper = scrape_html(html, url, supported_only=False)
+        except Exception as e:
+            print(
+                f"recipe-scrapers could not read this page ({e}); "
+                "trying page extraction instead",
+                file=sys.stderr,
+            )
 
     if scraper is not None:
         title, _ = _safe_scraper_call(scraper, "title")
@@ -643,7 +787,7 @@ def fetch_recipe(url: str) -> dict:
 
     # Pages without schema.org Recipe markup: read the embedded page payload or
     # the rendered recipe card, keeping any values recipe-scrapers did provide.
-    if not data.get("ingredients") or not data.get("instructions"):
+    if html and (not data.get("ingredients") or not data.get("instructions")):
         fallback = extract_fallback_recipe(html)
         if fallback:
             data = {**fallback, **{key: val for key, val in data.items() if val}}
