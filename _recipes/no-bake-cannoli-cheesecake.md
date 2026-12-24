@@ -16,10 +16,12 @@ prep_time: '15'
 cook_time: '240'
 total_time: '255'
 ingredients:
+- 'CANNOLI CHEESECAKE CRUST:'
 - 200 g container waffle cones
 - ½ cup unsalted butter, melted
 - 45 mL sugar
 - 1.25 mL cinnamon
+- 'CANNOLI CHEESECAKE FILLING:'
 - 450 g cream cheese, softened
 - 1 ½ cup powdered sugar
 - 425 g ricotta cheese
