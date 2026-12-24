@@ -16,13 +16,13 @@ prep_time: '15'
 cook_time: '240'
 total_time: '255'
 ingredients:
-- 198.45 g container waffle cones*
+- 200 g container waffle cones
 - ½ cup unsalted butter, melted
 - 45 mL sugar
 - 1.25 mL cinnamon
-- 453.59 g cream cheese, softened
+- 450 g cream cheese, softened
 - 1 ½ cup powdered sugar
-- 425.24 g ricotta cheese
+- 425 g ricotta cheese
 - 5 mL vanilla
 - 2.5 mL orange zest
 - 1.25 mL cinnamon
@@ -41,4 +41,8 @@ directions:
   vanilla, orange zest, and cinnamon. Mix until just combined.
 - Fold in the mini chocolate chips and chopped pistachios. Pour the filling into the crust and spread until smooth.
 - Refrigerate for at least 4 hours or up to 24 hours. Garnish with mini chocolate chips if desired.
+# ---
+notes:
+- '- If you can’t find waffle cones, graham crackers, Biscoff cookies, or cannoli shells are a good substitute. You will need
+  2 cups of crumb mixture for this recipe.'
 ---
