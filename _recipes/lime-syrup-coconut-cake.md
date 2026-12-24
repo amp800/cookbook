@@ -2,7 +2,7 @@
 date_added: 2026-12-24
 layout: recipe
 title: Lime Syrup Coconut Cake
-image: ''
+image: lime-syrup-coconut-cake.jpg
 original_url: https://www.paddysmarkets.com.au/recipes/making-lime-syrup-coconut-cake-with-recipe-sydney-markets
 # ---
 tags:
