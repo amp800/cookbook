@@ -1,0 +1,44 @@
+---
+date_added: 2026-12-24
+untried: true
+layout: recipe
+title: No Bake Cannoli Cheesecake
+image: no-bake-cannoli-cheesecake.jpg
+original_url: https://thisitaliankitchen.com/no-bake-cannoli-cheesecake/#wprm-recipe-container-8811
+# ---
+tags:
+- baking
+- dessert
+description: No Bake Cannoli Cheesecake is made with ricotta, cream cheese, mini chocolate chips, and pistachios in an waffle
+  cone crust. This simple Italian dessert tastes just like a cannoli!
+yield: 16 servings
+prep_time: '15'
+cook_time: '240'
+total_time: '255'
+ingredients:
+- 198.45 g container waffle cones*
+- ½ cup unsalted butter, melted
+- 45 mL sugar
+- 1.25 mL cinnamon
+- 453.59 g cream cheese, softened
+- 1 ½ cup powdered sugar
+- 425.24 g ricotta cheese
+- 5 mL vanilla
+- 2.5 mL orange zest
+- 1.25 mL cinnamon
+- ½ cup mini chocolate chips
+- ¼ cup shelled pistachios, lightly chopped
+- mini chocolate chips for topping, optional
+# ---
+directions:
+- Waffle Cone Crust
+- Break up the waffle cones with your hands and place in the bowl of a food processor fitted with the blade attachment. Pulse
+  the waffle cones until they resemble a sand-like texture. Pour into a mixing bowl.
+- To the waffle cones, stir in melted butter, sugar, and cinnamon until combined.
+- Pour the crumb mixture into the springform pan and press into pan, going about an inch up the sides; set aside.
+- Cannoli Cheesecake Filling
+- In a large bowl, use a handheld mixer to beat the cream cheese and powdered sugar until smooth. Add in the ricotta cheese,
+  vanilla, orange zest, and cinnamon. Mix until just combined.
+- Fold in the mini chocolate chips and chopped pistachios. Pour the filling into the crust and spread until smooth.
+- Refrigerate for at least 4 hours or up to 24 hours. Garnish with mini chocolate chips if desired.
+---
