@@ -113,9 +113,12 @@ def render_recipe_markdown(fm: Mapping, body: str = "") -> str:
     ingredients = _pick(fm, INGREDIENT_KEYS)
     directions = _pick(fm, DIRECTION_KEYS)
     if "ingredients" in ingredients:
-        ingredients["ingredients"] = normalize_note_items(normalize_items(normalise_section_items(ingredients["ingredients"])))
+        # Do not re-normalise measurements here: the importer normalises its
+        # output, and the editor must keep ingredients exactly as the user
+        # typed them (e.g. a hand-edited "1 tsp" must not turn back into mL).
+        ingredients["ingredients"] = normalize_note_items(normalise_section_items(ingredients["ingredients"]))
     if "directions" in directions:
-        directions["directions"] = normalize_note_items(normalize_items(normalise_section_items(directions["directions"])))
+        directions["directions"] = normalize_note_items(normalise_section_items(directions["directions"]))
     notes = _pick(fm, NOTE_KEYS)
     if "notes" in notes:
         notes["notes"] = normalize_note_items(notes["notes"])

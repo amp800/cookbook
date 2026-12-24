@@ -64,10 +64,10 @@ def normalize_text(text: str) -> str:
         unit = match.group(2).lower()
         if amount is None:
             return match.group(0)
-        if unit.startswith(("tbsp", "tablespoon")):
-            return f"{_fmt(amount * 15)} mL"
-        if unit.startswith(("tsp", "teaspoon")):
-            return f"{_fmt(amount * 5)} mL"
+        if unit.startswith(("tbsp", "tablespoon", "tsp", "teaspoon")):
+            # Keep tablespoons and teaspoons as spoons (abbreviated below);
+            # only weight (oz/lb) is converted to metric.
+            return match.group(0)
         # A bare cup is retained as requested; this represents the household UK cup.
         return f"{match.group(1).strip()} cup" + ("s" if amount > 1 and unit.startswith("cup") else "")
     text = re.sub(r"(?<![\w.])(\d+\s+\d+/\d+|\d+/\d+|\d+(?:\.\d+)?|[½⅓⅔¼¾⅛⅜⅝⅞])\s*(cups?|tablespoons?|tbsp|teaspoons?|tsp)\b", volume, text, flags=re.I)
