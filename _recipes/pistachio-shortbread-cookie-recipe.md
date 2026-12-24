@@ -1,10 +1,8 @@
 ---
 date_added: 2026-12-24
-untried: true
 layout: recipe
-title: Pistachio Shortbread Cookie Recipe
-image: ''
-original_url:
+title: Pistachio Shortbread Cookies
+image: pistachio-shortbread-cookie-recipe.jpg
 # ---
 tags:
 - baking
