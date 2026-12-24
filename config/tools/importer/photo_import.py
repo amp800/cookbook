@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date
 from pathlib import Path
 
@@ -32,10 +33,15 @@ from measurements import normalize_items  # noqa: E402
 from notes import normalize_note_items  # noqa: E402
 from recipe_frontmatter import render_recipe_markdown  # noqa: E402
 
-# Vision-capable Gemini models, newest first. All are available on the free
-# tier; we fall back to the older one if the newest has been renamed.
-GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
+# Recipe extraction models, best free-tier fit first. The Flash-Lite models
+# support image and PDF input and have the largest free limits (15 RPM,
+# 250K input TPM, 500 requests per day). Gemini 3.6 Flash is a last-resort
+# fallback: it is smarter but the free tier allows only ~5 RPM / 20 per day.
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+# Transient Gemini errors: retry the same model, then fall back to the next.
+TRANSIENT_STATUSES = {429, 500, 502, 503, 504}
+MAX_ATTEMPTS = 3
 
 PROMPT = """You are a recipe digitization assistant. A recipe document is attached: a photo of a printed cookbook or magazine page, or a PDF of a recipe web page or printed recipe. Read the recipe carefully and return ONLY valid JSON with exactly these fields:
 - "title": the recipe name (string)
@@ -89,36 +95,66 @@ def call_gemini(image_path: Path, api_key: str) -> dict:
     }
     last_error = None
     for model in GEMINI_MODELS:
-        try:
-            resp = requests.post(
-                API_URL.format(model=model), params={"key": api_key}, json=payload, timeout=120
-            )
-            resp.raise_for_status()
-            data = resp.json()
+        for attempt in range(1, MAX_ATTEMPTS + 1):
             try:
-                text = data["candidates"][0]["content"]["parts"][0]["text"]
-            except (KeyError, IndexError, TypeError):
-                raise RuntimeError(f"Gemini returned no text: {json.dumps(data)[:500]}")
-            text = text.strip()
-            # Defensive: strip markdown code fences if the model adds them.
-            if text.startswith("```"):
-                text = re.sub(r"^```[a-zA-Z]*\s*", "", text)
-                text = re.sub(r"\s*```$", "", text).strip()
-            parsed = json.loads(text)
-            if not isinstance(parsed, dict):
-                raise RuntimeError("Gemini response was not a JSON object")
-            return parsed
-        except requests.exceptions.HTTPError as e:
-            last_error = e
-            status = e.response.status_code if e.response is not None else None
-            if status in (400, 404, 429):
-                print(f"Model {model} failed (HTTP {status}); trying next model…", file=sys.stderr)
-                continue
-            raise
-        except (requests.RequestException, ValueError, RuntimeError) as e:
-            last_error = e
-            print(f"Model {model} failed: {e}", file=sys.stderr)
-            continue
+                resp = requests.post(
+                    API_URL.format(model=model), params={"key": api_key}, json=payload, timeout=120
+                )
+                resp.raise_for_status()
+                data = resp.json()
+                try:
+                    text = data["candidates"][0]["content"]["parts"][0]["text"]
+                except (KeyError, IndexError, TypeError):
+                    raise RuntimeError(f"Gemini returned no text: {json.dumps(data)[:500]}")
+                text = text.strip()
+                # Defensive: strip markdown code fences if the model adds them.
+                if text.startswith("```"):
+                    text = re.sub(r"^```[a-zA-Z]*\s*", "", text)
+                    text = re.sub(r"\s*```$", "", text).strip()
+                parsed = json.loads(text)
+                if not isinstance(parsed, dict):
+                    raise RuntimeError("Gemini response was not a JSON object")
+                return parsed
+            except requests.exceptions.HTTPError as e:
+                last_error = e
+                status = e.response.status_code if e.response is not None else None
+                if status in TRANSIENT_STATUSES:
+                    if attempt < MAX_ATTEMPTS:
+                        wait = 4 * attempt
+                        print(
+                            f"Model {model} returned HTTP {status}; "
+                            f"retrying in {wait}s (attempt {attempt}/{MAX_ATTEMPTS})…",
+                            file=sys.stderr,
+                        )
+                        time.sleep(wait)
+                        continue
+                    print(
+                        f"Model {model} still returned HTTP {status} after "
+                        f"{MAX_ATTEMPTS} attempts; trying next model…",
+                        file=sys.stderr,
+                    )
+                    break
+                if status in (400, 404):
+                    print(f"Model {model} failed (HTTP {status}); trying next model…", file=sys.stderr)
+                    break
+                raise
+            except (requests.ConnectionError, requests.Timeout) as e:
+                last_error = e
+                if attempt < MAX_ATTEMPTS:
+                    wait = 4 * attempt
+                    print(
+                        f"Model {model} network error: {e}; "
+                        f"retrying in {wait}s (attempt {attempt}/{MAX_ATTEMPTS})…",
+                        file=sys.stderr,
+                    )
+                    time.sleep(wait)
+                    continue
+                print(f"Model {model} network error: {e}; trying next model…", file=sys.stderr)
+                break
+            except (requests.RequestException, ValueError, RuntimeError) as e:
+                last_error = e
+                print(f"Model {model} failed: {e}", file=sys.stderr)
+                break
     raise RuntimeError(f"All Gemini models failed. Last error: {last_error}")
 
 
