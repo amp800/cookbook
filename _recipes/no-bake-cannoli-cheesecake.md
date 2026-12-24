@@ -19,15 +19,15 @@ ingredients:
 - 'WAFFLE CONE CRUST:'
 - 200 g container waffle cones
 - ½ cup unsalted butter, melted
-- 45 mL sugar
-- 1.25 mL cinnamon
+- 3 tablespoons sugar
+- ¼ teaspoon cinnamon
 - 'CANNOLI CHEESECAKE FILLING:'
 - 450 g cream cheese, softened
 - 1 ½ cup powdered sugar
 - 425 g ricotta cheese
-- 5 mL vanilla
-- 2.5 mL orange zest
-- 1.25 mL cinnamon
+- 1 teaspoon vanilla
+- ½ teaspoon orange zest
+- ¼ teaspoon cinnamon
 - ½ cup mini chocolate chips
 - ¼ cup shelled pistachios, lightly chopped
 - mini chocolate chips for topping, optional
@@ -45,6 +45,6 @@ directions:
 - Refrigerate for at least 4 hours or up to 24 hours. Garnish with mini chocolate chips if desired.
 # ---
 notes:
-- '- If you can’t find waffle cones, graham crackers, Biscoff cookies, or cannoli shells are a good substitute. You will need
-  2 cups of crumb mixture for this recipe.'
+- If you can’t find waffle cones, graham crackers, Biscoff cookies, or cannoli shells are a good substitute. You will need
+  2 cups of crumb mixture for this recipe.
 ---
