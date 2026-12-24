@@ -14,9 +14,9 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -29,7 +29,7 @@ jobs:
             --path "${{ inputs.path }}"
 
       - name: Commit deletion
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Delete recipe ${{ inputs.path }}"
           file_pattern: "_recipes/*.md recipe_images/*"
