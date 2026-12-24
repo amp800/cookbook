@@ -16,7 +16,7 @@ prep_time: '15'
 cook_time: '240'
 total_time: '255'
 ingredients:
-- 'CANNOLI CHEESECAKE CRUST:'
+- 'WAFFLE CONE CRUST:'
 - 200 g container waffle cones
 - ½ cup unsalted butter, melted
 - 45 mL sugar
@@ -33,12 +33,12 @@ ingredients:
 - mini chocolate chips for topping, optional
 # ---
 directions:
-- Waffle Cone Crust
+- 'WAFFLE CONE CRUST:'
 - Break up the waffle cones with your hands and place in the bowl of a food processor fitted with the blade attachment. Pulse
   the waffle cones until they resemble a sand-like texture. Pour into a mixing bowl.
 - To the waffle cones, stir in melted butter, sugar, and cinnamon until combined.
 - Pour the crumb mixture into the springform pan and press into pan, going about an inch up the sides; set aside.
-- Cannoli Cheesecake Filling
+- 'CANNOLI CHEESECAKE FILLING:'
 - In a large bowl, use a handheld mixer to beat the cream cheese and powdered sugar until smooth. Add in the ricotta cheese,
   vanilla, orange zest, and cinnamon. Mix until just combined.
 - Fold in the mini chocolate chips and chopped pistachios. Pour the filling into the crust and spread until smooth.
