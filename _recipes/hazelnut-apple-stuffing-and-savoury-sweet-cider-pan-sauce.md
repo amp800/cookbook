@@ -1,10 +1,8 @@
 ---
 date_added: 2026-12-24
-untried: true
 layout: recipe
-title: Hazelnut & Apple Stuffing and Savoury Sweet-Cider Pan Sauce
-image: ''
-original_url:
+title: Stuffed Pork Fillets
+image: hazelnut-apple-stuffing-and-savoury-sweet-cider-pan-sauce.jpg
 # ---
 tags:
 - dinner
@@ -15,7 +13,7 @@ description: A delightful combination of a savory hazelnut and apple stuffing fo
   cider pan sauce.
 yield: 10 servings
 ingredients:
-- '### 1. Hazelnut & Apple Stuffing (For 2 Pork Tenderloins)'
+- '### Hazelnut & Apple Stuffing (For 2 Pork Tenderloins)'
 - 50g unsalted butter (plus 1 tbsp olive oil)
 - 1 small brown onion or 2 shallots, finely diced
 - 2 cloves garlic, minced
@@ -24,7 +22,7 @@ ingredients:
 - 60g fresh breadcrumbs (or panko)
 - 1 tbsp fresh sage or rosemary, finely chopped
 - Salt and black pepper, to taste
-- '### 2. Savoury Sweet-Cider Pan Sauce (Serves 10)'
+- '### Savoury Sweet-Cider Pan Sauce'
 - 125ml sweet apple cider
 - 375ml salt-reduced chicken stock
 - 2 tsp Dijon or wholegrain mustard
@@ -35,14 +33,14 @@ ingredients:
 - Black pepper, to taste
 # ---
 directions:
-- '### Method 1'
+- '### Hazelnut & Apple Stuffing (For 2 Pork Tenderloins)'
 - Melt the butter and oil in a frying pan over medium heat. Cook the onion for 4 minutes until soft, then add the garlic and
   diced apple and cook for 3–4 minutes until the apple softens slightly.
 - Stir in the hazelnuts, breadcrumbs, herbs, salt, and pepper. Cook for 1–2 minutes until fragrant, then cool slightly before
   stuffing, rolling, and tying the 2 pork tenderloins alongside Nagi's 2 fillets.
 - Sear all 4 tenderloins in batches, then roast at 200°C (180°C fan) for 18–22 minutes until the internal temperature reaches
   63°C (medium) to 68°C (medium-well). Rest covered loosely with foil for 10 minutes before slicing.
-- '### Method 2'
+- '### Savoury Sweet-Cider Pan Sauce'
 - Place the roasting pan (or searing pan) over medium-high heat. Pour in the sweet cider and chicken stock, scraping up all
   the browned bits from the bottom with a wooden spoon.
 - Add the smashed garlic and herb sprigs. Simmer briskly for 6–8 minutes until the liquid reduces by about a third.
@@ -50,6 +48,4 @@ directions:
   add another 1/2 tsp of vinegar and a pinch of salt.
 - Take the pan off the heat and whisk in the cold butter a few cubes at a time (or stir through the cream) until glossy. Pour
   into a warm jug for serving.
-# ---
-notes: []
 ---
