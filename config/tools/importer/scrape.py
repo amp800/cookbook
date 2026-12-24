@@ -477,26 +477,105 @@ def meta_image(html: str) -> str:
 
 
 READER_PREFIX = "https://r.jina.ai/"
+WAYBACK_CDX = "https://web.archive.org/cdx/search/cdx"
+WAYBACK_PREFIX = "https://web.archive.org/web/"
+
+# Challenge/interstitial pages a bot-protection service returns instead of the
+# real page. Fetching these "succeeds" but contains no recipe.
+CHALLENGE_RE = re.compile(
+    r"(just a moment\.\.\.|enable javascript and cookies|"
+    r"checking your browser before accessing|cf-chl|"
+    r"attention required!\s*\|\s*cloudflare)",
+    re.IGNORECASE,
+)
 
 
-def _fetch_bot_blocked_page(session, url: str) -> str:
-    """Read a page through a reader when the host refuses this network.
+def _looks_blocked(html: str) -> bool:
+    if not html:
+        return True
+    return bool(CHALLENGE_RE.search(html[:5000]))
 
-    GitHub Actions runners use cloud addresses that some publishers
-    (taste.com.au, behind Akamai) answer with 403. The reader fetches from its
-    own network and returns the page HTML, which the normal extraction can use.
-    """
+
+def _fetch_reader_page(session, url: str) -> str:
     try:
         response = session.get(
             READER_PREFIX + url, headers={"X-Return-Format": "html"}, timeout=60
         )
         response.raise_for_status()
-        if "<html" in response.text[:2000].lower():
+        if "<html" not in response.text[:2000].lower():
+            print("Reader fallback returned no HTML", file=sys.stderr)
+        elif _looks_blocked(response.text):
+            print("Reader fallback was blocked by a bot challenge", file=sys.stderr)
+        else:
             return response.text
-        print("Reader fallback returned no HTML", file=sys.stderr)
     except Exception as e:
         print(f"Reader fallback failed: {e}", file=sys.stderr)
     return ""
+
+
+def _fetch_wayback_page(session, url: str) -> str:
+    """Read the newest archived copy of a page (archive.org Wayback Machine).
+
+    Used when both the direct request and the reader are blocked by a bot
+    challenge (e.g. Cloudflare). The archive returns the rendered page HTML,
+    so the normal extraction can read the recipe card.
+    """
+    plain_url = url.split("#", 1)[0]
+    try:
+        cdx = session.get(
+            WAYBACK_CDX,
+            params={
+                "url": plain_url,
+                "output": "json",
+                "limit": "-5",
+                "filter": "statuscode:200",
+                "fl": "timestamp,original",
+            },
+            timeout=60,
+        )
+        cdx.raise_for_status()
+        rows = cdx.json()[1:] if cdx.text.strip() else []
+    except Exception as e:
+        print(f"Wayback lookup failed: {e}", file=sys.stderr)
+        return ""
+
+    for row in reversed(rows):
+        if not row or len(row) < 2:
+            continue
+        timestamp, original = row[0], row[1]
+        try:
+            response = session.get(
+                f"{WAYBACK_PREFIX}{timestamp}id_/{original}", timeout=60
+            )
+            response.raise_for_status()
+            html = response.text
+        except Exception as e:
+            print(f"Wayback fetch failed: {e}", file=sys.stderr)
+            continue
+        if "<html" in html[:2000].lower() and not _looks_blocked(html):
+            return html
+    if rows:
+        print("Wayback fallback returned no usable page", file=sys.stderr)
+    else:
+        print("Wayback has no archived copy of this page", file=sys.stderr)
+    return ""
+
+
+def _fetch_bot_blocked_page(session, url: str) -> tuple:
+    """Read a page when the host refuses this network directly.
+
+    GitHub Actions runners use cloud addresses that some publishers
+    (taste.com.au behind Akamai, thisitaliankitchen.com behind Cloudflare)
+    answer with 403. Try a reader first, then the Wayback Machine archive.
+    Returns (html, source) where source describes where the page came from.
+    """
+    html = _fetch_reader_page(session, url)
+    if html:
+        return html, "a reader"
+    html = _fetch_wayback_page(session, url)
+    if html:
+        return html, "the Wayback Machine"
+    return "", ""
 
 
 def fetch_recipe(url: str) -> dict:
@@ -506,11 +585,11 @@ def fetch_recipe(url: str) -> dict:
     response = session.get(url, timeout=30)
     html = ""
     if response.status_code in (401, 403):
-        html = _fetch_bot_blocked_page(session, url)
+        html, source = _fetch_bot_blocked_page(session, url)
         if html:
             print(
                 f"{urlparse(url).netloc} refused this network "
-                f"(HTTP {response.status_code}); read the page through a reader instead",
+                f"(HTTP {response.status_code}); read the page through {source} instead",
                 file=sys.stderr,
             )
     if not html:
