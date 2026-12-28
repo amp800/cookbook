@@ -1,6 +1,5 @@
 ---
 date_added: '2023-11-29'
-untried: true
 layout: recipe
 title: Arayes – Lebanese Meat-Stuffed Crispy Pita
 image: crispy-lebanese-meat-stuffed-pitas.webp
