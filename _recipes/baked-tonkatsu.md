@@ -18,10 +18,10 @@ total_time: '30'
 ingredients:
 - 3/4 cup panko (japanese breadcrumbs)
 - 1 tbsp neutral oil
-- 2 boneless pork loin chops (1/2-inch thick) (1/2 lb, 227 g) 1/2 227
-- 1/2 tsp diamond crystal kosher salt
+- 2 boneless pork loin chops (1 cm thick, 250 g)
+- 1/2 tsp salt
 - freshly ground black pepper
-- 2 tbsp all-purpose flour (plain flour)
+- 2 tbsp plain flour
 - 1 large egg (50 g each w/o shell)
 - 1/2 tbsp neutral oil
 - tonkatsu sauce (or make my homemade tonkatsu sauce)

@@ -95,8 +95,8 @@ notes:
 - '- 2 – 3kg: Cook times per recipe'
 - '- 3.5 – 4.5kg: Add 30 – 45 minutes to the slow cook time and add 1 cup extra liquid (helps keep the flesh more moist +
   ensures pan doesn’t dry out)'
-- 7. Salt – must use cooking salt here, not table salt and not sea salt flakes. Table salt is too fine, flakes don’t work
-  as well. Cooking salt / kosher salt are larger grains and make the best bubbly crispy crackling.
+- 7. Salt – must use coarse salt here, not table salt and not sea salt flakes. Table salt is too fine, flakes don’t work
+  as well. Coarse salt has larger grains and makes the best bubbly crispy crackling.
 - 8. Reheating leftovers – Separate meat from crackling, cool crackling uncovered. Store separately. Reheat meat in microwave
   and crackling in oven at 160C for 5 to 8 minutes. Making ahead – Best served freshly cooked, the meat is just not as juicy
   if reheated. If you want crackling pork roast that can be made ahead, I recommend pork belly (fattier meat = reheats near

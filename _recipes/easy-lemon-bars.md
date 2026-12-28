@@ -17,15 +17,15 @@ cook_time: '220'
 total_time: '235'
 ingredients:
 - 'SHORTBREAD BASE:'
-- 3/4 cup plain flour ((all purpose flour))
-- 1/4 cup rice flour ((or cornstarch/cornflour) (note 1))
-- 1/2 cup icing sugar / powdered sugar (sifted)
+- 3/4 cup plain flour
+- 1/4 cup rice flour ((or cornflour) (note 1))
+- 1/2 cup icing sugar (sifted)
 - 1/4 tsp salt
-- 110 g / 1 stick unsalted butter (cold, cut into 1cm / 1/2" cubes)
+- 110 g unsalted butter (cold, cut into 1 cm cubes)
 - 'LEMON CURD TOPPING:'
-- 3 large eggs ((55-60 g /2 oz each))
+- 3 large eggs ((55-60 g each))
 - 1 cup caster sugar / super-fine sugar ((sub regular sugar))
-- 2 tbsp plain flour ((all purpose flour))
+- 2 tbsp plain flour
 - 1 tbsp lemon zest ((do this before juicing))
 - 1/2 cup lemon juice ((2 - 3 lemons))
 # ---

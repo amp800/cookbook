@@ -25,7 +25,7 @@ ingredients:
 - 1 cup diced canned tomatoes
 - 6 cups vegetable stock
 - 1 cup yellow lentils, rinsed and drained
-- 1 5-oz package baby spinach
+- 140 g package baby spinach
 - freshly-squeezed lime juice, to taste
 # ---
 directions:

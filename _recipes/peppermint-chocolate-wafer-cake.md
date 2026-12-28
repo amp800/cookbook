@@ -15,17 +15,17 @@ ingredients:
 - 2 eggs
 - 2 tsp (10 mL) vanilla extract
 - 4 tbsp (60 mL) milk
-- 1 cup (240 mL) melted semi-sweet chocolate
+- 1 cup (240 mL) melted dark chocolate
 - 2 1/2 cups (600 mL) flour
 - 1/2 cup (120 mL) cocoa powder
 - 1 tsp (5 mL) baking powder
-- 1/2 tsp (2.5 mL) baking soda
+- 1/2 tsp (2.5 mL) bicarbonate of soda
 - 1 tsp (5 mL) salt
-- 3 cups (720 mL) chilled heavy cream
+- 3 cups (720 mL) chilled thickened cream
 - 3/4 cup (180 mL) icing sugar
 - 2 tbsp (30 mL) natural peppermint extract + more if needed
 - green gel food colouring
-- 3/4 cup (180 mL) semi-sweet chocolate (chips (or chopped bar))
+- 3/4 cup (180 mL) dark chocolate (chips (or chopped bar))
 - 1 1/2 tbsp (25 mL) coconut oil
 - 1 tsp (5 mL) peppermint extract
 # ---

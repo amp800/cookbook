@@ -13,7 +13,7 @@ description: I’m a sucker for anything peanut-buttery and these satay tofu noo
   by two meat-loving males and (surprisingly) both gave it a thumbs up!
 yield: 4 servings
 ingredients:
-- 300 g firm-style tofu ((10.6 oz))
+- 300 g firm-style tofu
 - 3 tbsp cornflour
 - 1/2 tsp salt
 - 1/4 tsp black pepper
@@ -29,8 +29,8 @@ ingredients:
 - 1 clove garlic, crushed
 - 1/2 cup water ((125 mL))
 - 3 tbsp peanut oil
-- 400 g pre-cooked flat ribbon noodles ((14 oz))
-- 100 g roasted, salted peanuts ((3.5 oz))
+- 400 g pre-cooked flat ribbon noodles
+- 100 g roasted, salted peanuts
 - handful fresh coriander ((optional))
 # ---
 directions:

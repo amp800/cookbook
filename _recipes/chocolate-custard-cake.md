@@ -15,17 +15,17 @@ description: Whether you consider this a giant chocolate tart or chocolate custa
 yield: 10 servings
 prep_time: '30'
 ingredients:
-- 200 g / 7 oz oreo cookies ((1.5 standard packs, note 1))
+- 200 g oreo cookies ((1.5 standard packs, note 1))
 - 60 g / 4 tbsp unsalted butter (melted)
 - 3 cups milk (full fat)
 - 2 tsp vanilla
-- 2/3 cups caster sugar ((superfine sugar, sub regular))
-- 120 g / 4.2 oz egg yolks ((~6 - 7 large eggs, note 2))
-- 5 tbsp (50 g) cornflour / cornstarch
-- 200 g / 7 oz 70% cocoa chocolate (finely chopped (i use lindt, note 3))
+- 2/3 cups caster sugar
+- 120 g egg yolks ((~6 - 7 large eggs, note 2))
+- 5 tbsp (50 g) cornflour
+- 200 g 70% cocoa chocolate (finely chopped (i use lindt, note 3))
 - chantilly cream
 - raspberry (or strawberries)
-- icing sugar / powdered sugar (for dusting)
+- icing sugar (for dusting)
 # ---
 directions:
 - 'PREPARATION:'

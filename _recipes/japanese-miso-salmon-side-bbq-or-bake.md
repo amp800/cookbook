@@ -22,7 +22,7 @@ ingredients:
 - 1 2/3 tbsp sake
 - 1 2/3 tbsp mirin
 - sesame seeds
-- shallots finely sliced
+- spring onions finely sliced
 # ---
 directions:
 - Mix together the marinade ingredients in a small bowl until smooth.

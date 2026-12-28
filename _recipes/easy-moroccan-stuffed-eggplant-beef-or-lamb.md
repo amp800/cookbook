@@ -20,8 +20,8 @@ cook_time: '75'
 total_time: '90'
 ingredients:
 - 'EGGPLANT:'
-- 2 x 250 g /8 oz eggplants ((aubergines), ~17cm/7" long (note 1))
-- 3/4 tsp cooking salt / kosher salt
+- 2 x 250 g eggplants ((aubergines), ~17 cm long (note 1))
+- 3/4 tsp salt
 - 1 tbsp extra virgin olive oil
 - 1 tbsp lemon juice ((or more oil))
 - 'CHERMOULA SPICE MIX (NOTE 2):'
@@ -38,13 +38,13 @@ ingredients:
 - 1 tbsp olive oil
 - 1 garlic clove (finely minced)
 - 1/2 onion (finely chopped)
-- 250 g / 8 oz beef (or lamb mince (), lean if you can (chicken turkey pork also ok))
-- 1/2 tsp cooking/kosher salt
+- 250 g beef (or lamb mince, lean if you can (chicken turkey pork also ok))
+- 1/2 tsp salt
 - 2 tsp tomato paste ((note 3))
 - 1/4 cup water
 - 'TO SERVE:'
 - yoghurt (plain)
-- 2 tbsp coriander/cilantro leaves (roughly chopped (sub parsley))
+- 2 tbsp coriander leaves (roughly chopped (sub parsley))
 - 2 tbsp pinenuts (toasted (note 4))
 # ---
 directions:

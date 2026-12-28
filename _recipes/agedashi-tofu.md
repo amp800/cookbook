@@ -17,15 +17,15 @@ prep_time: '15'
 cook_time: '15'
 total_time: '30'
 ingredients:
-- 1 block medium-firm tofu (momen dofu) (14 oz, 397 g ; (or use silken tofu) 14 397)
-- 2 green onions/scallions
-- 2 inches daikon radish
+- 1 block medium-firm tofu (momen dofu) (400 g; or use silken tofu)
+- 2 spring onions
+- 5 cm daikon radish
 - 1 tsp ginger (grated)
 - 1 cup dashi (japanese soup stock) (use standard awase dashi, dashi packet (or powder)
 - 2 tbsp soy sauce
 - 2 tbsp mirin
-- 2 cups neutral oil (enough for 1 inch (2.5 cm) of oil in the pot)
-- 4 tbsp potato starch (or cornstarch)
+- 2 cups neutral oil (enough for 2 cm of oil in the pot)
+- 4 tbsp potato starch (or cornflour)
 # ---
 directions:
 - Gather all the ingredients. If this is your first time making this dish, use medium-firm tofu instead of the soft silken

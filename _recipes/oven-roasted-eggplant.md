@@ -16,9 +16,9 @@ description: 'This is a recipe for how to roast eggplant in the oven so each pie
 yield: 4 servings
 prep_time: '5'
 ingredients:
-- 700 g / 1.2 lb eggplants ((2 medium), aka aubergine)
+- 700 g eggplants ((2 medium), aka aubergine)
 - 3 tbsp olive oil
-- 1/2 tsp salt ((kosher / cooking salt, (or 1/4 tsp table salt)))
+- 1/2 tsp salt ((or 1/4 tsp table salt))
 - 1/2 tsp black pepper
 # ---
 directions:

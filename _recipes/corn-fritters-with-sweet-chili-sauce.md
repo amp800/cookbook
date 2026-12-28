@@ -19,7 +19,7 @@ total_time: '30'
 ingredients:
 - 'CORN FRITTERS:'
 - 1/2 cup rice flour (throw it in your coffee grinder (or buy it this way))
-- 1/2 cup plain all-purpose flour
+- 1/2 cup plain flour
 - 1/4 tsp baking powder
 - 1/2 tsp salt
 - 1 tsp ground coriander
@@ -28,7 +28,7 @@ ingredients:
 - 1 tsp lemon juice
 - 2 cups corn kernels
 - 4 spring onions, finely sliced
-- 3 tbsp chopped fresh cilantro
+- 3 tbsp chopped fresh coriander
 - 1/4 cup oil
 - 'SWEET CHILLI SAUCE:'
 - 3 large fresh red chilies, finely chopped

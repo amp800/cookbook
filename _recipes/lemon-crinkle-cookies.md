@@ -15,18 +15,18 @@ prep_time: '200'
 cook_time: '15'
 total_time: '215'
 ingredients:
-- 2 and 1/2 cups (313g) all-purpose flour (spooned & leveled)
-- 1 tsp cornstarch*
-- 1 tsp baking soda
+- 2 and 1/2 cups (313g) plain flour (spooned & leveled)
+- 1 tsp cornflour*
+- 1 tsp bicarbonate of soda
 - 1/2 tsp salt
 - 3/4 cup (12 Tbsp; 170g) unsalted butter, softened to room temperature
-- 1 cup + 2 tbsp (225g) granulated sugar
+- 1 cup + 2 tbsp (225g) white sugar
 - 1 large egg, at room temperature
 - 1/4 cup (60ml) fresh or bottled lemon juice, at room temperature*
 - 1 tbsp lemon zest* (packed tbsp, it’s a lot of zest!)
 - 1 tsp vanilla extract
-- 3 tbsp (35g) granulated sugar (optional, see step 6)
-- 1 cup (120g) confectioners’ sugar
+- 3 tbsp (35g) white sugar (optional, see step 6)
+- 1 cup (120g) icing sugar
 # ---
 directions:
 - Whisk the flour, cornstarch, baking soda, and salt together in a medium bowl. Set aside.
@@ -39,7 +39,7 @@ directions:
   sticky cookie dough.
 - Remove cookie dough from the refrigerator. If the cookie dough chilled longer than 3 hours, let it sit at room temperature
   for about 10 minutes. This makes the chilled cookie dough easier to scoop and roll.
-- Preheat oven to 350°F (177°C). Line baking sheets with parchment paper or silicone baking mats. Set aside.
+- Preheat oven to 180°C. Line baking sheets with parchment paper or silicone baking mats. Set aside.
 - Roll in sugar
 - Scoop and roll balls of dough, about 1 tbsp of dough each, into balls. (Each dough ball should weigh about 20g.) Some
   readers have had trouble with the confectioners’ sugar melting/absorbing into the cookie dough balls, so to prevent that,

@@ -17,20 +17,20 @@ cook_time: '10'
 total_time: '25'
 ingredients:
 - 15 mL olive oil
-- 500g beef mince (ground beef) <sup>1</sup>
+- 500 g beef mince <sup>1</sup>
 - 1 large onion (, peeled, kept whole)
 - 10 mL cumin powder
 - 10 mL coriander powder
 - 10 mL paprika (, sweet/regular)
 - 7.5 mL ground cinnamon
 - 1.25 mL cayenne pepper (, optional (for a bit spicy))
-- 5 mL cooking salt / kosher salt (halve for table salt, +50% for flakes)
+- 5 mL salt (halve for table salt, +50% for flakes)
 - 1/4 cup walnuts (, crumbled into large pieces with your hands - or chopped almonds or pecans)
 - 30 mL dried cranberries ( or raisins)
-- 1 large Lebanese cucumber ((Persian cucumbers), about 25cm/10" long)
-- 1 1/2 cups plain yogurt (, full-fat)
-- 45 mL finely sliced mint (, plus extra for sprinkling (substitute coriander/cilantro, or 10 mL dried mint in yogurt sauce))
-- 2.5 mL cooking salt / kosher salt
+- 1 large Lebanese cucumber (about 25 cm long)
+- 1 1/2 cups plain yoghurt (, full-fat)
+- 45 mL finely sliced mint (, plus extra for sprinkling (substitute coriander, or 10 mL dried mint in yoghurt sauce))
+- 2.5 mL salt
 - 15 mL pomegranate molasses (balsamic glaze is an excellent substitute - Note 2)
 - Pita bread (, warmed)
 - Extra virgin olive oil

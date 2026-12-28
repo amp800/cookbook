@@ -17,14 +17,14 @@ ingredients:
 - 1.5 kg chicken drummies (or wings)
 - 4 tbsp soy sauce
 - 2 tbsp sesame oil
-- 1-inch piece of ginger, grated
+- 2.5 cm piece of ginger, grated
 - 3 tbsp korean chilli paste (gochujang) (available from asian grocers) (feel free to adjust this for heat)
 - 2 tbsp honey
 - juice 1 lime
 - 2 tbsp soy sauce
 - 2 tbsp sesame oil
 - 2 tbsp sesame seeds
-- 1/2 cup of thinly sliced shallots
+- 1/2 cup of thinly sliced spring onions
 - extra sesame seeds
 # ---
 directions:

@@ -18,8 +18,8 @@ ingredients:
 - 3/4 cup (180 mL) hazelnuts, toasted and peeled
 - 1/2 tsp (2.5 mL) salt
 - 1/4 cup (60 mL) butter, melted
-- 1 lb (454 g) semi-sweet couverture chocolate finely chopped
-- 1 1/2 cups (350 mL) whipping cream
+- 500 g dark couverture chocolate, finely chopped
+- 1 1/2 cups (350 mL) thickened cream
 - 2 tbsp (30 mL) grand marnier (or orange liqueur)
 - 2 tsp (10 mL) cocoa powder
 - 1 orange, zest

@@ -20,7 +20,7 @@ ingredients:
 - 6 tbsp fresh lemon juice, from 2 lemons
 - 2 tbsp unsalted butter, melted
 - 1/4 tsp salt
-- 6 tbsp all-purpose flour
+- 6 tbsp plain flour
 - 1 cup sugar
 # ---
 directions:

@@ -17,15 +17,15 @@ yield: 6 servings
 ingredients:
 - 1 large, longish eggplant
 - 12 mint leaves
-- 100 g (3 1/2 oz) haloumi, thinly sliced
-- 125 g (4 1/2 oz) plain flour
-- 100 g (3 1/2 oz) fresh bread crumbs (i used dried panko bread crumbs)
+- 100 g haloumi, thinly sliced
+- 125 g plain flour
+- 100 g fresh bread crumbs (i used dried panko bread crumbs)
 - 1 tsp za’atar (optional)
 - 2 eggs lightly beaten with a little bit of water
-- 60 mls (2 fluid oz) of olive oil
+- 60 mL olive oil
 - salt
 - salt and pepper
-- 150 g (5 oz) plain yoghurt
+- 150 g plain yoghurt
 - 3 tbsp of tahini sauce, well served
 - 1 clove of garlic, crushed with 1/2 tsp of salt
 - juice of 1 lemon

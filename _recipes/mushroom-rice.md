@@ -18,12 +18,12 @@ total_time: '30'
 ingredients:
 - 2 - 3 tbsp olive oil (separated)
 - 30 g / 2 tbsp butter
-- 750 g / 1.5 lb mushrooms (sliced 3 - 5 mm / 1/8 - 1/5" thick (note 1))
+- 750 g mushrooms (sliced 3 - 5 mm thick (note 1))
 - 2 garlic cloves (minced)
 - 1 small onion (finely diced)
 - 1 1/2 cups long grain rice, uncooked ((note 2))
-- 2 1/4 cups vegetable stock / broth ((or chicken) (note 3))
-- 1 1/2 - 2 cups green onions (sliced)
+- 2 1/4 cups vegetable stock ((or chicken) (note 3))
+- 1 1/2 - 2 cups spring onions (sliced)
 - 'optional: more butter to stir through'
 # ---
 directions:

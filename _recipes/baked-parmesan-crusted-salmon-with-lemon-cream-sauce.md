@@ -16,7 +16,7 @@ prep_time: '10'
 cook_time: '30'
 total_time: '40'
 ingredients:
-- 1 (1 - 1.4 kg / 2 - 2.8 lb) side of salmon ((note 1))
+- 1 (1 - 1.4 kg) side of salmon ((note 1))
 - 3- 4 tbsp dijon mustard
 - 1 cup panko breadcrumbs ((50 g) (note 2))
 - oil spray
@@ -30,7 +30,7 @@ ingredients:
 - 30 g / 2 tbsp butter
 - 1 eschallot / finely chopped ((note 4))
 - 1 1/4 cups dry white wine ((note 5))
-- 1 1/2 cups heavy cream / thickened cream
+- 1 1/2 cups thickened cream
 - 1 tbsp dijon mustard
 - 2 1/2 tbsp lemon juice ((plus more to taste))
 - 1/2 tsp sugar

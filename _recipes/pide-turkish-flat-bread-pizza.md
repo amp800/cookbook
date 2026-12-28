@@ -19,7 +19,7 @@ prep_time: '30'
 cook_time: '30'
 total_time: '60'
 ingredients:
-- 5 mL rapid rise / instant yeast (sub active dry yeast, Note 1)
+- 5 mL instant yeast (sub active dry yeast, Note 1)
 - 1/10 mL white sugar
 - 30 mL + 2/3 cups very warm water (, (~40℃ /104℉, Note 2))
 - 2 cups bread flour (sub all purpose/plain flour, Note 3)
@@ -35,7 +35,7 @@ ingredients:
 - 280g baby spinach
 - 1/10 mL cumin
 - 1/10 mL pepper
-- 1/20 mL salt (kosher / cooking salt)
+- 1/20 mL salt
 - 125g Turkish sujuk sausage (sub chorizo, Note 5)
 - 15 mL olive oil
 - 1/2 onion (, finely diced)
@@ -45,14 +45,14 @@ ingredients:
 - 5 mL baharat spice mix <sup>6</sup>
 - 1/10 mL cumin
 - 1/40 mL each salt and pepper
-- 1/2 red capsicum / bell pepper (, finely diced)
+- 1/2 red capsicum (, finely diced)
 - 1/2 tomato (, finely chopped)
 - 5 mL lemon juice
 - 60 mL Turkish tulum cheese or feta (, crumbled <sup>7</sup>)
 - Dried oregano
 - Sesame seeds (, toasted)
 - Sumac
-- Fresh coriander/cilantro leaves
+- Fresh coriander leaves
 - Extra virgin olive oil
 # ---
 directions:

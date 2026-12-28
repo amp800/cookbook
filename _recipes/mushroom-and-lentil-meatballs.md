@@ -16,8 +16,8 @@ prep_time: '20'
 ingredients:
 - 1/2 cup (60 g) chopped walnuts
 - olive oil
-- 1 small shallot, finely diced
-- kosher salt
+- 1 small eschalot, finely diced
+- salt
 - freshly ground black pepper
 - 2 cups (approx 200 g) roughly chopped mushrooms
 - 3 garlic cloves, finely minced

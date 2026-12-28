@@ -15,23 +15,23 @@ prep_time: '40'
 ingredients:
 - 1 1/4 cups (185 g) plain (all-purpose) flour
 - 1/4 cup (30 g) dutch process cocoa powder
-- 1/4 cup (50 g) granulated sugar
+- 1/4 cup (50 g) white sugar
 - 1/4 tsp (1 g) salt
 - 1/2 cup (115 g) cool (not cold) butter, cut into pieces
 - 1 large egg yolk
 - 3 tsp (15 mL) cool water
-- 1/2 cup (125 mL) whipping cream
-- 120 g (4 oz) chopped bittersweet chocolate
-- 25 g (1 1/2 tbsp) granulated sugar
+- 1/2 cup (125 mL) thickened cream
+- 120 g chopped dark chocolate
+- 25 g (1 1/2 tbsp) white sugar
 - 1 large egg, at room temperature
 - 1 tsp (5 mL) vanilla extract
 - 3 large eggs
-- 1/3 cup (70 g) granulated sugar
+- 1/3 cup (70 g) white sugar
 - 1 1/2 tbsp (30 mL) water
 - pinch salt
-- 360 g (12 oz) milk chocolate, chopped
+- 360 g milk chocolate, chopped
 - 115 g unsalted butter, at room temperature
-- 1 cup (250 mL) whipping cream
+- 1 cup (250 mL) thickened cream
 - 1 tsp (5 mL) vanilla extract
 # ---
 directions:

@@ -24,7 +24,7 @@ ingredients:
 - ¼ teaspoon cinnamon
 - 'CANNOLI CHEESECAKE FILLING:'
 - 450 g cream cheese, softened
-- 1 ½ cup powdered sugar
+- 1 ½ cup icing sugar
 - 425 g ricotta cheese
 - 1 teaspoon vanilla
 - ½ teaspoon orange zest

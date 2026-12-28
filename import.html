@@ -356,7 +356,7 @@ permalink: /import/
       </svg>
     </a>
     <h1>Import Recipe</h1>
-    <p class="page-sub">Paste a recipe URL — a GitHub Actions workflow scrapes it and commits directly to the repo. Takes about 30 seconds to appear.</p>
+    <p class="page-sub">Paste a recipe URL — a GitHub Actions workflow scrapes it and commits directly to the repo. Takes about one minute to appear.</p>
 
     <!-- PAT configuration -->
     <div class="pat-section">
@@ -504,7 +504,7 @@ async function importRecipe(e) {
 
   try {
     await triggerWorkflow('import-recipe.yml', inputs);
-    status.textContent = '✓ Workflow started — recipe will appear in ~30 seconds after the workflow completes.';
+    status.textContent = '✓ Workflow started — recipe will appear in about one minute after the workflow completes.';
     status.className = 'ok';
     e.target.reset();
   } catch (err) {

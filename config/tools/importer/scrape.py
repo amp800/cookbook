@@ -818,7 +818,7 @@ def fetch_recipe(url: str) -> dict:
 def build_markdown(data: dict, image_ref: str, user_tags: list,
                    original_url: str, untried: bool = False) -> str:
     auto_tags = guess_tags(data.get("title"))
-    all_tags = sorted(list(set(auto_tags + (user_tags or []))))
+    all_tags = sorted(list(set(auto_tags + (user_tags or []) + ["to_check"])))
     from datetime import date
 
     fm = {

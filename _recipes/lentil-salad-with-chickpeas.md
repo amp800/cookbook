@@ -18,9 +18,9 @@ cook_time: '20'
 total_time: '30'
 ingredients:
 - 1 cup small green whole lentils
-- 1 15 oz can chickpeas (rinsed and drained)
-- 1-2 persian cucumbers (small diced)
-- 1/2 cup roasted red peppers (small diced)
+- 1 x 425 g can chickpeas (rinsed and drained)
+- 1-2 Lebanese cucumbers (small diced)
+- 1/2 cup roasted red capsicum (small diced)
 - 1/2 cup red onion (small diced)
 - 1/4 cup fresh parsley (chopped)
 - 1/4 cup olive oil

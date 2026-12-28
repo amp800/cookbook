@@ -17,20 +17,20 @@ prep_time: '10'
 cook_time: '30'
 total_time: '40'
 ingredients:
-- 1 medium-sized eggplant (about 1 lb, (or 450 g))
-- 1 1/2 tbsp neutral-flavored oil of choice
+- 1 medium-sized eggplant (about 450 g)
+- 1 1/2 tbsp neutral-flavoured oil of choice
 - 1 tsp cumin seeds
 - 1 medium red (or yellow) onion, (finely diced)
 - 4 garlic cloves, (finely chopped)
-- 1- inch piece ginger, (grated (or minced))
+- 2.5 cm piece ginger, (grated (or minced))
 - 1 small serrano pepper, (finely chopped (optional for spicy!; omit for moderate heat) *)
 - 1/2 tsp ground turmeric
 - 1 tsp ground coriander
-- 1 1/2 tsp kosher salt
-- 2 medium plum (or roma tomatoes), (finely chopped)
+- 1 1/2 tsp salt
+- 2 medium plum tomatoes, (finely chopped)
 - 1/2 tsp kashmiri red chile powder*
 - 1 tsp garam masala
-- 1 cup (16 g) cilantro leaves and tender stems, (chopped)
+- 1 cup (16 g) coriander leaves and tender stems, (chopped)
 # ---
 directions:
 - 'SMOKING THE EGGPLANT (Note 1):'

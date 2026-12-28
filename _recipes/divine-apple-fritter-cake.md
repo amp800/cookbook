@@ -14,10 +14,10 @@ description: This apple fritter cake is a real crowd pleaser. It starts with a l
 yield: 8 people
 prep_time: '25'
 ingredients:
-- 330 g /12 ouncess cake flour
+- 330 g plain flour
 - 3 tsp baking powder
 - 1/2 tsp fine salt
-- 165 g /5.9 ouncess caster (or superfine sugar)
+- 165 g caster sugar
 - 280 mL /10flozs buttermilk
 - 2 eggs, room temperature
 - 2 tsp vanilla bean paste
@@ -27,7 +27,7 @@ ingredients:
 - 220 g /7.7 ouncess brown sugar
 - 2 tbsp flour
 - 1 tbsp ground cinnamon
-- 280 g /10 ouncess icing (or powdered sugar)
+- 280 g icing sugar
 - 65 mL /2.3flozs milk
 - 1 tsp vanilla bean paste
 - pinch salt

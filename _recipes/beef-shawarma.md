@@ -16,10 +16,10 @@ prep_time: '5'
 cook_time: '70'
 total_time: '75'
 ingredients:
-- 2 1/2 lb flank, ribeye, (or skirt steak), thinly sliced
+- 1.1 kg flank, ribeye, (or skirt steak), thinly sliced
 - 4 cloves garlic, pressed (or minced)
 - 3 tbsp shawarma seasoning
-- 1 tsp kosher salt
+- 1 tsp salt
 - 3 tbsp white vinegar
 - 2 tbsp olive oil, divided
 - pita (or lebanese bread), toum sliced tomatoes onions pickles pickled turnips fries

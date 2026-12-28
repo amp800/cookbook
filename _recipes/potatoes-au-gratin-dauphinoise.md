@@ -20,10 +20,10 @@ ingredients:
 - 1 1/2 cups cream (full fat (note 1))
 - 2 garlic cloves (minced)
 - 30 g / 2 tbsp unsalted butter (melted)
-- 1.25 kg / 2.5 lb starchy potatoes (russet, sebago, maris piper (note 2))
+- 1.25 kg starchy potatoes (sebago, maris piper (note 2))
 - 1 tsp salt
 - 1/4 tsp pepper
-- 2 1/2 cups gruyere cheese ((colby, cheddar, havarti (or tasty)), freshly grated yourself (note 3))
+- 2 1/2 cups gruyere cheese ((cheddar, havarti (or tasty)), freshly grated yourself (note 3))
 - 2 tsp thyme leaves (fresh (optional - but highly recommended))
 # ---
 directions:

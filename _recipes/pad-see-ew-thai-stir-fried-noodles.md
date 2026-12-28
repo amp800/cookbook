@@ -19,7 +19,7 @@ prep_time: '8'
 cook_time: '10'
 total_time: '18'
 ingredients:
-- 200 g / 7 oz dried wide rice stick noodles ((or 15 oz / 450 g fresh wide flat rice noodles (sen yai) (note 1)))
+- 200 g dried wide rice stick noodles ((or 450 g fresh wide flat rice noodles (sen yai) (note 1)))
 - 2 tsp dark soy sauce ((note 2))
 - 1 1/2 tbsp oyster sauce
 - 1 tbsp light soy sauce ((or all purpose, note 3))
@@ -27,7 +27,7 @@ ingredients:
 - 2 tsp sugar ((any type))
 - 3 tbsp peanut (or vegetable oil (), separated)
 - 2 cloves garlic cloves, very finely chopped
-- 1 cup / 150 g / 5 oz chicken thighs ((boneless, skinless), sliced (note 4))
+- 1 cup / 150 g chicken thighs ((boneless, skinless), sliced (note 4))
 - 1 large egg
 - 4 stems chinese broccoli ((note 5))
 # ---

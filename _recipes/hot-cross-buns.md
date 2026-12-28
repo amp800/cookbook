@@ -15,8 +15,8 @@ prep_time: '25'
 cook_time: '140'
 total_time: '165'
 ingredients:
-- 3 tsp instant (or rapid rise yeast (9 g) (), note 1 check still active!)
-- 1/2 cup (110 g) caster sugar (superfine sugar)
+- 3 tsp instant yeast (9 g) (note 1 check still active!)
+- 1/2 cup (110 g) caster sugar
 - 1 1/2 cups (375 mL) milk, warm (full fat (or low fat (note 2)))
 - 4 1/4 cups (640 g) bread flour (or plain / all purpose) ((note 3))
 - 2 tsp cinnamon powder

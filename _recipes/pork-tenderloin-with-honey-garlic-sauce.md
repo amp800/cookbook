@@ -1,7 +1,7 @@
 ---
 date_added: '2023-12-01'
 layout: recipe
-title: Pork Tenderloin with Honey Garlic Sauce
+title: Pork Fillet with Honey Garlic Sauce
 image: pork-tenderloin-with-honey-garlic-sauce.webp
 original_url: https://www.recipetineats.com/pork-tenderloin-with-honey-garlic-sauce/
 # ---
@@ -15,10 +15,10 @@ prep_time: '10'
 cook_time: '25'
 total_time: '35'
 ingredients:
-- 2 pork tenderloin ((pork fillet), 500 g /1 lb each (note 1))
+- 2 pork fillets, 500 g each (note 1)
 - 1 1/2 tbsp olive oil ((or butter))
 - 3 garlic cloves (very finely chopped)
-- 'PORK TENDERLOIN RUB:'
+- 'PORK FILLET RUB:'
 - 1/2 tsp garlic powder
 - 1/2 tsp paprika
 - 1/2 tsp salt
@@ -43,9 +43,9 @@ directions:
 - Cut pork into thick slices and serve with sauce!
 # ---
 notes:
-- '1. Pork tenderloin preparation (also called pork fillet) - if you see a thin transparent skin on it (that''s called the
+- '1. Pork fillet preparation - if you see a thin transparent skin on it (that''s called the
   silver skin) it is best to trim that off before cooking (but not a major deal if you don''t). Some butchers do, some don''t.
-  Trimming excess fat is optional. Note: Tenderloin is not the same as pork loin. Tenderloin is long and thin, loin is fatter.
+  Trimming excess fat is optional. Note: Fillet is not the same as pork loin. Fillet is long and thin, loin is fatter.
   For loin, try this Slow Cooker Honey Butter Pork Loin recipe.'
 - '2. Subs: Cider vinegar - white wine vinegar, rice vinegar or champagne vinegar. OR 2 tbsp normal white vinegar. Soy Sauce
   - Use light or all purpose. Do not use dark soy sauce or sweet soy sauce.'
@@ -55,5 +55,5 @@ notes:
 - '* For no pink (pictured), take it out of the oven when the internal temperature of the pork is 68C - around 16 to 18 minutes.
   After 5 minutes rest, it will be 70C which is just cooked beyond pink (ie optimum juiciness without pinkness).'
 - '* For a slight blush of pink, take it out of the oven when the internal temperature of the pork is 65C - takes 13 minutes.
-  After 5 minute rest, it will be 68C (which is just pink, as juicy as pork tenderloin can be).'
+  After 5 minute rest, it will be 68C (which is just pink, as juicy as pork fillet can be).'
 ---

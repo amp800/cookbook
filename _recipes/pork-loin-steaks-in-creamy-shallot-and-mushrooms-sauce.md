@@ -16,14 +16,14 @@ total_time: '20'
 ingredients:
 - 4 pork loin steaks
 - 1 tbsp olive oil
-- 2 shallots (chopped)
+- 2 eschalots (chopped)
 - 2-3 large field mushrooms (or portobello mushrooms (chopped))
 - 2 rosemary sprigs (chopped)
 - a splash of cognac (or brandy (optional))
 - 1 tbsp flour (if you using cream instead of creme fraiche)
 - 80 mL /1/4 cup stock (pork (or chicken))
 - 1 tbsp whole-grain mustard
-- 200 g / 2/3 cup creme fraiche (or heavy cream)
+- 200 g / 2/3 cup creme fraiche (or thickened cream)
 - salt
 - salt and pepper to taste
 # ---

@@ -16,10 +16,10 @@ ingredients:
 - 30 mL (1 1/2 tbsp) olive oil, divided
 - 1 block (about 400 g) extra firm tofu
 - 1 cup (60 g) panko breadcrumbs
-- kosher salt
+- salt
 - 1/4 cup plain flour (keep separate from other plain flour)
 - 1/4 cup + 11/2 tbsp flour (32 g + 16 g), divided
-- 1 1/2 tbsp cornstarch
+- 1 1/2 tbsp cornflour
 - 1/2 tsp garlic powder
 - 1/4 tsp onion powder
 - 1/4 tsp ground cumin
@@ -39,7 +39,7 @@ directions:
 - Heat the 3 tsp of oil in a large skillet over medium heat. Stir in the panko, season with salt, and cook for 3 to
   4 minutes until golden brown, stirring frequently. Set aside in a shallow dish.
 - In a separate shallow dish, combine ¼ cup flour with the cornstarch, garlic powder, onion powder, cumin, smoked paprika,
-  and pepper and season with ½ tsp of kosher salt. Whisk in the sparkling water or beer and soy sauce and set aside.
+  and pepper and season with ½ tsp of salt. Whisk in the sparkling water or beer and soy sauce and set aside.
 - Unwrap the tofu and cut into approximately 2 cm cubes. Scatter with the remaining 1½ tbsp of flour and toss to coat.
   Working with a few pieces at a time, dunk the tofu into the batter mixture then toss in the panko to coat. Transfer to the
   prepared sheet pan and continue until all the tofu has been used.

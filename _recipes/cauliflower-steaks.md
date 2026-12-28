@@ -17,7 +17,7 @@ ingredients:
 - 1/2 cup (125 mL) olive oil
 - 1/4 cup zaatar spice
 - 1/2 cup parsley
-- 1/2 cup coriander (cilantro)
+- 1/2 cup coriander
 - 3 garlic cloves
 - 6 green chillies
 - 1/2 tsp (2.5 mL) cumin

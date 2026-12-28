@@ -20,7 +20,7 @@ ingredients:
 - 75 mL hoisin sauce
 - 30 mL smooth peanut butter
 - 1/2 cups water
-- 5 mL sambal chili paste
+- 5 mL sambal chilli paste
 - 45 mL crushed peanuts (optional)
 # ---
 directions:
@@ -28,7 +28,7 @@ directions:
 - Add the rest of the ingredients except the chili paste (75 mL hoisin sauce, 30 mL smooth peanut butter, 1/2 cups water)
   and mix to combine.
 - Turn the heat up to medium high, and bring to a boil.
-- Once it hits a boil immediately shut off the heat and add the 5 mL sambal chili paste. The sauce will thicken a lot as it
+- Once it hits a boil immediately shut off the heat and add the 5 mL sambal chilli paste. The sauce will thicken a lot as it
   cools.
 - 'Optional: top with a little bit of 45 mL crushed peanuts split among each dipping bowl.'
 ---

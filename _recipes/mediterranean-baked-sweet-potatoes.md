@@ -16,8 +16,8 @@ prep_time: '5'
 cook_time: '25'
 total_time: '30'
 ingredients:
-- 4 medium (~1/3 lb each) sweet potatoes*
-- 1 15-oz can chickpeas ((rinsed and drained))
+- 4 medium (about 150 g each) sweet potatoes*
+- 1 x 425 g can chickpeas ((rinsed and drained))
 - 1/2 tbsp olive oil
 - 1/2 tsp ground cumin
 - 1/2 tsp ground coriander
@@ -33,7 +33,7 @@ ingredients:
 - 1/4 cup chopped parsley ((minced))
 - 3 tbsp finely chopped red onion
 - 2 tbsp lemon juice
-- chili garlic sauce
+- chilli garlic sauce
 # ---
 directions:
 - Preheat oven to 200 degrees C and line a large baking sheet with foil.

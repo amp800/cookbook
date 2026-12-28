@@ -15,7 +15,7 @@ prep_time: '5'
 cook_time: '600'
 total_time: '605'
 ingredients:
-- 2.0 kg / 4 lb lamb leg, bone in ((note 1))
+- 2.0 kg lamb leg, bone in ((note 1))
 - 1 tsp salt
 - black pepper
 - 2 large garlic cloves (minced)

@@ -18,20 +18,20 @@ ingredients:
 - 1 tsp vanilla bean paste ((or extract))
 - 1/3 cup superfine/caster sugar ((note 1))
 - 1/4 cup / 60 g egg yolks (~4 large eggs) ((note 2))
-- 3 1/2 tbsp cornflour / cornstarch
-- 30 g / 2 tbsp unsalted butter (cold, cut into 1 cm / 1/2" cubes)
+- 3 1/2 tbsp cornflour
+- 30 g / 2 tbsp unsalted butter (cold, cut into 1 cm cubes)
 - 'CAKE - WET:'
 - 1/2 cup superfine/caster sugar ((note 1))
 - 1/4 cup canola oil ((or other neutral oil))
 - 1 large egg ((note 3))
-- 1/2 cup plain yogurt ((note 4))
+- 1/2 cup plain yoghurt ((note 4))
 - 1/2 tsp vanilla extract
 - 2 tsp lemon zest (finely grated (1 large lemon))
 - 'CAKE - DRY:'
 - 1 cup flour (plain / all-purpose)
 - 2 tsp baking powder
 - pinch of salt
-- 'BLUEBERRIES: 250 g / 8 oz blueberries (fresh (or frozen (do not thaw)))'
+- 'BLUEBERRIES: 250 g blueberries (fresh (or frozen (do not thaw)))'
 # ---
 directions:
 - 'PREPARE:'

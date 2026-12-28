@@ -23,7 +23,7 @@ ingredients:
 - Salt
 - 2 cups cooked white rice
 - 2 poached eggs (optional)
-- Sliced scallions
+- Sliced spring onions
 - Beni-shoga (see note)
 - Togarashi (see note)
 # ---

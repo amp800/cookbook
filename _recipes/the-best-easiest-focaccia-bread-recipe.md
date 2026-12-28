@@ -16,8 +16,8 @@ prep_time: '1080'
 cook_time: '30'
 total_time: '1110'
 ingredients:
-- 4 cups (512 g) all-purpose flour (or bread flour), see notes above
-- 2 tsp (10 g) kosher salt
+- 4 cups (512 g) plain flour (or bread flour), see notes above
+- 2 tsp (10 g) salt
 - 2 tsp (8 g) instant yeast, see notes above if using active dry
 - 2 cups (455 g) lukewarm water, made by combining 1/2 cup boiling water with 1 1/2 cups cold water
 - 4 tbsp olive oil, divided
@@ -40,7 +40,7 @@ directions:
   not split if using the 9×13-inch pan). Place one piece into one of the prepared pans. Roll the dough ball in the oil to
   coat it all over, forming a rough ball. Repeat with the remaining piece. Let the dough balls rest for 3 to 4 hours depending
   on the temperature of your kitchen (Note: no need to cover for this room temperature rise).'
-- Set a rack in the middle of the oven and preheat it to 220°F. If using the rosemary, sprinkle it over the dough. Pour a
+- Set a rack in the middle of the oven and preheat it to 220°C. If using the rosemary, sprinkle it over the dough. Pour a
   tbsp of oil over each round of dough (or two tbsp if using a 9×13-inch pan). Rub your hands lightly in the
   oil to coat, then, using all of your fingers, press straight down to create deep dimples. If necessary, gently stretch the
   dough as you dimple to allow the dough to fill the pan. Sprinkle with flaky sea salt all over.

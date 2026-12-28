@@ -16,13 +16,13 @@ cook_time: '15'
 total_time: '25'
 ingredients:
 - 4 bacon slices (sliced, fat & rind removed)
-- 2/3 cup plain flour / all purpose flour
-- 2 tbsp cornstarch / cornflour
+- 2/3 cup plain flour
+- 2 tbsp cornflour
 - 1/2 cup warm water
 - 1 tsp dashi powder (dissolved in the warm water)
 - 3 eggs
-- 1/4 cabbage (wombok / napa - finely shredded)
-- 1-2 spring onion / green onion (sliced (half for batter & half for garnish))
+- 1/4 cabbage (wombok - finely shredded)
+- 1-2 spring onions (sliced (half for batter & half for garnish))
 - 1/2 cup corn (tinned)
 - 1 tbsp vegetable oil (for cooking)
 - 2 tbsp kewpie mayonnaise

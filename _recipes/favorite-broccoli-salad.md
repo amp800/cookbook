@@ -16,7 +16,7 @@ prep_time: '20'
 cook_time: '0'
 total_time: '20'
 ingredients:
-- 1 lb broccoli florets (from 1 1/2 lb broccoli stalks), thinly sliced and then roughly chopped (see photos)
+- 450 g broccoli florets (from about 700 g broccoli stalks), thinly sliced and then roughly chopped (see photos)
 - 1/2 cup raw sunflower seeds (or slivered almonds)
 - 1/2 cup finely chopped red onion
 - 1 apple

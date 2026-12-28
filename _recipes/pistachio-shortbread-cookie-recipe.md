@@ -16,9 +16,9 @@ prep_time: 5 mins
 cook_time: 20 mins
 total_time: 1 hr 25 mins
 ingredients:
-- 227 g (2 sticks) Salted Butter, (room temperature)
-- 100 g (1/2 cup) Granulated Sugar
-- 250 g (2 cups) All-purpose Flour
+- 230 g salted butter, (room temperature)
+- 100 g (1/2 cup) white sugar
+- 250 g (2 cups) plain flour
 - 120 g (1 cup) Pistachios, (without shells)
 - 113 g Dark Chocolate
 # ---

@@ -81,7 +81,7 @@ def main():
     slug = unique_slug(title)
     user_tags = [t.strip() for t in args.tags.split() if t.strip()]
     gemini_tags = [str(t).strip().lower() for t in as_list(data.get("tags"))]
-    all_tags = sorted(set(gemini_tags + user_tags))
+    all_tags = sorted(set(gemini_tags + user_tags + ["to_check"]))
 
     fm = {
         "date_added": date.today(),

@@ -33,7 +33,7 @@ ingredients:
 - 2 cups baby spinach, roughly chopped
 - 1 bunch fresh parsley, roughly chopped
 - 1 bunch fresh coriander, roughly chopped
-- greek yogurt
+- greek yoghurt
 # ---
 directions:
 - 'MAKE THE CARAMELISED ONION GARNISH:'

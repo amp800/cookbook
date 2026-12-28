@@ -15,7 +15,7 @@ prep_time: '20'
 cook_time: '10'
 total_time: '30'
 ingredients:
-- 125 g / 4 oz chang's pad thai dried rice sticks ((note 1))
+- 125 g chang's pad thai dried rice sticks ((note 1))
 - 1 1/2 tbsp tamarind puree (not concentrate (note 2))
 - 3 tbsp (packed) brown sugar
 - 2 tbsp fish sauce ((note 3))
@@ -23,11 +23,11 @@ ingredients:
 - 2 - 3 tbsp vegetable (or canola oil)
 - 1/2 onion (sliced (brown, yellow))
 - 2 garlic cloves (finely chopped)
-- 150 g /5 oz chicken breast (or thigh) (thinly sliced)
+- 150 g chicken breast (or thigh) (thinly sliced)
 - 2 eggs (lightly whisked)
 - 1 1/2 cups of beansprouts
-- 1/2 cup firm tofu, cut into 3cm / 1 1/4" batons (see photo)
-- 1/4 cup garlic chives, cut into 3cm / 1 1/4" pieces
+- 1/2 cup firm tofu, cut into 3 cm batons (see photo)
+- 1/4 cup garlic chives, cut into 3 cm pieces
 - 1/4 cup finely chopped peanuts
 - frozen vegetables
 - lime wedges ((essential))

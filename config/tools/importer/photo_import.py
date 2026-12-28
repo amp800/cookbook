@@ -231,7 +231,7 @@ def main():
 
     user_tags = [t.strip() for t in args.tags.split() if t.strip()]
     gemini_tags = [str(t).strip().lower() for t in as_list(data.get("tags"))]
-    all_tags = sorted(set(gemini_tags + user_tags))
+    all_tags = sorted(set(gemini_tags + user_tags + ["to_check"]))
 
     # Rename the uploaded photo to match the recipe slug (the commit step
     # picks up the rename together with the new .md file).

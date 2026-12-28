@@ -16,20 +16,20 @@ prep_time: '10'
 ingredients:
 - 1 cup (175 g) dry chickpeas, soaked overnight
 - 3 garlic cloves, smashed
-- 4 green onions, roughly chopped
+- 4 spring onions, roughly chopped
 - 1 handful parsley
-- 1 handful coriander (cilantro) leaves
+- 1 handful coriander leaves
 - 1 lemon, zested
 - 1/2 tsp crushed red pepper flakes
 - 2 1/2 tsp ground cumin
-- 1 tsp kosher salt
+- 1 tsp salt
 - 1 tsp baking powder
 - 1/4 cup (or more if needed) plain (all-purpose) flour
 - 1 1/2-2 cups canola oil
 - 1/4 red onion, thinly sliced
 - 1/4 cup red (or white wine vinegar)
 - 1/2 tsp sugar
-- kosher salt
+- salt
 - 1/2 cup tahini
 - 1 garlic clove, finely minced
 - 1 lemon, juiced

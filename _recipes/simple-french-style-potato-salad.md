@@ -17,11 +17,11 @@ cook_time: '20'
 total_time: '30'
 ingredients:
 - 'POTATOES & VEGETABLES:'
-- 2 lb baby yellow potatoes ((we used half yellow, half red))
+- 900 g baby potatoes ((we used half yellow, half red))
 - 1 pinch salt
 - 1 pinch sea salt and black pepper
 - 1 tbsp apple cider vinegar
-- 1 cup diced green onion
+- 1 cup diced spring onion
 - 1/4 cup fresh chopped parsley ((optional))
 - 'DRESSING:'
 - 2 1/2 tbsp spicy brown mustard ((or dijon mustard))

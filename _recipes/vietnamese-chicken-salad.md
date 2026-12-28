@@ -17,15 +17,15 @@ description: 'Big, juicy, slaw-like salad with chicken, and singing with signatu
 yield: 3 servings
 prep_time: '15'
 ingredients:
-- 350 g /12 oz cooked chicken (cut into thin batons (2 large cooked breasts, note 1))
-- 6 heaped cups wombok cabbage ((napa cabbage), finely shredded (note 2))
+- 350 g cooked chicken (cut into thin batons (2 large cooked breasts, note 1))
+- 6 heaped cups wombok cabbage (finely shredded (note 2))
 - 1/2 red onion (very finely sliced (so it's floppy))
-- 1 red capsicum / bell pepper (finely sliced into thin batons)
-- 2 cucumbers (remove seeds then finely sliced into half moons (or 1 long continental/english cucumber))
+- 1 red capsicum (finely sliced into thin batons)
+- 2 cucumbers (remove seeds then finely sliced into half moons (or 1 long continental cucumber))
 - 1 large carrot (peeled then julienned (i use a shredder))
 - 1 large chilli (deseeded then julienned, optional (note 3))
 - 1 cup (tightly packed) mint leaves (large leaves roughly torn by hand (note 4))
-- 1 cup (tightly packed) coriander/cilantro leaves ((note 4))
+- 1 cup (tightly packed) coriander leaves ((note 4))
 - 2 tbsp lime juice
 - 2 tbsp rice vinegar
 - 1/4 cup fish sauce ((sub light (or all purpose soy sauce)))

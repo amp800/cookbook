@@ -18,9 +18,9 @@ prep_time: '30'
 cook_time: '140'
 total_time: '170'
 ingredients:
-- 5 kg / 10 lb leg ham, (bone in, skin on (note 1))
-- 5 kg / 10 lb leg ham, (bone in, skin on (note 1))
-- 5 kg / 10 lb leg ham, (bone in, skin on (note 1))
+- 5 kg leg ham, (bone in, skin on (note 1))
+- 5 kg leg ham, (bone in, skin on (note 1))
+- 5 kg leg ham, (bone in, skin on (note 1))
 - 30 cloves ((for studding the ham, optional - mainly for decorative purposes))
 - 30 cloves ((for studding the ham, optional - mainly for decorative purposes))
 - 30 cloves ((for studding the ham, optional - mainly for decorative purposes))

@@ -14,8 +14,8 @@ description: This is a very classic, traditional dish from Korea. It is becoming
   Korean and it makes all the difference! This recipe makes enough for 2 to 3 people, served with rice as a main.
 yield: 2 servings
 ingredients:
-- 14 oz / 400 g thinly sliced beef (any good quality tender cut suitable for grilling (Note 1)
-- 1 scallion/shallot stem (green and white part separated, both finely sliced (Note 2)
+- 400 g thinly sliced beef (any good quality tender cut suitable for grilling (Note 1)
+- 1 spring onion stem (green and white part separated, both finely sliced (Note 2)
 - 1/2 large onion (brown, yellow or white), peeled and thinly sliced)
 - 1/2 medium carrot (peeled, cut vertically then cut into thin slices on the diagonal)
 - 1 tbsp cooking oil (I use peanut or vegetable oil)

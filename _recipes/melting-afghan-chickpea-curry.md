@@ -27,9 +27,9 @@ ingredients:
 - 1/2 cup dried red split lentils (Note 1)
 - 1 cup water
 - 1 L vegetable stock (low sodium)
-- 1/2 tsp cooking / kosher salt
+- 1/2 tsp salt
 - 3 x 400g/14oz cans chickpeas (drained (Note 2)
-- 1/4 tsp baking soda / bi-carbonate soda (makes chickpeas creamy, optional)
+- 1/4 tsp bicarbonate of soda (makes chickpeas creamy, optional)
 - 1 tbsp coriander powder
 - 1 tbsp cumin powder
 - 1 1/2 tsp turmeric powder
@@ -37,8 +37,8 @@ ingredients:
 - 2 cinnamon sticks (sub 1/2 tsp powder, add with other spices)
 - 1/4 tsp ground cloves
 - Basmati rice (and/or Afghan bread (Note 4), or other flatbread)
-- Yogurt (I like to slightly thin with water so it can be drizzled)
-- Fresh coriander / cilantro leaves (roughly chopped)
+- Yoghurt (I like to slightly thin with water so it can be drizzled)
+- Fresh coriander leaves (roughly chopped)
 # ---
 directions:
 - 'Sauté: Melt the unsalted butter in a large pot over medium high heat. Add the onion, ginger, garlic and bay leaves. Cook

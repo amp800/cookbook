@@ -16,7 +16,7 @@ yield: 10 servings
 ingredients:
 - '### Hazelnut & Apple Stuffing (For 2 Pork Tenderloins)'
 - 50g unsalted butter (plus 1 tbsp olive oil)
-- 1 small brown onion or 2 shallots, finely diced
+- 1 small brown onion or 2 eschalots, finely diced
 - 2 cloves garlic, minced
 - 1 crisp green apple (such as Granny Smith), peeled, cored, and finely diced
 - 60g roasted hazelnuts, roughly chopped

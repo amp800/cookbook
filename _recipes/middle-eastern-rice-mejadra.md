@@ -23,7 +23,7 @@ ingredients:
 - 1 1/2 tbsp coriander seeds (or 1 1/2 tsp ground coriander)
 - 1 cup basmati (or long grain rice (), uncooked)
 - 1 1/4 cup / 315 mL water (see notes)
-- 400 g / 14 oz canned brown lentils, drained (1 can) (drained)
+- 400 g canned brown lentils, drained (1 can)
 - 1/2 tsp ground turmeric
 - 1 1/2 tsp ground cinnamon
 - 1 tsp sugar

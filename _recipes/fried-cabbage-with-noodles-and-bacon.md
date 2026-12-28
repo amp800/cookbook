@@ -14,15 +14,15 @@ prep_time: '5'
 cook_time: '10'
 total_time: '15'
 ingredients:
-- kosher salt
+- salt
 - 3 cups short-cut angel hair pasta (see notes)
 - 1 tbsp extra-virgin olive oil
-- 8 oz bacon, chopped into 1/2-inch pieces
+- 225 g bacon, chopped into 1 cm pieces
 - 2 garlic cloves, finely minced
-- 1 yellow onion, halved and sliced 1/4 inch thick
-- 5 heaped tightly packed cups (14 oz) sliced green cabbage (1/4 inch thick)
+- 1 brown onion, halved and sliced 5 mm thick
+- 5 heaped tightly packed cups sliced green cabbage (5 mm thick)
 - 1 tbsp unsalted butter
-- 1/3 tightly packed cup (1 oz) finely grated parmesan, plus extra to serve
+- 1/3 tightly packed cup finely grated parmesan, plus extra to serve
 - 1 1/2 tsp coarsely ground black pepper (or 1/2 tsp finely ground)
 - 1 tbsp fresh lemon juice
 # ---

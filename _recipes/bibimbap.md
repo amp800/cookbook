@@ -20,16 +20,16 @@ ingredients:
 - 4 eggs
 - 2 tsp sesame seeds
 - 'KOREAN BEEF & MARINADE:'
-- 250 g /8 oz beef tenderloin (or thick steak (), very finely sliced (subs note 2))
+- 250 g beef tenderloin (or thick steak), very finely sliced (subs note 2)
 - 1/4 green apple (grated using box grater (note 3))
 - 3 garlic cloves (minced)
 - 1 tbsp soy sauce (light (or all purpose (note 4)))
 - 1 tbsp honey ((or brown sugar))
 - 2 tsp sesame oil (toasted (note 9))
 - 'VEGETABLES:'
-- 2 carrots (large, cut into 5 x 0.5cm/2 x 1/5" batons)
-- 2 zucchini (large, cut into 5 x 0.5cm/2 x 1/5" batons)
-- 1 bunch of spinach (cut into 5cm/2" lengths)
+- 2 carrots (large, cut into 5 x 0.5 cm batons)
+- 2 zucchini (large, cut into 5 x 0.5 cm batons)
+- 1 bunch of spinach (cut into 5 cm lengths)
 - 8 dried shiitake mushrooms (large (note 5))
 - 4 cups bean sprouts
 - 2 tsp garlic (minced (3 cloves))

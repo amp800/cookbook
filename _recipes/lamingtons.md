@@ -18,7 +18,7 @@ cook_time: '25'
 total_time: '65'
 ingredients:
 - 'BUTTER SPONGE:'
-- 125 g / 4.5 oz unsalted butter (softened)
+- 125 g unsalted butter (softened)
 - 1 cup (220 g) caster sugar
 - 1/2 tsp vanilla extract
 - 3 eggs (room temperature)

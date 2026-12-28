@@ -25,11 +25,11 @@ ingredients:
 - 1 1/4 tsp salt
 - 1/2 tsp black pepper
 - 1 cup dried lentils (green (or brown (or any other dried lentils)
-- 400 mL / 14 oz coconut milk (full fat)
-- 400 g / 14 oz canned tomato (crushed (or diced))
+- 400 mL coconut milk (full fat)
+- 400 g canned tomato (crushed (or diced))
 - 3 cups (750 mL) water
-- 1/2 cup coriander/cilantro (finely chopped)
-- yogurt (optional)
+- 1/2 cup coriander (finely chopped)
+- yoghurt (optional)
 - basmati rice ((or other rice))
 # ---
 directions:

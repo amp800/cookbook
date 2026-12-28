@@ -22,11 +22,11 @@ ingredients:
 - 500 g zucchinis
 - 1/4 tsp salt
 - 'BATTER:'
-- 3/4 cup scallions/shallots (finely sliced (white and pale green parts only))
+- 3/4 cup spring onions (finely sliced (white and pale green parts only))
 - 2 garlic cloves, minced
 - 1 cup panko breadcrumbs
 - 2 eggs (lightly beaten)
-- 150 g / 5 oz feta cheese (crumbled)
+- 150 g feta cheese (crumbled)
 - 1/2 cup parmesan cheese ((or shredded cheddar (or tasty cheese)))
 - 1 tbsp dried oregano
 - 1/2 cup plain flour

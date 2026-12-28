@@ -16,14 +16,14 @@ prep_time: '20'
 cook_time: '60'
 total_time: '80'
 ingredients:
-- 3/4 cup granulated sugar (144 g)
-- 4 oz unsalted butter (room temperature, 113 g)
+- 3/4 cup white sugar (144 g)
+- 110 g unsalted butter (room temperature)
 - 4 large eggs
 - 1 tsp pure vanilla extract
 - 1 tsp pure almond extract
 - 2 1/2 cup almond flour (280 g, packed)
 - 1 tsp baking powder
-- 1/4 tsp kosher salt
+- 1/4 tsp salt
 - 2 medium pears (cored & sliced)
 - 1 - 2 tbsp sliced almonds (for topping, optional)
 # ---

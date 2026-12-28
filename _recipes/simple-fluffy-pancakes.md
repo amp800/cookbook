@@ -16,7 +16,7 @@ prep_time: '5'
 cook_time: '15'
 total_time: '20'
 ingredients:
-- 2 cups / 300 g plain / all purpose flour ((note 1))
+- 2 cups / 300 g plain flour ((note 1))
 - 4 tsp baking powder ((note 1))
 - 1/4 cup / 55 g white sugar ((caster / super fine is best but not essential))
 - pinch of salt

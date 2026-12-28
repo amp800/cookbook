@@ -15,9 +15,9 @@ prep_time: '45'
 cook_time: '100'
 total_time: '205'
 ingredients:
-- 3 cups all-purpose flour
+- 3 cups plain flour
 - 1 tsp salt
-- 1 cup cold unsalted butter (diced into ½-inch (1 centimeter) cubes)
+- 1 cup cold unsalted butter (diced into 1 cm cubes)
 - 3 tbsp ice-cold water (plus more if needed)
 - 1 large egg
 - 1 large egg yolk mixed with a splash of water (for egg wash)
@@ -36,9 +36,9 @@ ingredients:
 - 1 large carrot (peeled)
 - 1 leek (trimmed and washed)
 - ¼ cup unsalted butter (diced, plus an extra knob for the leeks)
-- ½ cup all-purpose flour
+- ½ cup plain flour
 - 2½ cup reserved chicken poaching stock
-- ½ cup heavy cream
+- ½ cup thickened cream
 - 1 tsp Dijon mustard
 - 1 tsp Worcestershire sauce
 - salt (to taste)

@@ -15,39 +15,38 @@ prep_time: '20'
 cook_time: '70'
 total_time: '90'
 ingredients:
-- 1 small whole chicken (3-4 lbs) (or sub chicken pieces (see notes))
-- 1 1/2 lbs potatoes (yukon (or reds)), thinly sliced (1/4 inch thick)
+- 1 small whole chicken (1.4–1.8 kg) (or sub chicken pieces (see notes))
+- 700 g potatoes (brushed or red-skinned), thinly sliced (5 mm thick)
 - 2 dried ancho chilies-rehydrated
 - 2 tbsp smoked paprika
 - 6 cloves garlic
-- 1 tbsp kosher salt
+- 1 tbsp salt
 - 1 tsp ground coriander
 - 1/4 cup plus 1 tbsp sherry vinegar, red wine vinegar (or lemon juice)
 - 1/4 cup plus 1 tbsp olive oil
 - 1/2 tsp black pepper
-- 1 cup plain yogurt
-- 1 bunch cilantro – finely chopped
-- 1/2 tsp kosher salt
+- 1 cup plain yoghurt
+- 1 bunch coriander – finely chopped
+- 1/2 tsp salt
 - 1/2 tsp ground coriander
 - cracked pepper to taste
 - 1 tbsp lemon juice
 - 1 tbsp olive oil
 # ---
 directions:
-- Preheat oven to 425F
+- Preheat oven to 220°C
 - Rehydrate dried chilies in a small pot of simmering water on the stove for 20 minutes. Remove stem and seeds.
 - 'Butterfly the chicken: Rinse inside and out, removing innards. Pat dry. Place on a cutting board, breast down. Using sharp
   kitchen scissors, cut along both sides of the spine, remove and discard. Turn the chicken over, and placing your hand on
   the breast bone, press down hard with the palm of your hand, to flatten.'
 - Make the marinade by blending the marinade ingredients into a paste with a blender or food processor. Brush a layer of the
   marinade on the bottom of your large sheet pan.
-- Place the thinly sliced potatoes on top of the marinade and sprinkle with a generous pinch of kosher salt, overlapping slightly
-  but not too much.
+- Place the thinly sliced potatoes on top of the marinade and sprinkle with a generous pinch of salt, overlapping slightly but not too much.
 - Brush all sides and crevasses of the chicken with the marinade, coating fairly heavily. (You will add more marinade during
   cooking, so be sure to save the remaining.) Place chicken, skin side down on the potatoes and place in the hot oven.
 - Turn chicken over after 15 minutes, and place back in the oven. After 15 minutes, brush more marinade all over the chicken
   on the skin side, really lathering it up. Return to the oven and bake until cooked through another 15-30 minutes, or until
-  leg/ thigh reaches an internal temperature of 165 F. The bigger the chicken, the longer this will take. ( A large, 5-6 lb
+  leg/ thigh reaches an internal temperature of 75°C. The bigger the chicken, the longer this will take. ( A large, 5-6 lb
   chicken may take an additional 20 minutes!) To crisp the skin and get it deeply brown, broil for a few minutes. A little
   char is good here!!! Remove chicken when done and let rest 5-10 minutes before serving. You can continue to cook the potatoes
   or crisp them up ( with broiler) while resting the chicken and cutting it into pieces.

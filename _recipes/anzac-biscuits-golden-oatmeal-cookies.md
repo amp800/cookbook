@@ -15,13 +15,13 @@ prep_time: '15'
 cook_time: '15'
 total_time: '30'
 ingredients:
-- 1 cup plain flour ((all purpose flour))
+- 1 cup plain flour
 - 1 cup rolled oats
 - 1 cup desiccated coconut (unsweetened)
 - 3/4 cup white sugar (preferably caster / superfine)
-- 150 g / 5 oz unsalted butter
+- 150 g unsalted butter
 - 4 tbsp golden syrup ((note 1))
-- 1 tsp baking soda ((bicarbonate soda))
+- 1 tsp bicarbonate of soda
 # ---
 directions:
 - Preheat oven to 180°C (160°C fan forced)

@@ -24,21 +24,21 @@ ingredients:
 - 2 garlic cloves (minced)
 - 2 eggs
 - 1 tsp black pepper
-- 300g / 10 oz Danish feta (soft feta, Note 2)
+- 300 g Danish feta (soft feta, Note 2)
 - 2 cups (200g) shredded mozzarella cheese (Note 3)
 - 1 tbsp olive oil
 - 2 garlic cloves (minced)
 - 1 onion (finely chopped)
-- 500g / 1 lb beef or lamb mince (ground)
-- 1 capsicum / bell pepper (chopped)
-- 90g / 3 oz baby spinach
+- 500 g beef or lamb mince
+- 1 capsicum (chopped)
+- 90 g baby spinach
 - 1.5 tsp cumin powder
 - 1 tsp paprika
 - 1/2 tsp cayenne (adjust spiciness to taste)
 - 3/4 tsp salt
 - 3/4 tsp each salt and pepper
 - 1 tbsp water
-- 120g / 4 oz Danish feta (Note 2)
+- 120 g Danish feta (Note 2)
 - 1 - 1.5 tbsp olive oil (per gozleme)
 - Lemon wedges (optional)
 # ---

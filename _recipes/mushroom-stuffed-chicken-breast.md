@@ -15,19 +15,19 @@ prep_time: '15'
 cook_time: '30'
 total_time: '45'
 ingredients:
-- 2 x 220 g / 7 oz chicken breast (skinless boneless (note 1))
+- 2 x 220 g chicken breast (skinless boneless (note 1))
 - 3/4 tsp salt
 - 1/4 tsp pepper
 - 30 g / 2 tbsp unsalted butter
-- 200 g / 7 oz mushrooms (sliced 3mm (1/8″) thick (~2 heaped cups))
+- 200 g mushrooms (sliced 3 mm thick (~2 heaped cups))
 - 2 garlic cloves (finely minced)
 - 1/2 tsp thyme leaves ((note 2))
 - 2 cups baby spinach ((note 3))
-- 80 g / 3 oz mozzarella (sliced (or other melting cheese))
+- 80 g mozzarella (sliced (or other melting cheese))
 - 1 tbsp olive oil
 # ---
 directions:
-- Preheat oven to 200°C (180°F fan).
+- Preheat oven to 200°C (180°C fan).
 - Cut pockets into each chicken breast, being sure not to cut all the way through (see photos in post). Cut on the side with
   the fold in the meat, to keep the smooth side intact
 - Season the inside and outside of the chicken with half the salt and pepper.

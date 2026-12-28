@@ -17,21 +17,21 @@ prep_time: '15'
 cook_time: '45'
 total_time: '60'
 ingredients:
-- 2 cups (500 mL) chicken stock / broth
+- 2 cups (500 mL) chicken stock
 - 1 cup (250 mL) water
 - 3 chicken drumsticks ((note 1))
 - 1 1/2 tbsp oil
 - 2 garlic cloves (minced)
-- 2 cm / 4/5" piece of ginger (finely grated)
+- 2 cm piece of ginger (finely grated)
 - 1 lemongrass (white part grated, (note 2))
 - 2 birds eye chillis (finely chopped (note 3))
 - 1/2 cup (175 g) laksa paste ((note 4))
-- 400 g / 14 oz can coconut milk ((note 5))
+- 400 g can coconut milk ((note 5))
 - 2 tsp fish sauce ((sub soy))
-- 50 g / 1.5 oz vermicelli noodles (dried)
-- 100 g / 3.5 oz hokkien noodles ((optional, note 6))
-- 80 g / 2.5 oz bean sprouts
-- 80 g / 2.5 oz tofu puffs (cut in half (note 7))
+- 50 g vermicelli noodles (dried)
+- 100 g hokkien noodles ((optional, note 6))
+- 80 g bean sprouts
+- 80 g tofu puffs (cut in half (note 7))
 - 1/2 tsp sugar (white)
 - 1 1/2 tsp soy sauce (light (or all purpose))
 - 1/2 garlic clove (minced)
@@ -39,7 +39,7 @@ ingredients:
 - 1 tbsp sriracha sauce ((or other chilli sauce))
 - 1 tbsp chilli paste from jar ((or more sriracha))
 - 1 tbsp vegetable oil ((any plain oil))
-- fresh coriander / cilantro ((recommended))
+- fresh coriander ((recommended))
 - lime wedges ((recommended))
 - crispy fried shallots (optional (note 8))
 - finely sliced red chilli (optional)

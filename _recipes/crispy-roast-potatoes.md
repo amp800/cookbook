@@ -15,9 +15,9 @@ prep_time: '10'
 cook_time: '50'
 total_time: '60'
 ingredients:
-- 1 kg (2.25 lbs) floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
-- 1 kg (2.25 lbs) floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
-- 1 kg (2.25 lbs) floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
+- 1 kg floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
+- 1 kg floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
+- 1 kg floury potatoes (- such as maris piper (or red-skinned rooster potatoes))
 - 120 g (1/2 cup) lard (or duck fat ((use vegetable oil instead for a vegetarian version)))
 - 120 g (1/2 cup) lard (or duck fat ((use vegetable oil instead for a vegetarian version)))
 - 120 g (1/2 cup) lard (or duck fat ((use vegetable oil instead for a vegetarian version)))

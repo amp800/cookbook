@@ -15,18 +15,18 @@ prep_time: '90'
 cook_time: '40'
 total_time: '130'
 ingredients:
-- 1 cup all-purpose flour
+- 1 cup plain flour
 - 1 1/2 tsp baking powder
 - 1/4 tsp salt
 - 5 large eggs (separated)
-- 1 cup granulated sugar (divided)
-- 1/3 cup whole milk
+- 1 cup white sugar (divided)
+- 1/3 cup full-cream milk
 - 1 tsp vanilla extract
-- 12 oz can evaporated milk
-- 14 oz can sweetened condensed milk
-- 1/4 cup whole milk
-- 1 pint heavy whipping cream
-- 3 tbsp powdered sugar
+- 1 x 375 mL can evaporated milk
+- 1 x 395 g can sweetened condensed milk
+- 1/4 cup full-cream milk
+- 475 mL thickened cream
+- 3 tbsp icing sugar
 - 1/2 tsp vanilla extract
 - ground cinnamon (for topping)
 # ---

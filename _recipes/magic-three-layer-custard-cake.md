@@ -18,10 +18,10 @@ ingredients:
 - 4 eggs (yolks and whites separated (at room temperature))
 - 3/4 cup (150 g) sugar ((ordinary (or caster sugar)))
 - 1 tsp vanilla extract
-- 1 stick (4 oz / 125 g / 1/2 cup) unsalted butter (melted)
-- 3/4 cup (4 oz / 115 g) plain all purpose flour
-- 2 cups (500 mL / 1 pint) milk ((lukewarm) (full fat (or low fat but not zero fat)))
-- icing sugar ((powdered sugar), for dusting)
+- 125 g unsalted butter (melted)
+- 3/4 cup (115 g) plain flour
+- 2 cups (500 mL) milk ((lukewarm) (full fat (or low fat but not zero fat)))
+- icing sugar (for dusting)
 - fresh strawberries
 - whipped cream
 # ---

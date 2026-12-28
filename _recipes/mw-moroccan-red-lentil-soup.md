@@ -25,13 +25,13 @@ ingredients:
 - 1/4 tsp. ground cinnamon
 - 1/2 tsp. sea salt
 - Dash of pepper
-- 8 cups vegetable broth, low sodium if possible
+- 8 cups vegetable stock, low sodium if possible
 - 1-15oz can crushed tomatoes (or diced tomatoes)
 - 2 cups red lentils, picked over, washed and rinsed until water runs clean
 - 1 lemon, juiced
 - Pinch of red pepper flakes
 - 4 Tbsp. fresh flat-leaf parsley, chopped
-- 1 Tbsp. fresh cilantro, chopped
+- 1 Tbsp. fresh coriander, chopped
 # ---
 directions:
 - Heat oil in a dutch oven over medium-high heat. Add the onions, carrots and celery and sauté until tender (about 3-4 minutes).

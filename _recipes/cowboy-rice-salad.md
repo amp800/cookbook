@@ -28,13 +28,13 @@ ingredients:
 - 3/4 tsp salt
 - black pepper
 - 'SALAD:'
-- 1 red capsicum/bell pepper (diced)
-- 1 green capsicum/bell pepper (diced)
+- 1 red capsicum (diced)
+- 1 green capsicum (diced)
 - 1 small red onion (chopped)
-- 1 x 400 g (14 oz) corn kernels (drained)
-- 1 x 400 g (14 oz) black beans (drained and rinsed)
+- 1 x 400 g corn kernels (drained)
+- 1 x 400 g black beans (drained and rinsed)
 - 3 tomatoes (watery seeds removed then diced)
-- 1 cup coriander/cilantro leaves (roughly chopped (note 2))
+- 1 cup coriander leaves (roughly chopped (note 2))
 # ---
 directions:
 - Place Dressing ingredients in a jar, shake. Taste test, adjust to your taste.

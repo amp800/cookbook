@@ -1761,7 +1761,7 @@ async function saveEdit() {
     );
 
     if (resp.status === 204) {
-      status.textContent = '✓ Saved — the site rebuilds in ~30 seconds. Refresh to see changes.';
+      status.textContent = '✓ Saved — the site rebuilds in about one minute. Refresh to see changes.';
       status.className = 'ok';
     } else {
       var body = {};
@@ -1823,7 +1823,7 @@ async function deleteRecipe() {
     );
 
     if (resp.status === 204) {
-      status.textContent = '✓ Deleted — the site rebuilds in ~30 seconds. Taking you home…';
+      status.textContent = '✓ Deleted — the site rebuilds in about one minute. Taking you home…';
       status.className = 'ok';
       delBtn.disabled = true;
       setTimeout(function () {

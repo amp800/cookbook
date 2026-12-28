@@ -19,10 +19,10 @@ cook_time: '40'
 total_time: '60'
 ingredients:
 - 10 mL olive oil
-- 4 scallions, (diced)
+- 4 spring onions, (diced)
 - 285gm baby spinach, (rough chop)
 - 30 mL dill, (chopped)
-- 1 cup all purpose flour
+- 1 cup plain flour
 - 5 mL baking powder
 - 5 mL salt
 - 1 cup milk

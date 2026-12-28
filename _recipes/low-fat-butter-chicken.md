@@ -22,7 +22,7 @@ ingredients:
 - 1 tsp dried coriander
 - 2 tsp paprika
 - 1/2 tsp cumin
-- 1/8 tsp chili powder
+- 1/8 tsp chilli powder
 - 2 tsp chicken stock powder
 - 4 tbsp tomato paste
 - 1 tbsp cornflour

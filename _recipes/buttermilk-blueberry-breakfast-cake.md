@@ -23,14 +23,14 @@ ingredients:
 - 1 cup (214 g) sugar (set aside 15 mL for sprinkling)
 - 1 egg, room temperature
 - 5 mL. vanilla
-- 2 cups (256 g) all-purpose flour (set aside 1/4 cups of this to toss with the blueberries)
+- 2 cups (256 g) plain flour (set aside 1/4 cups of this to toss with the blueberries)
 - 10 mL. baking powder
-- 5 mL. kosher salt (I like 6.25 mL)
+- 5 mL salt (I like 6.25 mL)
 - 2 cups fresh blueberries, picked over
 - ½ cups buttermilk, see FAQs below
 # ---
 directions:
-- Preheat the oven to 350ºF. Using a stand mixer or hand-held mixer, cream the butter with the lemon zest and the 1 cup minus
+- Preheat the oven to 180°C. Using a stand mixer or hand-held mixer, cream the butter with the lemon zest and the 1 cup minus
   15 mL of sugar until light and fluffy.
 - Add the egg and vanilla and beat until combined. Meanwhile, toss the blueberries with ¼ cups of flour, then whisk together
   the remaining flour, baking powder and salt.

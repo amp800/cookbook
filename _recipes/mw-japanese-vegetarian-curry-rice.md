@@ -15,8 +15,8 @@ description: Japanese Vegetarian Curry is a recipe requested by a reader. The co
 yield: 6 servings
 ingredients:
 - 1 potato (200g / 7.1oz), halved and cut into bite size pieces (about 12 pieces in total)
-- 100g/3.5oz carrot (cut into 2cm / 3/4" thick discs (note 1)
-- 100g/3.5oz Zucchini (cut into 2cm / 3/4" thick discs)
+- 100 g carrot (cut into 2 cm thick discs (note 1)
+- 100 g Zucchini (cut into 2 cm thick discs)
 - 2 tsp vegetable stock powder (note 2)
 - salt
 - 1 sweet red apple (grated (optional)

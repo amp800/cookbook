@@ -11,7 +11,7 @@ tags:
 description: Quick and easy decadent dessert
 yield: 20 servings
 ingredients:
-- 2/3 cup (100 g) self-raising (self-rising) flour, sifted
+- 2/3 cup (100 g) self-raising flour, sifted
 - 1/4 cup (25 g) cocoa, sifted
 - 1/2 cup (40 g) desiccated coconut
 - 1/4 cup (55 g) caster (superfine) sugar

@@ -21,16 +21,16 @@ ingredients:
 - 3 star anise
 - 1 cinnamon stick
 - 1 onion (finely diced)
-- 500 g / 1 lb chicken thigh fillets (cut into small 1cm / 1/3" slices (note 2 options!))
+- 500 g chicken thigh fillets (cut into small 1 cm slices (note 2 options!))
 - 1 tsp garlic (finely grated)
 - 1 tsp ginger (finely grated)
 - 3 tsp turmeric (finely grated (sub 1 1/2 tsp powder, note 3))
-- 2 cups chicken stock/broth (low sodium)
-- 400 g / 14 oz coconut cream (unsweetened (sub coconut milk, note 4))
+- 2 cups chicken stock (low sodium)
+- 400 g coconut cream (unsweetened (sub coconut milk, note 4))
 - 1 large head broccoli (florets cut small (can use stem too - peel & dice), (or other veg (4 heaped cups)))
-- 1 cup coriander/cilantro leaves (lightly packed, plus extra for garnish (i'd still make without this))
+- 1 cup coriander leaves (lightly packed, plus extra for garnish (i'd still make without this))
 - 'SPICE MIX:'
-- 1 1/2 tsp cooking/kosher salt
+- 1 1/2 tsp salt
 - 1 1/2 tsp garam masala ((note 5))
 - 1 1/2 tsp coriander powder
 - 1/2 tsp cumin powder

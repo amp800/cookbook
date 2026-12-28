@@ -18,15 +18,15 @@ prep_time: '15'
 ingredients:
 - TASTY LENTILS!
 - 1 cup dried green (or brown lentils ((or french/puy) (note 1 for canned)))
-- 1 cup vegetable (or chicken broth ((or water + 1 bouillon cube), crumbled))
+- 1 cup vegetable (or chicken stock ((or water + 1 stock cube), crumbled))
 - 1 1/2 cups water
 - 1 large garlic clove (smashed, skin removed (note 2))
-- lemon peel ((about 1.5 x 5 cm / 3/4 x 2"))
+- lemon peel ((about 1.5 x 5 cm))
 - 1 bay leaf (dry (or fresh))
 - 2 sprigs thyme ((or 1/2 tsp dried thyme))
 - 1 rib celery (broken into 3 (or 4 pieces (or just a handful of celery leaves), can skip))
 - ROASTED EGGPLANT
-- 700 g / 1.4 lb eggplant / aubergine ((2 medium))
+- 700 g eggplant / aubergine ((2 medium))
 - 2 1/2 tbsp olive oil
 - 1/4 tsp salt
 - 1/4 tsp each salt and pepper
@@ -40,9 +40,9 @@ ingredients:
 - 1/2 tsp salt
 - 1/2 tsp each salt + black pepper
 - SALAD
-- 250 g / 8 oz cherry tomatoes (halved (large quartered))
-- 2 handfuls rocket / arugula lettuce (torn into 5cm/2" pieces)
-- 60 g / 2 oz feta (crumbled (or more!))
+- 250 g cherry tomatoes (halved (large quartered))
+- 2 handfuls rocket lettuce (torn into 5 cm pieces)
+- 60 g feta (crumbled (or more!))
 # ---
 directions:
 - 'DRESSING: shake in a jar.'
