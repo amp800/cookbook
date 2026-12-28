@@ -6,6 +6,7 @@ image: melting-afghan-chickpea-curry.webp
 original_url: https://www.recipetineats.com/melting-afghani-chickpea-curry/
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: I never knew chickpeas could be so meltingly creamy by adding a smidge of baking soda! I also love how the sauce

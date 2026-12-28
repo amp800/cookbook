@@ -6,6 +6,7 @@ image: easy-okonomiyaki-recipe-japanese-savoury-pancakes.webp
 original_url: https://www.wandercooks.com/okonomiyaki-japanese-savoury-pancakes/
 # ---
 tags:
+- to_check
 - mains
 description: Okonomiyaki are Japanese savoury pancakes packed with flavour and SO easy to make! Ready in less than 30 minutes,
   these 'as you like it' pancakes are sure to be the new family favourite.

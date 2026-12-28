@@ -5,6 +5,7 @@ title: '[MW] Rocket Salad'
 image: mw-rocket-salad.webp
 # ---
 tags:
+- to_check
 - my_wife's
 - salads
 yield: 1 bowl

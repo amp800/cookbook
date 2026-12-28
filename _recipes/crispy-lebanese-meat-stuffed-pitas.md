@@ -6,6 +6,7 @@ image: crispy-lebanese-meat-stuffed-pitas.webp
 original_url: https://www.recipetineats.com/arayes-lebanese-meat-stuffed-pita/
 # ---
 tags:
+- to_check
 - entrees
 - sides
 description: Lebanese street food - pita bread stuffed with spiced kofta meat, pan fried until crispy! Think of these as Lebanese

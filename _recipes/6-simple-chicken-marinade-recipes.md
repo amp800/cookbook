@@ -6,6 +6,7 @@ image: 6-simple-chicken-marinade-recipes.webp
 original_url: https://downshiftology.com/recipes/6-simple-chicken-marinade-recipes/#wprm-recipe-container-59101
 # ---
 tags:
+- to_check
 - mains
 description: Each of these chicken breast marinade recipes is enough marinade for 500g to 750g. of boneless skinless chicken
   breast.

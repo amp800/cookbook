@@ -6,6 +6,7 @@ image: chewy-chocolate-chip-cookies.webp
 original_url: https://sallysbakingaddiction.com/chewy-chocolate-chip-cookies/
 # ---
 tags:
+- to_check
 - desserts
 - snacks
 description: These super soft and chewy chocolate chip cookies are the most popular cookie recipe on my website for good reason.

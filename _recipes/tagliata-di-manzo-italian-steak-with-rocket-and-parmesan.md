@@ -6,6 +6,7 @@ image: tagliata-di-manzo-italian-steak-with-rocket-and-parmesan.webp
 original_url: https://www.themediterraneandish.com/tagliata-di-manzo-beef-tagliata-italian-steak/
 # ---
 tags:
+- to_check
 - mains
 description: This Tuscan classic is best served al fresco on a hot summer's day. Though it's traditionally served perfectly
   charred on the outside and rare in the center, you can adjust according to your preferences (see cook time recommendations

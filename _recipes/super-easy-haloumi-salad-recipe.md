@@ -6,6 +6,7 @@ image: super-easy-haloumi-salad-recipe.webp
 original_url: https://www.taste.com.au/recipes/super-easy-haloumi-salad-recipe/oqg9r27d
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: On the table in under 20 minutes, this easy vegetarian haloumi salad is perfect when time is short.

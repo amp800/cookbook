@@ -6,6 +6,7 @@ image: baked-tonkatsu.webp
 original_url: https://www.justonecookbook.com/baked-tonkatsu/
 # ---
 tags:
+- to_check
 - mains
 description: Crispy on the outside and juicy on the inside, this Baked Tonkatsu recipe is a total game changer. All you need
   are the right techniques and tips to achieve perfection. Served with a special sesame tonkatsu sauce, you can now enjoy

@@ -6,6 +6,7 @@ image: lentil-curry-mega-flavour-lentil-recipe.webp
 original_url: https://www.recipetineats.com/lentil-curry-mega-flavour-lentil-recipe/
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: This will be an eye opener for you - an incredible creamy coconut curry made with just TWO spices! Hugely economical,

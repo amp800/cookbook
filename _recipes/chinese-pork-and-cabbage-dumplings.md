@@ -6,6 +6,7 @@ image: chinese-pork-and-cabbage-dumplings.webp
 original_url: https://www.carolinescooking.com/chinese-pork-and-cabbage-dumplings/
 # ---
 tags:
+- to_check
 - sides
 description: Making your own dumplings is easier than you might think, and these are so full of flavor.
 yield: 24 servings

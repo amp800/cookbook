@@ -6,6 +6,7 @@ image: gyudon-japanese-simmered-beef-and-rice-bowls.jpg
 original_url: https://www.seriouseats.com/gyudon-japanese-simmered-beef-and-rice-bowl-recipe
 # ---
 tags:
+- to_check
 - beef
 description: Steamed rice topped with beef and onions simmered in sake and soy sauce is a quick, easy meal.
 yield: 2 servings

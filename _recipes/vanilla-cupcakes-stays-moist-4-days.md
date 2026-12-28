@@ -5,6 +5,8 @@ title: Vanilla Cupcakes - stays moist 4 days!!
 image: vanilla-cupcakes-stays-moist-4-days.webp
 original_url: https://www.recipetineats.com/vanilla-cupcakes/
 # ---
+tags:
+- to_check
 description: Your search for the perfect Vanilla Cupcakes is over! These have a professional bakery-style crumb that's way
   more plush and velvety than typical recipes. And very importantly, these stay perfectly fresh for 4 days - unheard of! While
   for Vanilla Cake, I prefer using a standmixer, for these cupcakes, I find it's easier to use a handheld beater - see notes

@@ -6,6 +6,7 @@ image: tofu-nuggets.webp
 original_url: https://www.sbs.com.au/food/recipe/tofu-nuggets/i7kdg2h5q
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: Get your dunk on with these crispy tofu nuggets.

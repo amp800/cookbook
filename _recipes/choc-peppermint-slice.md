@@ -5,6 +5,7 @@ title: Choc Peppermint Slice
 image: choc-peppermint-slice.webp
 # ---
 tags:
+- to_check
 - desserts
 - snacks
 description: Quick and easy decadent dessert

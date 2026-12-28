@@ -6,6 +6,7 @@ image: hummus-plate-with-roast-eggplant-lamb-mince-and-pine-nuts.webp
 original_url: https://www.harrisfarm.com.au/collections/hummus-plate
 # ---
 tags:
+- to_check
 - sides
 description: This combination of spiced lamb mince and roast eggplant freezes surprisingly well. It’s worth making double
   and keeping some stashed some away for when you need a delicious dinner and only have a few minutes to pull something together.

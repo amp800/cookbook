@@ -6,6 +6,7 @@ image: pork-roast-with-crispy-pork-crackling.webp
 original_url: https://www.recipetineats.com/pork-shoulder-roast-with-crispy-crackling/#recipe
 # ---
 tags:
+- to_check
 - mains
 description: 'This is how to make a pork roast with tender juicy flesh, with a crazy-crispy crackling! The crackle is bubbly
   and puffy from edge to edge as it should be, rather than an impenetratable rock hard flat sheet of skin or worse still,

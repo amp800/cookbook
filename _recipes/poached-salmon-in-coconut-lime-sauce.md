@@ -6,6 +6,7 @@ image: poached-salmon-in-coconut-lime-sauce.webp
 original_url: https://www.recipetineats.com/poached-salmon-in-coconut-lime-sauce/#wprm-recipe-container-31500
 # ---
 tags:
+- to_check
 - mains
 description: Poached Salmon in a coconut lime sauce that tastes like a Thai coconut curry - except it's super quick and easy
   to make! Even though the salmon is poached, it's well worth searing lightly to brown for the extra flavour on both the salmon

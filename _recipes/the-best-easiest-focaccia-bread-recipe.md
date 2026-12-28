@@ -6,6 +6,7 @@ image: the-best-easiest-focaccia-bread-recipe.webp
 original_url: https://alexandracooks.com/2018/03/02/overnight-refrigerator-focaccia-best-focaccia/
 # ---
 tags:
+- to_check
 - sides
 description: Cold, refrigerated dough is the secret to making delicious focaccia! Allowing the dough to rest 18 to 24 hours
   in the fridge will yield extra-pillowy and airy focaccia, though if you are pressed for time, you can make this start-to-finish

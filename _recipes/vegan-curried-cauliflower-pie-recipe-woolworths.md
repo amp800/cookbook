@@ -6,6 +6,7 @@ image: vegan-curried-cauliflower-pie-recipe-woolworths.webp
 original_url: https://www.woolworths.com.au/shop/recipes/vegan-curried-cauliflower-pie
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: This vegan recipe is sure to be a hit with the whole family. A whole baked cauliflower encased in golden pastry

@@ -6,6 +6,7 @@ image: mw-country-style-braised-pork-shanks.webp
 original_url: https://www.askchefdennis.com/beer-braised-pork-shank/
 # ---
 tags:
+- to_check
 - mains
 - my_wife's
 description: My Country-Style Beer Braised Pork Shank recipe is easy to make. You'll love the outrageously tender pork shank

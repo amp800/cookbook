@@ -6,6 +6,7 @@ image: mango-coconut-and-ginger-trifle.webp
 original_url: https://www.abc.net.au/everyday/mango-coconut-and-ginger-trifle/100001904
 # ---
 tags:
+- to_check
 - desserts
 description: Mango and coconut are the stars of this summer trifle.
 yield: 6 servings

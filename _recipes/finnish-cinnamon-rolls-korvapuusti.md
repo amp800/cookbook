@@ -6,6 +6,7 @@ image: finnish-cinnamon-rolls-korvapuusti.webp
 original_url: https://www.sbs.com.au/food/recipe/finnish-cinnamon-rolls-korvapuusti/thx4qp254
 # ---
 tags:
+- to_check
 - desserts
 - snacks
 description: These cinnamon rolls can be found in every cafe, where they’re eaten alongside a big cup of coffee. In Finland,

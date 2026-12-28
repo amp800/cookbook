@@ -6,6 +6,7 @@ image: satay-tofu-noodles.webp
 original_url: https://www.yourultimatemenu.com/satay-tofu-noodles/
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: I’m a sucker for anything peanut-buttery and these satay tofu noodles are no exception. I had the meal tested

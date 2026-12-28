@@ -6,6 +6,7 @@ image: mushroom-and-lentil-meatballs.webp
 original_url: https://www.sbs.com.au/food/recipe/mushroom-and-lentil-meatballs/80z198p5v
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: Lentils, mushrooms and walnuts come together to give you a delicious no-meat 'meatball' that is perfect for your

@@ -6,6 +6,7 @@ image: oven-roasted-eggplant.webp
 original_url: https://www.recipetineats.com/roasted-eggplant/
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: 'This is a recipe for how to roast eggplant in the oven so each piece is plump and juicy on the inside, and beautifully

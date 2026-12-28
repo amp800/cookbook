@@ -6,6 +6,7 @@ image: mh-pasta-carbonara.webp
 original_url: https://www.recipetineats.com/carbonara/
 # ---
 tags:
+- to_check
 - mains
 - my_husband's
 description: These days, so many carbonara recipes cheat with cream which is a shame. The traditional method uses raw egg

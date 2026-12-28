@@ -6,6 +6,7 @@ image: mediterranean-baked-sweet-potatoes.webp
 original_url: https://minimalistbaker.com/mediterranean-baked-sweet-potatoes/
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: Simple, 30-minute baked sweet potatoes topped with roasted chickpeas, a simple garlic-herb sauce, and a parsley-tomato

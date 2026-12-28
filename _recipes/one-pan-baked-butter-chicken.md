@@ -6,6 +6,7 @@ image: one-pan-baked-butter-chicken.webp
 original_url: https://www.recipetineats.com/one-pan-baked-butter-chicken/
 # ---
 tags:
+- to_check
 - mains
 description: The miraculous, easy way to make butter chicken in the oven! That sauce is to-die for! Just like the real-thing,
   with a fraction of the effort. This doesn't even need to be marinated because the flesh gets infused with flavour as it

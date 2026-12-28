@@ -6,6 +6,7 @@ image: nutella-cake-gli-archi-airbnb.webp
 original_url: https://www.cucchiaio.it/ricetta/torta-ricciolina-del-monte-amiata/
 # ---
 tags:
+- to_check
 - christmas
 - desserts
 description: The Torta Ricciolina del Monte Amiata is a delicious rustic dessert, made with shortcrust pastry, hazelnut and

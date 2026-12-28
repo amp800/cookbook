@@ -6,6 +6,7 @@ image: banana-muffins.webp
 original_url: https://www.allrecipes.com/recipe/42719/banana-muffins-ii/
 # ---
 tags:
+- to_check
 - snacks
 description: These banana muffins are deliciously moist and tender. Made with ripe mashed bananas and simple pantry ingredients
   — they are easy for kids to make!

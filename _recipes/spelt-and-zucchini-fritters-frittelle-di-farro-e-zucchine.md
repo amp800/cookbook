@@ -6,6 +6,7 @@ image: spelt-and-zucchini-fritters-frittelle-di-farro-e-zucchine.webp
 original_url: https://www.sbs.com.au/food/recipe/spelt-and-zucchini-fritters-frittelle-di-farro-e-zucchine/u3yw11270
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: When used in this savoury frittelle (fritter), spelt flour mainly acts as the glue to hold the zucchini together,

@@ -6,6 +6,7 @@ image: mw-moroccan-red-lentil-soup.webp
 original_url: https://www.acedarspoon.com/moroccan-red-lentil-soup/
 # ---
 tags:
+- to_check
 - mains
 - my_wife's
 - vegetarian

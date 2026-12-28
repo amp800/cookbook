@@ -6,6 +6,7 @@ image: japanese-miso-salmon-side-bbq-or-bake.webp
 original_url: https://www.recipetineats.com/miso-marinated-side-of-salmon/
 # ---
 tags:
+- to_check
 - mains
 description: My mother's recipe for Miso Marinated Salmon. The flavour infused in the salmon is incredible. An authentic Japanese
   recipe, make this on the barbecue or even in the oven!

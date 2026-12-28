@@ -6,6 +6,7 @@ image: vietnamese-caramel-ginger-chicken.webp
 original_url: https://www.recipetineats.com/vietnamese-caramel-ginger-chicken/
 # ---
 tags:
+- to_check
 - mains
 description: 'Vietnamese caramel sauce is a popular sweet/savoury used in Vietnamese dishes. Here, it''s used for bite size
   chicken pieces that get coated in the glaze with a generous dose of ginger. It''s quick, easy, something different and outrageously

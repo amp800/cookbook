@@ -6,6 +6,7 @@ image: marinated-chilli-sesame-and-honey-chicken.webp
 original_url: https://www.minifarmsonline.com.au/post/marinated-chilli-sesame-and-honey-chicken
 # ---
 tags:
+- to_check
 - sides
 description: Who doesn't love a reason to BBQ? This dish is best made when you have a little time to talk, laugh, marinate,
   repeat, talk, laugh, marinate, repeat. You get the picture. To achieve that gorgeous shiny coating, you have to lovingly

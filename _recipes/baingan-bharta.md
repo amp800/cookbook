@@ -6,6 +6,7 @@ image: baingan-bharta.webp
 original_url: https://rainbowplantlife.com/baingan-bharta/#recipe
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: Baingan bharta is THE eggplant dish that will make you fall in love with eggplant! It's a smoky eggplant mash

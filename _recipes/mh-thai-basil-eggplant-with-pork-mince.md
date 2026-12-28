@@ -6,6 +6,7 @@ image: mh-thai-basil-eggplant-with-pork-mince.webp
 original_url: https://thewoksoflife.com/japanese-eggplant-chicken-thai-basil-stir-fry/
 # ---
 tags:
+- to_check
 - mains
 - my_husband's
 description: A stir-fry that wakes up your taste buds with Thai flavours and tender eggplant and is so easy to make at home.

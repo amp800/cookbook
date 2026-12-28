@@ -6,6 +6,7 @@ image: chocolate-custard-cake.webp
 original_url: https://www.recipetineats.com/chocolate-custard-cake/?fbclid=IwAR1eL17yBENXvHtW0vVG9S8reqrxQJ11JaV-dkvOFheKZfpwIvsiTvdG1m0
 # ---
 tags:
+- to_check
 - desserts
 description: Whether you consider this a giant chocolate tart or chocolate custard cake, we will agree it's one of the most
   delicious desserts you will ever make. A cross between a chocolate mousse cake and a chocolate Flan Patissier (French custard

@@ -6,6 +6,7 @@ image: pork-loin-steaks-in-creamy-shallot-and-mushrooms-sauce.webp
 original_url: https://vikalinka.com/pork-loin-steaks-in-creamy-shallot-and-mushrooms-sauce/
 # ---
 tags:
+- to_check
 - mains
 description: Pork loin steaks with creamy shallot and mushroom sauce.
 yield: 4 servings

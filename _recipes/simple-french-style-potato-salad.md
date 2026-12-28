@@ -6,6 +6,7 @@ image: simple-french-style-potato-salad.webp
 original_url: https://minimalistbaker.com/simple-french-style-potato-salad
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: A simple take on potato salad with fresh herbs, onion, and a light mustard vinaigrette. The perfect plant-based

@@ -6,6 +6,7 @@ image: easy-moroccan-stuffed-eggplant-beef-or-lamb.webp
 original_url: https://www.recipetineats.com/moroccan-baked-eggplant-with-beef/
 # ---
 tags:
+- to_check
 - mains
 - sides
 description: A delicious, unique, EASY way to serve up eggplant and minced / ground beef or lamb! Think of this as a midweek

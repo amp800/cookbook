@@ -6,6 +6,7 @@ image: slow-cooker-beef-stroganoff.webp
 original_url: https://www.recipetineats.com/slow-cooker-beef-stroganoff/
 # ---
 tags:
+- to_check
 - mains
 description: 'The slow cooked version of Beef Stroganoff! Fall apart beef smothered in a creamy Stroganoff sauce with buttery
   garlic mushrooms, it''s made with economical stewing beef yet tastes like a million dollars! 2 cook methods provided: stove

@@ -6,6 +6,7 @@ image: creamy-cinnamon-rice-pudding.webp
 original_url: https://www.recipetineats.com/creamy-cinnamon-rice-pudding
 # ---
 tags:
+- to_check
 - desserts
 description: A cosy, creamy rice pudding with the perfect soft rice texture - but not mushy and gluey. A hint of cinmamon
   and handful of raisins really elevates this into a dessert that can be served just as it is, straight out of the pot, rather

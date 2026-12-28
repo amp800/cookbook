@@ -6,6 +6,7 @@ image: vietnamese-dipping-sauce-nuoc-cham.webp
 original_url: https://www.hungryhuy.com/vietnamese-dipping-fish-sauce-recipe-nuoc-cham-nuoc-mam-cham/
 # ---
 tags:
+- to_check
 - sauces
 description: An simple yet delicious recipe for nước chấm. Make sure to taste as you go and adapt to your own liking.
 yield: 3 servings

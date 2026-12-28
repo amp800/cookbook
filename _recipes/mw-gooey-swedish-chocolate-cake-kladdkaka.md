@@ -6,6 +6,7 @@ image: mw-gooey-swedish-chocolate-cake-kladdkaka.webp
 original_url: https://scrummylane.com/6-ingredient-gooey-swedish-chocolate-cake-kladdkaka/
 # ---
 tags:
+- to_check
 - desserts
 - my_wife's
 description: Quite possibly the quickest, easiest, gooey-est (and so best) chocolate cake you'll ever make. This has only

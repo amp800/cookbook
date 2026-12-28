@@ -6,6 +6,7 @@ image: pad-thai.webp
 original_url: https://www.recipetineats.com/chicken-pad-thai/
 # ---
 tags:
+- to_check
 - mains
 description: Here's a Pad Thai recipe that really does taste just as good as takeout from good Thai restaurants, and you'll
   find everything you need at the supermarket! I use chicken here but feel free to switch with any protein, even prawns/shrimp.

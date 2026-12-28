@@ -5,6 +5,7 @@ title: Aash-e Jow (Pearl Barley, Rice, & Bean Soup)
 image: aash-e-jow-pearl-barley-rice-bean-soup.webp
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: This herbaceous, aromatic Persian soup is made with barley, lentils, rice, beans, and spices.

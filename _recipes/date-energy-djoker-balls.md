@@ -6,6 +6,7 @@ image: date-energy-djoker-balls.webp
 original_url: https://www.tastemade.com/recipes/date-energy-djoker-balls
 # ---
 tags:
+- to_check
 - snacks
 - vegetarian
 description: These delightful no-bake energy balls offer a quick and healthy boost, perfect for a snack or a pre/post-workout

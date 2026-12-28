@@ -6,6 +6,7 @@ image: potatoes-au-gratin-dauphinoise.webp
 original_url: https://www.recipetineats.com/potatoes-au-gratin/#wprm-recipe-container-25838
 # ---
 tags:
+- to_check
 - sides
 description: 'The ultimate potato bake, created by the French!!! Potato + cream + cheese with a hint of garlic and thyme =
   pure heaven. Based on Julia Child''s Potato Dauphinoise recipe. This is THE perfect make ahead potato dish, the most luxurious

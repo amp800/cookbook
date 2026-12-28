@@ -6,6 +6,7 @@ image: peri-peri-chicken.webp
 original_url: https://www.feastingathome.com/portuguese-chicken-and-potatoes/
 # ---
 tags:
+- to_check
 - mains
 description: This Peri Peri Chicken recipe results in crispy, smoky chicken that is tender and juicy, with the most flavorful
   peri peri marinade! Bake it over potatoes and serve with the Green Sauce!

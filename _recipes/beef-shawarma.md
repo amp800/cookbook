@@ -6,6 +6,7 @@ image: beef-shawarma.webp
 original_url: https://littlespicejar.com/beef-shawarma/
 # ---
 tags:
+- to_check
 - mains
 description: Learn how to make restaurant style beef shawarma at home! Start by marinating the beef in homemade shawarma seasoning,
   then quickly saute the beef on the stove top. Load up Lebanese flatbread with shredded beef, tahini sauce, pickles, tomatoes,

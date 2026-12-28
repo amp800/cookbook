@@ -6,6 +6,7 @@ image: korean-beef-bowl-bulgogi.webp
 original_url: https://www.recipetineats.com/korean-beef-bowl-bulgogi-korean-bbq-beef/#wprm-recipe-container-22124
 # ---
 tags:
+- to_check
 - mains
 description: This is a very classic, traditional dish from Korea. It is becoming increasingly popular in Western countries
   as more and more people are discovering not only how delicious it is, but how easy it is to make with ingredients you can

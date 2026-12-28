@@ -6,6 +6,7 @@ image: mary-s-falafel-burgers.webp
 original_url: https://www.sbs.com.au/food/recipe/marys-falafel-burgers/jnfqsh6wd
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: Pair these golden-brown vegetarian falafel burger patties with a creamy tahini sauce and serve in burger buns

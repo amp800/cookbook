@@ -6,6 +6,7 @@ image: mushroom-stuffed-chicken-breast.webp
 original_url: https://www.recipetineats.com/mushroom-stuffed-chicken-breast/
 # ---
 tags:
+- to_check
 - mains
 description: These juicy chicken breasts are stuffed with garlicky mushrooms, spinach leaves and a blanket of oozing melted
   cheese. Simple to make with just a few ingredients, this is how to transform chicken breast from ho-hum into "ohhh yum!"

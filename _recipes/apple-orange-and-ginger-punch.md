@@ -6,6 +6,7 @@ image: apple-orange-and-ginger-punch.webp
 original_url: https://www.taste.com.au/recipes/apple-orange-ginger-punch/daf37689-a9ae-426b-8c9c-cf19db614b5a
 # ---
 tags:
+- to_check
 - drinks
 - party
 description: Celebrate Christmas with a summery cocktail bursting with apple and orange flavours.

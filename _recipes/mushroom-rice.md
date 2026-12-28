@@ -6,6 +6,7 @@ image: mushroom-rice.webp
 original_url: https://www.recipetineats.com/mushroom-rice
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: One for mushroom lovers! Brown the mushrooms well so the base of the pot turns brown, then deglaze it with broth

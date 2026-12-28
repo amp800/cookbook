@@ -6,6 +6,7 @@ image: peppermint-chocolate-wafer-cake.webp
 original_url: https://gustotv.com/recipes/dessert/peppermint-chocolate-wafer-cake/
 # ---
 tags:
+- to_check
 - desserts
 yield: 1 servings
 ingredients:

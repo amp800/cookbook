@@ -6,6 +6,7 @@ image: pork-tenderloin-with-honey-garlic-sauce.webp
 original_url: https://www.recipetineats.com/pork-tenderloin-with-honey-garlic-sauce/
 # ---
 tags:
+- to_check
 - mains
 description: Tender, succulent pork fillet seasoned with a rub, seared until golden then baked in a Honey Garlic Sauce until
   sticky on the outside and juicy on the inside. Simply incredible! (And really, it's SIMPLE!)

@@ -6,6 +6,7 @@ image: thai-chicken-salad-wonton-cups.webp
 original_url: https://www.recipetineats.com/thai-chicken-salad-wonton-cups/
 # ---
 tags:
+- to_check
 - entrees
 description: Wonton wrappers baked in a muffin tin to form cups, then filled with a refreshing Thai salad garnished with a
   little spice kick!

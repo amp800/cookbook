@@ -6,6 +6,7 @@ image: mw-slow-cooker-beef-brisket-with-bbq-sauce.webp
 original_url: https://www.recipetineats.com/slow-cooker-beef-brisket-with-bbq-sauce/
 # ---
 tags:
+- to_check
 - mains
 - my_wife's
 description: Beef brisket slow cooked until tender, then finished in the oven to get that gorgeous caramelisation, basted

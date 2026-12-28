@@ -5,6 +5,7 @@ title: '[MH] Chinese Sweet Corn Soup'
 image: mh-chinese-sweet-corn-soup.webp
 # ---
 tags:
+- to_check
 - mains
 - my_husband's
 yield: 4 -6 people

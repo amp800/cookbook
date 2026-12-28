@@ -6,6 +6,7 @@ image: vietnamese-peanut-dipping-sauce.jpg
 original_url: https://www.hungryhuy.com/vietnamese-peanut-sauce/
 # ---
 tags:
+- to_check
 - my_husband's
 description: It would be delicious and a traditional option to dip your Vietnamese fresh spring rolls / gỏi cuốn into the
   versatile fish sauce-based dipping sauce . But you may be accustomed to another traditional sauce that has now cemented

@@ -6,6 +6,7 @@ image: crispy-zucchini-haloumi-fritters.webp
 original_url: https://www.cookrepublic.com/crispy-zucchini-halloumi-fritters/
 # ---
 tags:
+- to_check
 - mains
 - snacks
 - vegetarian

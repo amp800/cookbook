@@ -6,6 +6,7 @@ image: anzac-biscuits-golden-oatmeal-cookies.webp
 original_url: https://www.recipetineats.com/anzac-biscuits-golden-oatmeal-cookies/
 # ---
 tags:
+- to_check
 - snacks
 description: The great Aussie Anzac biscuits!! Crispy and buttery, a beautiful deep golden colour with a toffee flavour. They
   will stay crunchy for a week and though they will soften, still fresh for another week!

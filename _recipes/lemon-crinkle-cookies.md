@@ -5,6 +5,8 @@ title: Lemon Crinkle Cookies
 image: lemon-crinkle-cookies.webp
 original_url: https://sallysbakingaddiction.com/lemon-crinkle-cookies/
 # ---
+tags:
+- to_check
 description: This citrus spin on a crinkle cookie is a lemon lover's delight. Chilling the cookie dough is important because
   it helps the flavors to develop, prevents spreading, and makes the otherwise sticky cookie dough easy to handle. Make sure
   you have a citrus juicer and zester.

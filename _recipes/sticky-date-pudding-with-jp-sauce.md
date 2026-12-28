@@ -6,6 +6,7 @@ image: sticky-date-pudding-with-jp-sauce.webp
 original_url: https://www.recipetineats.com/sticky-toffee-pudding/#wprm-recipe-container-30473
 # ---
 tags:
+- to_check
 - desserts
 description: You're my favourite pudding - and always will be.... My favourite part is poking holes in the pudding and pouring
   over the hot butterscotch sauce so it soaks in, making it so ultra moist... And then of course serving it with even more

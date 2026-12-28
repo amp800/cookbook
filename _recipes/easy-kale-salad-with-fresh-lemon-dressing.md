@@ -6,6 +6,7 @@ image: easy-kale-salad-with-fresh-lemon-dressing.webp
 original_url: https://www.spendwithpennies.com/easy-kale-salad-with-fresh-lemon-dressing/#wprm-recipe-container-138186
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: This easy kale salad features fresh veggies and a super simple homemade lemon dressing, making it perfect as

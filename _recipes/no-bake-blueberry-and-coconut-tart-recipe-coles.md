@@ -6,6 +6,7 @@ image: no-bake-blueberry-and-coconut-tart-recipe-coles.webp
 original_url: https://www.coles.com.au/recipes-inspiration/recipes/no-bake-coconut-tart-with-pistachio-and-blueberries
 # ---
 tags:
+- to_check
 - desserts
 description: Made with pistachio, blueberries and coconut, this no-bake tart is the ultimate sweet treat. With just 15 minutes
   prep time needed, it’s a must-try.

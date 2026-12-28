@@ -6,6 +6,7 @@ image: larb-gai-thai-lettuce-wraps.webp
 original_url: https://www.recipetineats.com/thai-chicken-lettuce-cups-larb-gai-laab-gai/
 # ---
 tags:
+- to_check
 - entrees
 description: This is a really authentic recipe. It is super fast to make, incredibly fresh but full of fragrance and a hit
   of spice.

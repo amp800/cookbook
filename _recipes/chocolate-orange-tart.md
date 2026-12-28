@@ -6,6 +6,7 @@ image: chocolate-orange-tart.webp
 original_url: https://gustotv.com/recipes/dessert/chocolate-orange-tart/
 # ---
 tags:
+- to_check
 - desserts
 description: 'Ease of Preparation: Medium Yield: 1 tart, 6-8 portions as a dessert Chef Siobhan Detkavich is cooking for…
   Leo! So…what does a Fire Sign with a ruling luminary of The Sun eat? A royal, decadent, over-the-top-chocolate dessert is

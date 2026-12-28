@@ -6,6 +6,7 @@ image: cowboy-rice-salad.webp
 original_url: https://www.recipetineats.com/cowboy-rice-salad
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: A Southwestern rice salad filled with bright zesty flavours and tossed with a lime dressing. Made with brown

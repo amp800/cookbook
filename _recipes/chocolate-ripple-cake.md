@@ -6,6 +6,7 @@ image: chocolate-ripple-cake.webp
 original_url: https://www.sugarsaltmagic.com/chocolate-ripple-cake/
 # ---
 tags:
+- to_check
 - desserts
 description: The easiest chocolate cake ever and an Aussie classic. It’s a 4 ingredient, 15 minutes, make-ahead, no-bake dessert
   that everyone will love.

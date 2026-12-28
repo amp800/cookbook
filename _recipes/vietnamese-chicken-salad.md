@@ -6,6 +6,7 @@ image: vietnamese-chicken-salad.webp
 original_url: https://www.recipetineats.com/vietnamese-chicken-salad/
 # ---
 tags:
+- to_check
 - mains
 - salads
 description: 'Big, juicy, slaw-like salad with chicken, and singing with signature Vietnamese flavours: Lots of fresh herbs

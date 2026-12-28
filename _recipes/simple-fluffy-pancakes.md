@@ -6,6 +6,7 @@ image: simple-fluffy-pancakes.webp
 original_url: https://www.recipetineats.com/pancake-recipe/
 # ---
 tags:
+- to_check
 - breakfast
 description: Simple, fluffy pancakes made from scratch, an essential that everyone should know! These are soft and fluffy,
   easy to make, and not too sweet so you can go wild with toppings. The key is getting the batter consistency right so it

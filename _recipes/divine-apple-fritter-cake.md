@@ -6,6 +6,7 @@ image: divine-apple-fritter-cake.webp
 original_url: https://www.notquitenigella.com/2022/11/07/apple-fritter-cake/
 # ---
 tags:
+- to_check
 - desserts
 description: This apple fritter cake is a real crowd pleaser. It starts with a light, buttery cake base that is layered with
   an apple and brown sugar topping and then it is finished with a vanilla glaze. This apple cake is great to feed a crowd

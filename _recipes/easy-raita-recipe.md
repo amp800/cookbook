@@ -6,6 +6,7 @@ image: easy-raita-recipe.webp
 original_url: https://www.feastingathome.com/raita-recipe/#tasty-recipes-29237-jump-target
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: This authentic Raita recipe is easy and delicious! A cucumber yogurt mint sauce to serve with Indian dishes to

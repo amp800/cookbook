@@ -6,6 +6,7 @@ image: maple-glazed-ham.webp
 original_url: https://www.recipetineats.com/easy-maple-sticky-glazed-ham/
 # ---
 tags:
+- to_check
 - christmas
 - sides
 description: Baked ham made easy! The most incredible ham glaze ever with a subtle perfurme from maple and festive spices.

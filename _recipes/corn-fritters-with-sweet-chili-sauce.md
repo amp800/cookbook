@@ -6,6 +6,7 @@ image: corn-fritters-with-sweet-chili-sauce.webp
 original_url: https://www.food.com/recipe/corn-fritters-with-sweet-chili-sauce-66841
 # ---
 tags:
+- to_check
 - mains
 - vegetarian
 description: If you like savoury potato pancakes, latkes, etc. you'll love this one! Goes well as a lunch, casual dinner or

@@ -6,6 +6,7 @@ image: cauliflower-steaks.webp
 original_url: https://www.sbs.com.au/food/recipe/cauliflower-steaks/3657nccgg
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: Zhug, a Middle Eastern green sauce, is the perfect partner with grilled cauliflower steaks.

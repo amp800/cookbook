@@ -6,6 +6,7 @@ image: grilled-chicken-burgers.webp
 original_url: https://simply-delicious-food.com/easy-grilled-chicken-burgers/#recipe
 # ---
 tags:
+- to_check
 - mains
 description: If you love Nando’s, you’ll love these juicy grilled chicken burgers. Topped with lettuce, tomatoes, cheese and
   spicy mayo, they are the most delicious, easy dinner and a guaranteed crowd pleaser.

@@ -6,6 +6,7 @@ image: slow-cooker-roast-lamb-leg-with-gravy.webp
 original_url: https://www.recipetineats.com/slow-cooker-roast-lamb-leg/
 # ---
 tags:
+- to_check
 - mains
 description: The easiest, most succulent roast lamb you'll ever have! This is not the carving sort of lamb, you can just tear
   the meat off using tongs.

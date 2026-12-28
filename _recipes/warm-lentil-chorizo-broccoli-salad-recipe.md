@@ -6,6 +6,7 @@ image: warm-lentil-chorizo-broccoli-salad-recipe.webp
 original_url: https://www.woolworths.com.au/shop/recipes/warm-lentil-chorizo-and-broccoli-salad
 # ---
 tags:
+- to_check
 - salads
 description: 'Six ingredients, 30 minutes and dinner for four: it''s really that easy with this colourful salad featuring
   leafy greens, spicy chorizo, bright broccoli and nutty lentils.'

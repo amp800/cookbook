@@ -6,6 +6,7 @@ image: cauliflower-and-fennel-salad-with-lemon-almonds-and-burrata.webp
 original_url: https://www.delicious.com.au/recipes/cauliflower-fennel-salad-lemon-almonds-burrata/csx9tpkf
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: “Use hazelnuts if you prefer and regular mozzarella if you can’t find burrata," says Leanne Kitchen.

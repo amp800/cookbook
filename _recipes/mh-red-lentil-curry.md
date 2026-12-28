@@ -6,6 +6,7 @@ image: mh-red-lentil-curry.webp
 original_url: http://www.amodestfeast.com/2016/04/08/indian-red-lentil-soup-spinach/
 # ---
 tags:
+- to_check
 - mains
 - my_husband's
 - vegetarian

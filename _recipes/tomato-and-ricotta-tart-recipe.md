@@ -6,6 +6,7 @@ image: tomato-and-ricotta-tart-recipe.jpg
 original_url: https://www.taste.com.au/recipes/tomato-ricotta-tart-recipe/e8rvxyuz
 # ---
 tags:
+- to_check
 - tart
 - vegetarian
 description: Serve with baby rocket leaves and basil leaves.

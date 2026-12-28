@@ -6,6 +6,7 @@ image: crispy-roasted-chickpeas.webp
 original_url: https://www.loveandlemons.com/roasted-chickpeas/#wprm-recipe-container-43307
 # ---
 tags:
+- to_check
 - snacks
 - vegetarian
 description: Make crispy roasted chickpeas for a protein-packed vegan snack. I also love them in salads or on sandwiches and

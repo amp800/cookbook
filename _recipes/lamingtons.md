@@ -6,6 +6,7 @@ image: lamingtons.webp
 original_url: https://www.recipetineats.com/classic-lamingtons/
 # ---
 tags:
+- to_check
 - desserts
 - snacks
 description: 'There is no cake more Australian than the Lamington! The sponge in this recipe is buttery and moist, generously

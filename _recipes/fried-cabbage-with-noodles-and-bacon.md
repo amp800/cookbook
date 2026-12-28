@@ -6,6 +6,7 @@ image: fried-cabbage-with-noodles-and-bacon.webp
 original_url: https://www.purewow.com/recipes/fried-cabbage-with-noodles-and-bacon
 # ---
 tags:
+- to_check
 - mains
 description: This recipe for fried cabbage and noodles with bacon is an unlikely winner thanks to the savory flavor combination
   and fast cooking time.

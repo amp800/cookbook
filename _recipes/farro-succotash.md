@@ -6,6 +6,7 @@ image: farro-succotash.webp
 original_url: https://gustotv.com/recipes/sides/farro-succotash/
 # ---
 tags:
+- to_check
 - salads
 - sides
 - vegetarian

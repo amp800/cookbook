@@ -6,6 +6,7 @@ image: baked-parmesan-crusted-salmon-with-lemon-cream-sauce.webp
 original_url: https://www.recipetineats.com/baked-parmesan-crusted-salmon-with-lemon-cream-sauce/
 # ---
 tags:
+- to_check
 - mains
 description: A simple showstopper salmon recipe! Fantastic centrepiece for a special occasion yet easy enough for midweek.
   Don't skip the sauce! It makes all the difference to this dish because the salmon is not marinated. Though made with cream,

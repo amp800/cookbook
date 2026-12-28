@@ -6,6 +6,7 @@ image: middle-eastern-rice-mejadra.webp
 original_url: https://www.recipetineats.com/middle-eastern-rice-mejadra/
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: Mejadra is a fragrant Middle Eastern rice pilaf with crunchy fried onion throughout it. This is slightly adapted

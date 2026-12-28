@@ -6,6 +6,7 @@ image: fluffy-chocolate-truffle-tart.webp
 original_url: https://www.sbs.com.au/food/recipe/fluffy-chocolate-truffle-tart/jn30z4tar
 # ---
 tags:
+- to_check
 - desserts
 description: Hold onto your forks, chocolate lovers! This slice of chocolate heaven triples the indulgence, with a chocolate
   crust, a chocolate silk layer and then a fluffy layer on top.

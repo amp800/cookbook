@@ -6,6 +6,7 @@ image: pad-see-ew-thai-stir-fried-noodles.webp
 original_url: https://www.recipetineats.com/thai-stir-fried-noodles-pad-see-ew/
 # ---
 tags:
+- to_check
 - mains
 description: 'Recipe video above. Pad See Ew (which means Stir Fried Soy Sauce noodles) is one of the most popular Thai street
   foods. Traditionally made with Sen Yai which are wide, thin rice noodles which are not that easy to come by. So use dried

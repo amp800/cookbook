@@ -6,6 +6,7 @@ image: japanese-potato-salad.webp
 original_url: https://www.smh.com.au/goodfood/recipes/recipetin-eats-x-good-food-japanese-potato-salad-20211025-h1zdq8.html
 # ---
 tags:
+- to_check
 - salads
 - sides
 description: In the RecipeTin world, no barbecue (Asian-themed or otherwise) happens without the presence of Japanese potato

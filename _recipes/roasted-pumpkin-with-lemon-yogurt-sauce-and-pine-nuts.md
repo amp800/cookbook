@@ -6,6 +6,7 @@ image: roasted-pumpkin-with-lemon-yogurt-sauce-and-pine-nuts.webp
 original_url: https://www.recipetineats.com/roasted-pumpkin-with-yogurt-sauce-and-pine-nuts/
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: This is a great way to use pumpkin that ticks a lot of boxes - it's simple to make, works just as well as a side

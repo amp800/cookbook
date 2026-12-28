@@ -6,6 +6,7 @@ image: simple-french-carrot-salad.webp
 original_url: https://www.recipetineats.com/carrot-salad-with-honey-dijon-dressing/
 # ---
 tags:
+- to_check
 - salads
 - vegetarian
 description: This carrot salad will surprise you - it's so simple, yet so incredibly delicious! I'd go as far as to say it's

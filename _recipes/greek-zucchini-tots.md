@@ -6,6 +6,7 @@ image: greek-zucchini-tots.webp
 original_url: https://www.recipetineats.com/greek-zucchini-tots-mini-fritters/
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: These tasty bites are from the Greek Island of Alonnisos. They are so versatile - one of those recipes you can

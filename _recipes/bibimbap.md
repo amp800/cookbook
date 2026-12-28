@@ -6,6 +6,7 @@ image: bibimbap.webp
 original_url: https://www.recipetineats.com/bibimbap/
 # ---
 tags:
+- to_check
 - mains
 description: One of Korea's most famous food exports! The key here is the Bibimbap Sauce - feel free to switch the veg and
   meat, whatever you use is going to be amazing once mixed up with that Sauce. There's a lot of components here but there's

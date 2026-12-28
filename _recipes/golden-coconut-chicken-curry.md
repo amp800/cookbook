@@ -6,6 +6,7 @@ image: golden-coconut-chicken-curry.webp
 original_url: https://www.recipetineats.com/golden-coconut-chicken-curry/
 # ---
 tags:
+- to_check
 - mains
 description: This Golden Coconut Chicken Curry blows me away every time I make it - and I've been making it a lot lately!
   Such a beautiful spice blend, Thai vibes with a whisper of Indian, like a less shrimpy version of Thai Yellow Curry with

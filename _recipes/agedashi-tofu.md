@@ -6,6 +6,7 @@ image: agedashi-tofu.webp
 original_url: https://www.justonecookbook.com/agedashi-tofu-2/
 # ---
 tags:
+- to_check
 - entrees
 - vegetarian
 description: Crispy deep-fried tofu served in a flavorful umami sauce, Agedashi Tofu is a popular appetizer you can find at

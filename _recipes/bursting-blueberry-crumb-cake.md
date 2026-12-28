@@ -6,6 +6,7 @@ image: bursting-blueberry-crumb-cake.webp
 original_url: https://www.recipetineats.com/bursting-blueberry-crumb-cake/
 # ---
 tags:
+- to_check
 - desserts
 description: With almost double the blueberries of normal recipes and extra crunchy streusel topping, this Blueberry Crumb
   Cake is like a blueberry crumble on a soft, warm lemon cake. Melty scoop of vanilla ice cream on top is perfection!

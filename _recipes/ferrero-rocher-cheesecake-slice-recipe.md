@@ -5,6 +5,7 @@ title: Ferrero Rocher cheesecake slice recipe
 image: ferrero-rocher-cheesecake-slice-recipe.webp
 # ---
 tags:
+- to_check
 - desserts
 description: This no-bake chocolate slice features layers of biscuits, Nutella cheesecake, melted milk and dark chocolate,
   and a topping of Ferrero Rocher.

@@ -6,6 +6,7 @@ image: pear-almond-cake.webp
 original_url: https://wildwildwhisk.com/pear-almond-cake/
 # ---
 tags:
+- to_check
 - desserts
 description: Looking for a flourless cake that’s bursting with sweet flavors and keeping your taste bud coming back for more?
   This Pear Almond Cake has got your back! It’s soft and moist, loaded with ripe pears and almond flavor, and it is so easy

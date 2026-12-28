@@ -6,6 +6,7 @@ image: mw-japanese-vegetarian-curry-rice.webp
 original_url: https://japan.recipetineats.com/home-made-japanese-vegetarian-curry/#wprm-recipe-container-4875
 # ---
 tags:
+- to_check
 - mains
 - my_wife's
 - vegetarian

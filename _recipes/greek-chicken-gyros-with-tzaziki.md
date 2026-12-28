@@ -6,6 +6,7 @@ image: greek-chicken-gyros-with-tzaziki.webp
 original_url: https://www.recipetineats.com/greek-chicken-gyros-with-tzatziki/
 # ---
 tags:
+- to_check
 - mains
 description: The marinade for the chicken is so sensational that I use it even when I'm not making Gyros! This is fantastic
   for entertaining because you can just lay it all out for guests to help themselves. The smell when the chicken is cooking

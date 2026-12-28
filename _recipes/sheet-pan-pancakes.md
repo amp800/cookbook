@@ -6,6 +6,7 @@ image: sheet-pan-pancakes.webp
 original_url: https://bellyfull.net/sheet-pan-pancakes/#wprm-recipe-container-24306
 # ---
 tags:
+- to_check
 - breakfast
 description: Breakfast just got a lot easier and faster with these Sheet Pan Pancakes! Same great flavor and texture, but
   no more waiting, flipping, and family members eating in shifts.

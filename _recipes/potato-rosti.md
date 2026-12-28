@@ -6,6 +6,7 @@ image: potato-rosti.webp
 original_url: https://www.recipetineats.com/potato-rosti
 # ---
 tags:
+- to_check
 - sides
 - vegetarian
 description: If you want crispy and deep golden instead instead of burnt, don't skimp on the fat. If you want ultimate flavour,

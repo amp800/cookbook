@@ -6,6 +6,7 @@ image: laksa-noodle-soup.webp
 original_url: https://www.recipetineats.com/laksa-soup/#wprm-recipe-container-25080
 # ---
 tags:
+- to_check
 - mains
 description: This is a recipe for a real Malaysian restaurant quality laksa made by sprucing up store bought laksa paste!
   You can't just dump store bought laksa paste into coconut broth! The key is to freshen up the paste by sautéing it with

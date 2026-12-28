@@ -6,6 +6,7 @@ image: canederli-speck-cheese-and-bread-dumplings.webp
 original_url: https://www.greatitalianchefs.com/recipes/canederli-dumplings-recipe
 # ---
 tags:
+- to_check
 - entrees
 - mains
 description: Canederli are bread dumplings flavoured with Alpine ingredients such as speck (a local cured meat) and cheese.

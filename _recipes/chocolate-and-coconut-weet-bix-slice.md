@@ -6,6 +6,7 @@ image: chocolate-and-coconut-weet-bix-slice.webp
 original_url: https://www.taste.com.au/recipes/chocolate-coconut-slice/cec8f686-3efd-4511-8d5c-cf56bfbd7f36
 # ---
 tags:
+- to_check
 - desserts
 - snacks
 description: Transform Weet-Bix into this easy chocolate and coconut slice. It makes the perfect recipe for a bake sale, party
