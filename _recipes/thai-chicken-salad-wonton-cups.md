@@ -1,5 +1,6 @@
 ---
 date_added: '2023-11-29'
+untried: true
 layout: recipe
 title: Thai Chicken Salad Wonton Cups
 image: thai-chicken-salad-wonton-cups.webp
@@ -17,22 +18,22 @@ total_time: '35'
 ingredients:
 - 12 wonton wrappers
 - 'DRESSING:'
-- 1 garlic (smashed (note 1))
+- 1 garlic, smashed - note 1
 - 1 1/2 tbsp lime juice
 - 2 tsp rice vinegar
 - 2 1/2 tsp fish sauce
 - 1 tsp soy sauce
-- 1 1/2 tbsp canola oil ((or grape seed, vegetable (or other neutral flavoured oil)))
-- 1 tsp sugar ((or honey))
-- 1 - 2 birds eye chilli (deseeded and finely chopped (or 1 - 2 tsp of chili paste (or hot sauce)))
+- 1 1/2 tbsp rice bran oil
+- 1 tsp sugar (or honey)
+- 1 tsp of chili paste
 - 'CHICKEN SALAD:'
-- 1 1/2 cups shredded cooked chicken ((i used poached chicken breast))
+- 1 1/2 cups shredded cooked chicken
 - 1 1/2 cups finely shredded cabbage
-- 3/4 cup carrot (finely julienned)
-- 1/3 cup finely chopped shallots/scallions ((or sub with red onion (or eschallots)))
+- 3/4 cup carrot, finely julienned
+- 1/3 cup finely chopped shallots
 - 'GARNISH:'
 - sesame seeds
-- fresh coriander/cilantro leaves
+- fresh coriander
 # ---
 directions:
 - Preheat oven to 160C
@@ -45,8 +46,8 @@ directions:
   between the cups. Garnish with sesame seeds and cilantro/coriander, if using. Serve immediately.'
 # ---
 notes:
-- 'Recipe Notes: 1. Use the side of your knife to smash a garlic clove so it breaks open but remains in one piece. You don''t
-  even need to peel it. The garlic is used to infuse the dressing. You could use minced garlic if you prefer but I find that
-  the garlic flavour is too strong for my taste.'
-- 2. The cups are best assembled just prior to serving.
+- Use the side of your knife to smash a garlic clove so it breaks open but remains in one piece. You don't even need to peel
+  it. The garlic is used to infuse the dressing. You could use minced garlic if you prefer but I find that the garlic flavour
+  is too strong for my taste.
+- The cups are best assembled just prior to serving.
 ---
