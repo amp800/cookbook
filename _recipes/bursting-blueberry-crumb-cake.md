@@ -6,7 +6,6 @@ image: bursting-blueberry-crumb-cake.webp
 original_url: https://www.recipetineats.com/bursting-blueberry-crumb-cake/
 # ---
 tags:
-- to_check
 - desserts
 description: With almost double the blueberries of normal recipes and extra crunchy streusel topping, this Blueberry Crumb
   Cake is like a blueberry crumble on a soft, warm lemon cake. Melty scoop of vanilla ice cream on top is perfection!
@@ -16,28 +15,28 @@ cook_time: '65'
 total_time: '80'
 ingredients:
 - 'CRUNCH CRUMB (STREUSEL):'
-- 2/3 cups flour (plain/all-purpose)
-- 1/2 cup caster sugar ((superfine sugar))
+- 2/3 cup plain flour
+- 1/2 cup caster sugar
 - 1/2 tsp cinnamon powder
-- 1/8 tsp cooking/kosher salt
+- 1/8 tsp salt
 - 60 g / 4 tbsp melted butter
 - 'LEMON VANILLA CAKE:'
 - 1/4 tsp vanilla extract
-- 1 1/3 cups flour (plain/all-purpose)
+- 1 1/3 cups plain flour
 - 2 tsp baking powder
-- 1/4 tsp cooking/kosher salt
-- 3/4 cup caster sugar ((superfine sugar))
+- 1/4 tsp salt
+- 3/4 cup caster sugar
 - 1 tsp vanilla extract
 - 1 tbsp lemon zest
 - 2 large eggs
-- 90 g / 6 tbsp unsalted butter (melted then cooled slightly (don’t use piping hot))
-- 1/3 cup sour cream (at room temperature (sub plain yogurt))
-- 1/3 cup milk (at room temperature (full fat best, low fat ok))
+- 90 g / 6 tbsp unsalted butter, melted then cooled slightly (don’t use piping hot)
+- 1/3 cup sour cream, at room temperature (sub plain yogurt)
+- 1/3 cup milk, at room temperature
 - 'BLUEBERRIES:'
-- 500 g / 1 lb fresh blueberries ((note 1 for frozen))
+- 500 g fresh blueberries (for frozen<sup>1</sup>)
 - 2 tsp lemon juice
-- 2 tbsp caster sugar ((superfine sugar))
-- 3 tbsp flour (plain/all-purpose)
+- 2 tbsp caster sugar
+- 3 tbsp plain flour
 # ---
 directions:
 - Preheat oven to 200°C (180°C fan-forced). Line a 20cm springform pan with paper.
@@ -46,11 +45,12 @@ directions:
 - Zest the lemon first and put it aside for the batter before measuring out juice for the blueberry tossing.
 - 'Blueberries: Toss the blueberries with lemon juice to wet the surface. Sprinkle with sugar and flour, toss to coat. Set
   aside.'
-- 'Lemon vanilla cake: Whisk dry - Whisk the flour, baking powder and salt in a small bowl.'
-- 'Lemon vanilla cake: Whisk wet - In a larger bowl, whisk the sugar, vanilla, zest and eggs until the surface is a bit foamy
-  (~ 15 sec by hand). Add the butter and sour cream, whisk until smooth.'
-- 'Lemon vanilla cake: Combine wet and dry - Switch to a rubber spatula. Add the flour in 3 batches, folding in between until
-  the flour is mostly incorporated. Then add the milk and stir until combined. Some small lumps is ok!'
+- 'LEMON VANILLA CAKE:'
+- Whisk dry - Whisk the flour, baking powder and salt in a small bowl.
+- Whisk wet - In a larger bowl, whisk the sugar, vanilla, zest and eggs until the surface is a bit foamy (~ 15 sec by hand).
+  Add the butter and sour cream, whisk until smooth.
+- Combine wet and dry - Switch to a rubber spatula. Add the flour in 3 batches, folding in between until the flour is mostly
+  incorporated. Then add the milk and stir until combined. Some small lumps is ok!
 - Assembling – Pour the batter into the pan. Scatter blueberries on top. Sprinkle any leftover flour at the bottom of the
   blueberry bowl on top of the blueberries. Cover with chunks of crumb, aiming for ~85% coverage. If necessary, enclose powdery
   bits in your fist to press them into clumps!
@@ -58,15 +58,16 @@ directions:
   is ok!).
 - Cool 10 minutes in the pan. Remove the cake from the springform pan then cool for at least another 10 minutes before cutting
   to serve.
-- 'Serving: For the best blueberry crumble-cake experience, serve warm with a scoop of vanilla ice cream! Otherwise, be normal
-  and serve it at room temperature. Ice cream or cream also welcome here.'
+- 'SERVING:'
+- For the best blueberry crumble-cake experience, serve warm with a scoop of vanilla ice cream! Otherwise, be normal and serve
+  it at room temperature. Ice cream or cream also welcome here.
 # ---
 notes:
+- Frozen blueberries can be used too. Don’t thaw! Toss with the flour & sugar just before using (if you do it before making
+  the batter it will start to melt). It will take an extra 10 minutes to bake. If the top starts to get overly brown, just
+  cover with foil.
+- Pan – Best to use a springform pan else you will lose streusel topping when inverting out of a standard cake pan.
+- Storage – Cake will keep for 5 days in the fridge. But always bring to room temp before serving, though best to serve slightly
+  warm! If it’s quite cool where you are it will keep in the pantry too, in an airtight container.
 - Ensure your eggs, sour cream and milk are not fridge cold as they will not incorporate into the batter properly.
-- 'Recipe Notes:: 1. Frozen blueberries can be used too. Don’t thaw! Toss with the flour & sugar just before using (if you
-  do it before making the batter it will start to melt). It will take an extra 10 minutes to bake. If the top starts to get
-  overly brown, just cover with foil.'
-- 2.  Pan – Best to use a springform pan else you will lose streusel topping when inverting out of a standard cake pan.
-- 3. Storage – Cake will keep for 5 days in the fridge. But always bring to room temp before serving, though best to serve
-  slightly warm! If it’s quite cool where you are it will keep in the pantry too, in an airtight container.
 ---
