@@ -18,8 +18,8 @@ ingredients:
 - 1 onion (finely chopped)
 - 2 garlic cloves (minced)
 - 1 red capsicum/bell peppers (cut into strips)
-- 2 cans chickpeas (drained <sup>1</sup>
-- 400 mL coconut milk (full fat for best flavour <sup>2</sup>
+- 2 cans chickpeas (drained - note1)
+- 400 mL coconut milk (full fat for best flavour - note 2)
 - 400 mL can crushed tomato
 - 1 cup (250 mL) chicken or vegetable stock, low sodium
 - 1 tablespoon paprika
