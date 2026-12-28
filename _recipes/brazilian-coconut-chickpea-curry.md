@@ -18,7 +18,7 @@ ingredients:
 - 1 onion (finely chopped)
 - 2 garlic cloves (minced)
 - 1 red capsicum/bell peppers (cut into strips)
-- 2 cans chickpeas (drained - note1)
+- 2 cans chickpeas (drained - note 1)
 - 400 mL coconut milk (full fat for best flavour - note 2)
 - 400 mL can crushed tomato
 - 1 cup (250 mL) chicken or vegetable stock, low sodium
@@ -32,7 +32,7 @@ ingredients:
 - 3 tablespoons coriander (roughly chopped, plus more for serving)
 - 1 tablespoon lime juice (plus extra wedges for serving)
 - Yogurt (optional)
-- Rice - (or something to soak up the sauce <sup>4</sup>
+- Rice - (or something to soak up the sauce - note 4)
 # ---
 directions:
 - Heat oil in a pot or large deep skillet over high heat. Add garlic and onion, cook for 1 minute.
