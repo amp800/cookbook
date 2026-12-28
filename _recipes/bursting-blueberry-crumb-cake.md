@@ -33,7 +33,7 @@ ingredients:
 - 1/3 cup sour cream, at room temperature (sub plain yogurt)
 - 1/3 cup milk, at room temperature
 - 'BLUEBERRIES:'
-- 500 g fresh blueberries (for frozen<sup>1</sup>)
+- 500 g fresh blueberries (for frozen see note 1)
 - 2 tsp lemon juice
 - 2 tbsp caster sugar
 - 3 tbsp plain flour
