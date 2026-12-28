@@ -11,7 +11,7 @@ layout: default
     
     <div class="search-bar">
       <span class="search-icon">⌕</span>
-      <input type="text" id="recipe-search" class="search-input" placeholder="Search recipes…" autocomplete="off">
+      <input type="text" id="recipe-search" class="search-input" placeholder="Search recipes or tags…" autocomplete="off">
       <button class="search-clear" id="search-clear" title="Clear">✕</button>
     </div>
 
@@ -20,6 +20,7 @@ layout: default
       <button class="sort-btn active" data-sort="date">Recently Added</button>
       <button class="sort-btn" data-sort="time">Quickest</button>
       <button class="filter-btn" id="untried-filter" type="button" aria-pressed="false">Untried only</button>
+      <button class="filter-btn" id="to-check-filter" type="button" aria-pressed="false">To check only</button>
     </div>
 
     <div class="recipe-grid">
@@ -50,6 +51,7 @@ layout: default
       {% endif %}
       <a href="{{ post.url | relative_url }}" class="recipe-card"
          data-search="{{ search_text | strip_html | strip_newlines | downcase | escape }}"
+         data-tags="{{ post.tags | join: ' ' | downcase | escape }}"
          data-date="{{ post.date_added | date: '%s' }}"
          data-time="{{ post.total_time | default: post.cook_time | default: 9999 }}"
          data-untried="{% if post.untried %}true{% else %}false{% endif %}">
@@ -61,6 +63,9 @@ layout: default
           {% endunless %}
           {% if post.untried %}
             <span class="card-untried-badge">Untried</span>
+          {% endif %}
+          {% if post.tags contains 'to_check' %}
+            <span class="card-check-badge">To check</span>
           {% endif %}
         </div>
 
@@ -214,6 +219,23 @@ layout: default
     letter-spacing: 0.08em;
     padding: 4px 10px;
     background: #E63946;
+    color: #fff;
+    border: 2px solid #000;
+    border-radius: 3px;
+  }
+
+  .card-check-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.6rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    background: #000;
     color: #fff;
     border: 2px solid #000;
     border-radius: 3px;
@@ -442,6 +464,8 @@ layout: default
   var grid = document.querySelector('.recipe-grid');
   var untriedBtn = document.getElementById('untried-filter');
   var untriedOnly = false;
+  var toCheckBtn = document.getElementById('to-check-filter');
+  var toCheckOnly = false;
 
   // Insert a no-results message element once
   var noResults = document.createElement('p');
@@ -450,20 +474,32 @@ layout: default
   grid.appendChild(noResults);
 
   function filterCards() {
-    var query = input.value.trim().toLowerCase().replace(/\s+/g, ' ');
+    // Use both "to_check" and typed variants such as "#to_check" or "to check".
+    var query = input.value.trim().toLowerCase().replace(/\s+/g, ' ').replace(/^#+/, '');
+    var tagQuery = query.replace(/\s+/g, '_');
     var cards = grid.querySelectorAll('.recipe-card');
     var visible = 0;
     cards.forEach(function (card) {
       var searchableText = card.dataset.search || '';
-      var matchesSearch = !query || searchableText.indexOf(query) !== -1;
+      var cardTags = (card.dataset.tags || '').split(' ');
+      var matchesSearch = !query
+        || searchableText.indexOf(query) !== -1
+        || (tagQuery !== query && searchableText.indexOf(tagQuery) !== -1);
       var matchesUntried = !untriedOnly || card.dataset.untried === 'true';
-      var show = matchesSearch && matchesUntried;
+      var matchesToCheck = !toCheckOnly || cardTags.indexOf('to_check') !== -1;
+      var show = matchesSearch && matchesUntried && matchesToCheck;
       card.style.display = show ? '' : 'none';
       if (show) visible++;
     });
-    noResults.textContent = (untriedOnly && !query)
-      ? 'No untried recipes — nice work!'
-      : 'No recipes match your search.';
+    if (toCheckOnly && !query) {
+      noResults.textContent = untriedOnly
+        ? 'No untried recipes to check — nice work!'
+        : 'No recipes to check — all done!';
+    } else if (untriedOnly && !query) {
+      noResults.textContent = 'No untried recipes — nice work!';
+    } else {
+      noResults.textContent = 'No recipes match your search.';
+    }
     noResults.style.display = visible === 0 ? 'block' : 'none';
     searchBar.classList.toggle('has-value', query.length > 0);
   }
@@ -479,6 +515,14 @@ layout: default
       untriedOnly = !untriedOnly;
       untriedBtn.classList.toggle('active', untriedOnly);
       untriedBtn.setAttribute('aria-pressed', untriedOnly ? 'true' : 'false');
+      filterCards();
+    });
+  }
+  if (toCheckBtn) {
+    toCheckBtn.addEventListener('click', function () {
+      toCheckOnly = !toCheckOnly;
+      toCheckBtn.classList.toggle('active', toCheckOnly);
+      toCheckBtn.setAttribute('aria-pressed', toCheckOnly ? 'true' : 'false');
       filterCards();
     });
   }
