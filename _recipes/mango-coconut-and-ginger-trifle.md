@@ -1,26 +1,28 @@
 ---
 date_added: '2023-11-29'
+untried: true
 layout: recipe
 title: Mango coconut and ginger trifle
 image: mango-coconut-and-ginger-trifle.webp
 original_url: https://www.abc.net.au/everyday/mango-coconut-and-ginger-trifle/100001904
 # ---
 tags:
-- to_check
 - desserts
 description: Mango and coconut are the stars of this summer trifle.
 yield: 6 servings
 prep_time: '30'
+cook_time: '60'
+total_time: '90'
 ingredients:
-- 45 g (3 tbsp) chia seeds
-- 400 mL (1 can) coconut milk
+- 3 tbsp chia seeds
+- 400 mL coconut milk
 - 2 tbsp maple syrup (or brown sugar)
 - 1/2 tsp vanilla extract
 - 3 ripe mangoes, flesh cut into cubes
 - zest and juice of 1 lime
 - 2cm piece of ginger, peeled and grated
 - 1 tbsp brown sugar
-- 70 g (1 cup) coconut flakes
+- 1 cup coconut flakes
 - 200 g gingernut biscuits, roughly crumbled
 # ---
 directions:
