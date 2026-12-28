@@ -1,12 +1,12 @@
 ---
 date_added: '2023-11-29'
+untried: true
 layout: recipe
-title: Simple French Carrot Salad
+title: French Carrot Salad with Honey Dijon Dressing
 image: simple-french-carrot-salad.webp
 original_url: https://www.recipetineats.com/carrot-salad-with-honey-dijon-dressing/
 # ---
 tags:
-- to_check
 - salads
 - vegetarian
 description: This carrot salad will surprise you - it's so simple, yet so incredibly delicious! I'd go as far as to say it's
@@ -18,14 +18,14 @@ prep_time: '10'
 cook_time: '0'
 total_time: '10'
 ingredients:
-- 4 carrots (medium, peeled)
+- 4 carrots, peeled
 - 2 green onion stems (finely sliced on the diagonal)
-- 1/4 cup parsley (finely chopped (optional))
+- 1/4 cup parsley (finely chopped)
 - 'HONEY DIJON MUSTARD DRESSING:'
 - 1 1/2 tsp dijon mustard
 - 1 tbsp honey
-- 2 tbsp lemon juice (fresh)
-- 4 tbsp extra virgin olive oil
+- 2 tbsp lemon juice
+- 4 tbsp olive oil
 - 1/2 tsp salt
 - 1/4 tsp black pepper
 # ---
