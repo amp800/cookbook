@@ -6,7 +6,6 @@ image: brazilian-coconut-chickpea-curry.webp
 original_url: https://www.recipetineats.com/brazilian-chickpea-curry/
 # ---
 tags:
-- to_check
 - mains
 - vegetarian
 description: A chickpea recipe that even carnivores think is worth making!! The sauce is from this traditional Brazilian Fish
