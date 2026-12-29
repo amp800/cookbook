@@ -25,7 +25,7 @@ except ImportError:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent.parent  # config/tools/importer/scrape.py → repo root
 sys.path.insert(0, str(REPO_ROOT / "config" / "tools"))
-from measurements import normalize_items
+from measurements import normalize_items, normalize_text
 from notes import normalize_note_items
 from recipe_frontmatter import render_recipe_markdown
 
@@ -817,14 +817,15 @@ def fetch_recipe(url: str) -> dict:
 
 def build_markdown(data: dict, image_ref: str, user_tags: list,
                    original_url: str, untried: bool = False) -> str:
-    auto_tags = guess_tags(data.get("title"))
+    title = normalize_text(str(data.get("title") or "Untitled Recipe")).strip()
+    auto_tags = guess_tags(title)
     all_tags = sorted(list(set(auto_tags + (user_tags or []) + ["to_check"])))
     from datetime import date
 
     fm = {
         "date_added": date.today(),
         "layout": "recipe",
-        "title": data.get("title", "Untitled Recipe"),
+        "title": title,
         "image": image_ref or "",
         "original_url": original_url,
         "tags": all_tags,
@@ -836,7 +837,7 @@ def build_markdown(data: dict, image_ref: str, user_tags: list,
     for key in ["description", "yield", "prep_time", "cook_time", "total_time"]:
         val = data.get(key)
         if val:
-            fm[key] = val
+            fm[key] = normalize_text(str(val)) if key == "description" else val
     return render_recipe_markdown(fm)
 
 

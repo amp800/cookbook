@@ -25,7 +25,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(REPO_ROOT / "config" / "tools"))
-from measurements import normalize_items  # noqa: E402
+from measurements import normalize_items, normalize_text  # noqa: E402
 from notes import normalize_note_items  # noqa: E402
 from recipe_frontmatter import render_recipe_markdown  # noqa: E402
 from photo_import import as_list, call_gemini, derive_times, unique_slug  # noqa: E402
@@ -67,7 +67,7 @@ def main():
         print(f"ERROR: {e}", file=sys.stderr)
         sys.exit(1)
 
-    title = str(data.get("title") or "").strip() or "Untitled Recipe"
+    title = normalize_text(str(data.get("title") or "").strip()) or "Untitled Recipe"
     derive_times(data)
     print(f"Read: {title}")
 
@@ -99,7 +99,7 @@ def main():
     for key in ("description", "yield", "prep_time", "cook_time", "total_time"):
         value = str(data.get(key) or "").strip()
         if value:
-            fm[key] = value
+            fm[key] = normalize_text(value) if key == "description" else value
 
     out_path = REPO_ROOT / "_recipes" / f"{slug}.md"
     out_path.write_text(render_recipe_markdown(fm), encoding="utf-8")

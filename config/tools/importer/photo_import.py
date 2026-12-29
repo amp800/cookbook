@@ -29,7 +29,7 @@ import requests
 
 REPO_ROOT = Path(__file__).resolve().parent.parent.parent.parent  # config/tools/importer/photo_import.py → repo root
 sys.path.insert(0, str(REPO_ROOT / "config" / "tools"))
-from measurements import normalize_items  # noqa: E402
+from measurements import normalize_items, normalize_text  # noqa: E402
 from notes import normalize_note_items  # noqa: E402
 from recipe_frontmatter import render_recipe_markdown  # noqa: E402
 
@@ -56,7 +56,7 @@ PROMPT = """You are a recipe digitization assistant. A recipe document is attach
 - "directions": each numbered step as its own list item, cleaned of leading numbers and formatting but keeping all detail (array of strings); preserve section headings as strings beginning with "### "
 
 Rules:
-- Transcribe the recipe faithfully. Use metric grams/kilograms and millilitres/litres, UK 250 ml cups, UK teaspoons/tablespoons, and Celsius temperatures. Do not include pounds, ounces, US cups, or Fahrenheit.
+- Keep teaspoons, tablespoons and cups as written - do not convert them to millilitres. Convert pounds and ounces to rounded metric, fluid ounces to mL, and inches to cm. Convert Fahrenheit to Celsius, rounded to the nearest 5°C. Use Australian terms (for example coriander, not cilantro; yoghurt; plain flour; bicarbonate of soda; capsicum; spring onion; thickened cream) and write "salt" instead of "cooking salt" or "kosher salt". Do not include Fahrenheit or inches in the output.
 - Ignore page furniture: page numbers, cookbook title, chapter headings, headers, footers, photo captions, decorative text, website/blog text. Do not ignore recipe notes or tips; capture them in the notes field.
 - Keep sub-sections of the recipe as separate list items beginning with "### ", never as checkbox ingredients or numbered steps.
 - Return raw JSON only — no markdown fences, no commentary."""
@@ -216,7 +216,7 @@ def main():
         print(f"ERROR: {e}", file=sys.stderr)
         sys.exit(1)
 
-    title = str(data.get("title") or "").strip() or "Untitled Recipe"
+    title = normalize_text(str(data.get("title") or "").strip()) or "Untitled Recipe"
     derive_times(data)
     print(f"Read: {title}")
 
@@ -260,7 +260,7 @@ def main():
     for key in ("description", "yield", "prep_time", "cook_time", "total_time"):
         value = str(data.get(key) or "").strip()
         if value:
-            fm[key] = value
+            fm[key] = normalize_text(value) if key == "description" else value
 
     out_path = REPO_ROOT / "_recipes" / f"{slug}.md"
     out_path.write_text(render_recipe_markdown(fm), encoding="utf-8")
