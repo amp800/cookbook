@@ -92,7 +92,7 @@ directions:
 - Stir in the chopped thyme, tarragon, and parsley. Gently fold in the shredded chicken, frozen peas, drained carrots, and
   cooked leek until evenly coated in the sauce.
 - Set the filling aside and allow it to cool completely before assembling the pie.
-- 'ROLL OUT AND LINE THE PIE PAN:'
+- 'ROLL OUT THE PASTRY AND LINE THE PIE PAN:'
 - Remove the chilled pastry from the refrigerator. Cut off approximately two-thirds of the dough for the bottom crust and
   return the remaining third to the refrigerator.
 - Place a sheet of parchment paper on your work surface and dust it lightly with flour. Place the larger portion of dough
