@@ -6,6 +6,7 @@ image: smashed-beef-koftas-with-yogurt-sauce.jpg
 original_url: https://www.recipetineats.com/smashed-beef-kofta-with-cucumber-yogurt-sauce/#recipe
 # ---
 tags:
+- to_check
 - beef
 description: This Smashed Beef Kofta is a streamlined take on koftas where spiced beef mince is cooked in raggedy chunks rather
   than threading on skewers. Based on a wildly popular New York Times Cooking recipe, it’s impressively fast, incredibly delicious,
@@ -15,7 +16,7 @@ prep_time: '15'
 cook_time: '10'
 total_time: '25'
 ingredients:
-- 15 mL olive oil
+- 1 tbsp olive oil
 - 'SMASHED BEEF KOFTA MIX:'
 - 500 g beef mince - note 1
 - 1 large onion (peeled, kept whole)
