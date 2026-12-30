@@ -5,12 +5,12 @@ title: '[MW] Rocket Salad'
 image: mw-rocket-salad.webp
 # ---
 tags:
-- to_check
 - my_wife's
-- salads
+- salad
 yield: 1 bowl
 ingredients:
-- rocket enough to fill the bowl
+- 'SALAD:'
+- Rocket, enough to fill the bowl
 - 1 cup hazelnuts roasted
 - 1 packet Serrano ham
 - 1 pear sliced
