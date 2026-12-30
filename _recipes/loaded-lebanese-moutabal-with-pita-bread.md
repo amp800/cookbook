@@ -6,7 +6,6 @@ image: loaded-lebanese-moutabal-with-pita-bread.jpg
 original_url: https://www.abc.net.au/news/2026-10-31/loaded-lebanese-moutabal-eggplant-dip-with-pita-bread-for-dinner/107316580#recipe
 # ---
 tags:
-- to_check
 - baking
 - bread
 - dinner
@@ -19,18 +18,18 @@ total_time: '40'
 ingredients:
 - '### Moutabal'
 - 2 large eggplants
-- 30 mL tahini
-- 30 mL lemon juice
-- 2.5 mL salt
-- 30 mL yoghurt
+- 2 tbsp tahini
+- 2 tbsp lemon juice
+- 1/2 tsp salt
+- 2 tbsp yoghurt
 - 1 garlic clove, minced
 - '### Topping'
-- 15 mL olive oil
-- 15 mL pine nuts
+- 1 tbsp olive oil
+- 1 tbsp pine nuts
 - 250g beef mince
-- 2.5 mL salt
-- 3.75 mL Lebanese baharat spice mix
-- 5 mL pomegranate molasses
+- 1/2 tsp salt
+- 3/4 tsp Lebanese baharat spice mix
+- 1 tsp pomegranate molasses
 - '### To serve'
 - 1 tomato, diced
 - ½ red onion, diced
