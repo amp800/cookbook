@@ -1,6 +1,5 @@
 ---
 date_added: 2026-12-26
-untried: true
 layout: recipe
 title: Homemade Chicken Pot Pie
 image: homemade-chicken-pot-pie.jpg
@@ -8,6 +7,7 @@ original_url: https://nickskitchen.com/homemade-chicken-pot-pie/
 # ---
 tags:
 - chicken
+- my_daughter's
 description: A hearty pot pie loaded with tender chicken and veggies.
 yield: 10 servings
 prep_time: '45'
