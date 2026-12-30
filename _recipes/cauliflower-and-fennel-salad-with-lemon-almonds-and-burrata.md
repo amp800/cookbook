@@ -6,18 +6,19 @@ image: cauliflower-and-fennel-salad-with-lemon-almonds-and-burrata.webp
 original_url: https://www.delicious.com.au/recipes/cauliflower-fennel-salad-lemon-almonds-burrata/csx9tpkf
 # ---
 tags:
-- to_check
 - salads
 - vegetarian
-description: “Use hazelnuts if you prefer and regular mozzarella if you can’t find burrata," says Leanne Kitchen.
+description: Use hazelnuts if you prefer; and mozzarella if you can’t find burrata.
 yield: 4 servings
 ingredients:
+- 'SALAD:'
 - 1/2 cup almonds
 - 1/2 cauliflower
-- 2 bulb fennel trimmed
-- 1 handful rocket
-- 1 handful basil leaves torn
-- 250 g burrata cheese torn into 2 cm pieces
+- 2 baby fennel bulbs, trimmed
+- 1 large handful rocket
+- 1 handful basil leaves, torn
+- 250 g burrata cheese, torn into 2 cm pieces
+- 'LEMON DRESSING:'
 - 1 egg yolk
 - 1 tbsp dijon mustard
 - 1 tbsp honey
