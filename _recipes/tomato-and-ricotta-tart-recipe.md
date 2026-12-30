@@ -1,12 +1,11 @@
 ---
 date_added: 2026-12-09
 layout: recipe
-title: Tomato and ricotta tart recipe
+title: Tomato and ricotta tart
 image: tomato-and-ricotta-tart-recipe.jpg
 original_url: https://www.taste.com.au/recipes/tomato-ricotta-tart-recipe/e8rvxyuz
 # ---
 tags:
-- to_check
 - tart
 - vegetarian
 description: Serve with baby rocket leaves and basil leaves.
@@ -16,12 +15,12 @@ cook_time: '20'
 total_time: '30'
 ingredients:
 - 3 sheets puff pastry, just thawed
-- 1 coles australian free range egg yolk, lightly whisked
-- 15 mL milk
+- 1 egg yolk, lightly whisked
+- 1 tbsp milk
 - 250g ricotta
-- 100g danish-style fetta, crumbled
-- 1/2 cup (40g) finely grated parmesan
-- 1/4 cup (65g) basil pesto
+- 100g Danish fetta, crumbled
+- 1/2 cup finely grated parmesan
+- 1/4 cup basil pesto
 - 500g mixed tomatoes, thickly sliced
 # ---
 directions:
