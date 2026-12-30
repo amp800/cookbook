@@ -55,10 +55,6 @@ directions:
 - Enjoy your well earned pie 🥧
 # ---
 notes:
-- 'Poached Chicken: for a shortcut, feel free to skip poaching the chicken and use a store-bought rotisserie chicken instead.'
-- 'Make Ahead: Prepare the pastry dough up to two days in advance, and store it tightly wrapped in the refrigerator. You can
-  also poach the chicken and prepare the filling one to two days ahead of time, storing it in an airtight container in the
-  refrigerator. Keep the pastry and filling separate until ready to assemble and bake to prevent a soggy crust.'
 - 'Unbaked Pie: Assemble the chicken pot pie with completely cooled filling, but don’t add the egg wash. Wrap tightly in plastic
   wrap and refrigerate for up to 24 hours before baking. Brush with egg wash just before placing it in the oven, adding a
   few extra minutes to the baking time if needed. Alternatively, freeze the unbaked pie for up to three months. Thaw overnight
