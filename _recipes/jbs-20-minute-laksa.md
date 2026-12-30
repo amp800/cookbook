@@ -5,7 +5,6 @@ title: JB'S 20-MINUTE LAKSA
 image: jbs-20-minute-laksa.jpg
 # ---
 tags:
-- to_check
 - asian
 - quick
 - seafood
@@ -26,7 +25,7 @@ ingredients:
 - 3 tbsp fish sauce
 - 1 tbsp+ lime juice
 - '### TO SERVE'
-- 1½ cups (120 g) bean sprouts
+- 1 ½ cups (120 g) bean sprouts
 - Fresh coriander leaves (highly recommended)
 - 1 or 2 red bird's eye chillies*, finely sliced (optional)
 - 2 tbsp crispy fried shallots* (optional)
