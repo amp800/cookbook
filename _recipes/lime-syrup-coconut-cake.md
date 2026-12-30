@@ -6,7 +6,6 @@ image: lime-syrup-coconut-cake.jpg
 original_url: https://www.paddysmarkets.com.au/recipes/making-lime-syrup-coconut-cake-with-recipe-sydney-markets
 # ---
 tags:
-- to_check
 - baking
 - dessert
 description: Delight in the tropical flavors of lime syrup coconut cake. This moist and fluffy cake is infused with zesty
@@ -23,9 +22,9 @@ ingredients:
 - 250g unsalted butter, chopped (at room temperature)
 - 1 cup caster sugar
 - 1 tsp vanilla extract
-- 4 large free-range eggs (at room temperature), whisked
+- 4 large eggs (at room temperature), whisked
 - 1 cup desiccated coconut
-- 12⁄3 cups self-raising flour, sifted
+- 1 2⁄3 cups self-raising flour, sifted
 - 1⁄4 cup milk
 - 1⁄3 cup thick Greek-style natural yoghurt + extra to serve
 - 1 tsp fine lime zest
@@ -46,4 +45,7 @@ directions:
   until syrupy.
 - STEP 4 Place cake onto a large serving plate. Gently prick cake with a skewer then slowly drizzle over the hot lime syrup.
   Set aside to cool completely. Slice and serve with thick natural yoghurt.
+# ---
+notes:
+- Substitute coconut with almond flour for a gluten-free option.
 ---
