@@ -5,7 +5,6 @@ title: Stuffed Pork Fillets
 image: hazelnut-apple-stuffing-and-savoury-sweet-cider-pan-sauce.jpg
 # ---
 tags:
-- to_check
 - dinner
 - pork
 - sauce
@@ -30,7 +29,7 @@ ingredients:
 - 2 tsp apple cider vinegar (plus extra to taste)
 - 2 cloves garlic, smashed
 - 2 sprigs fresh rosemary or thyme
-- 40g cold unsalted butter, cubed (or 80ml / 1/3 cup thickened cream)
+- 40g cold unsalted butter, cubed (or 1/3 cup thickened cream)
 - Black pepper, to taste
 # ---
 directions:
