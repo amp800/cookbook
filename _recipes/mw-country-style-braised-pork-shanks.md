@@ -6,7 +6,6 @@ image: mw-country-style-braised-pork-shanks.webp
 original_url: https://www.askchefdennis.com/beer-braised-pork-shank/
 # ---
 tags:
-- to_check
 - mains
 - my_wife's
 description: My Country-Style Beer Braised Pork Shank recipe is easy to make. You'll love the outrageously tender pork shank
@@ -16,7 +15,7 @@ prep_time: '15'
 cook_time: '165'
 total_time: '180'
 ingredients:
-- 1 kg pork shanks (~4 shanks)
+- 2.25 kg pork shanks (~4 shanks)
 - 1/2 cup plain flour seasoned with sea salt and black pepper
 - 1 cup carrot chopped
 - 1 cup onion chopped
