@@ -24,11 +24,9 @@ ingredients:
 - 3 tbsp crushed peanuts (optional)
 # ---
 directions:
-- Heat pan on medium heat, then add 2 tbsp neutral cooking oil and 4 cloves garlic. Saute until lightly browned.
-- Add the rest of the ingredients except the chili paste (5 tbsp hoisin sauce, 2 tbsp smooth peanut butter, 1/2 cups water)
-  and mix to combine.
+- Heat pan on medium heat, then add rice bran oil and garlic. Saute until lightly browned.
+- Add the rest of the ingredients except the chili paste (hoisin sauce, smooth peanut butter, water) and mix to combine.
 - Turn the heat up to medium high, and bring to a boil.
-- Once it hits a boil immediately shut off the heat and add the 1 tsp sambal chilli paste. The sauce will thicken a lot as
-  it cools.
-- 'Optional: top with a little bit of 3 tbsp crushed peanuts split among each dipping bowl.'
+- Once it hits a boil immediately shut off the heat and add the sambal chilli paste. The sauce will thicken a lot as it cools.
+- 'Optional: top with a little bit of crushed peanuts split among each dipping bowl.'
 ---
