@@ -1,7 +1,7 @@
 ---
 date_added: 2026-12-26
 layout: recipe
-title: Homemade Chicken Pot Pie - amazing persons recipe!
+title: '[MD] Chicken Pot Pie'
 image: homemade-chicken-pot-pie.jpg
 original_url: https://nickskitchen.com/homemade-chicken-pot-pie/
 # ---
@@ -15,14 +15,14 @@ cook_time: '100'
 total_time: '205'
 ingredients:
 - 2 or 3 sheets of puff pastry
-- 2 + 1/2 cups of chicken stock or any pre made stock
+- 2 1/2 cups of chicken stock or any pre made stock
 - 'PIE FILLING:'
 - 1 large carrot - diced
-- 1 whole bbq chook
+- 1 whole BBQ chicken
 - 1 leek (trimmed and washed)
 - 60g unsalted butter (diced, plus an extra knob for the leeks)
 - ½ cup plain flour
-- 2½ cup chicken stock
+- 2 ½ cup chicken stock
 - ½ cup thickened cream (sub full cream milk)
 - 1 tsp Dijon mustard
 - 1 tsp Worcestershire sauce
@@ -32,14 +32,14 @@ ingredients:
 - ½ cup frozen peas
 # ---
 directions:
-- Shred the bbq pre made chicken into shred or little bits
+- Shred the BBQ chicken into little bits
 - Cut the carrot (dice) and leek (half circles)
 - Add the carrot and leek into a frypan/saucepan with a tab of oil and fry it up until your liking
 - Add frozen peas to quickly defrost
 - Take the vegetables out of the pan and set them aside to cool
 - Add butter and flour into a saucepan and stir until everything is incorporated and the flour is cooking out, then take off
   heat
-- Gradually add the 2 + ½ cups of stock  and whisk
+- Gradually add the 2 ½ cups of stock and whisk
 - Put back on medium heat to thicken
 - Once thickened for your liking, take it off heat and add the dijon mustard, heavy cream and worcestershire sauce
 - In a big bowl mix the shredded chicken with the sauce mixture and the vegetables
@@ -47,10 +47,10 @@ directions:
 - Set a big oven to 200°C, put a tray in the oven and line a pie pan
 - Lay out the bottom puff pastry on the tin and shape it into the size of the pie tin
 - Then once there is no holes, add the cooled filling into the crust shell and spread around
-- Add another sheet of puff pastry on top of the filling , acting as the top crust
+- Add another sheet of puff pastry on top of the filling, acting as the top crust
 - Poke holes in the top for steam to get out
 - Put the pie on the already hot tray
-- Cook for 23 minutes at 200°C, then spin it around and for 12minutes change the temperature to 180°C
+- Cook for 23 minutes at 200°C, then spin it around and for 12 minutes change the temperature to 180°C
 - Once done, serve on plates
 - Enjoy your well earned pie 🥧
 # ---
