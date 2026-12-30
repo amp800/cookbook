@@ -6,8 +6,9 @@ image: pork-roast-with-crispy-pork-crackling.webp
 original_url: https://www.recipetineats.com/pork-shoulder-roast-with-crispy-crackling/#recipe
 # ---
 tags:
-- to_check
 - mains
+- crackling
+- pork
 description: 'This is how to make a pork roast with tender juicy flesh, with a crazy-crispy crackling! The crackle is bubbly
   and puffy from edge to edge as it should be, rather than an impenetratable rock hard flat sheet of skin or worse still,
   littered with rubbery patches. And the gravy is to die for, thanks to the flavour loaded roasting pan juices! KEY STEPS:
@@ -20,14 +21,14 @@ total_time: '215'
 ingredients:
 - '### PORK'
 - 3 kg pork shoulder unrolled/netting removed (Note 1 & 6)
-- 3 tsp salt (Note 7)
+- 3 tsp salt <sup>7</sup>
 - 1 1/4 tsp pepper
 - 1 1/2 tbsp olive oil
 - 1 clove garlic halved horizontally
 - 2 onion halved
-- 2 cup white wine (Note 2)
+- 2 cup white wine <sup>2</sup>
 - '### GRAVY'
-- 1/4 cup plain flour (Note 5)
+- 1/4 cup plain flour <sup>5</sup>
 - 2 cup chicken stock
 - salt
 - pepper
@@ -69,7 +70,7 @@ directions:
 - 'Season: Adjust salt and pepper to taste. Pour into serving jug. Serve with pork.'
 # ---
 notes:
-- '1. Pork: For best crackling, use a flat, boneless pork shoulder that is not scored, preferably without a big “flappy” piece
+- 'Pork: For best crackling, use a flat, boneless pork shoulder that is not scored, preferably without a big “flappy” piece
   hanging off it. The perfect piece is a neat square or rectangle shape that is fairly even thickness all over with a flat,
   smooth skin. Why boneless? Because the skin lays flatter = better crackling. The skin of bone-in pork shoulder buckles and
   warps as the meat cooks = impossible to crackle all over (some will burn, some will crackle nicely, but many divets/dents/crevices/the
@@ -79,25 +80,23 @@ notes:
   skin) will work just fine too. Note, however, if pork is not scored properly and the slashes cut into the meat, the juices
   will bubble up onto skin and you’ll get rubbery patches. This is a notorious problem with pork purchased from grocery stores!
   Fridge-drying HIGHLY recommended if your pork was purchased vac-packed (as most supermarket pork is).'
-- 2. Liquid – Any dry white wine or cider is fine. Even apple juice is great, which I have tried and loved. Chicken broth/stock
+- Liquid – Any dry white wine or cider is fine. Even apple juice is great, which I have tried and loved. Chicken broth/stock
   (low sodium) can also be used but it you do, use half water and half broth for the gravy. Water can also be used (but stick
   with broth for gravy).
-- 3. Levelling the skin = even heat distribution = better crackling. Read in post. Use scrunched up balls of foil tucked under
+- Levelling the skin = even heat distribution = better crackling. Read in post. Use scrunched up balls of foil tucked under
   the pork to level the skin before blasting with high heat to get the bubble.
-- 4. Gravy colour is dependent on the browning in the pan juices. If your gravy is lighter than you want, a cheeky tip is
-  to use DARK soy sauce instead of salt. It will darken your gravy whilst also seasoning it, but no one will ever taste the
-  soy sauce!
-- '5. GRAVY GLUTEN-FREE OPTION: Mix 2 tbsp cornflour with a splash of the broth. Then add it into the saucepan with the rest
+- Gravy colour is dependent on the browning in the pan juices. If your gravy is lighter than you want, a cheeky tip is to
+  use DARK soy sauce instead of salt. It will darken your gravy whilst also seasoning it, but no one will ever taste the soy
+  sauce!
+- 'GRAVY GLUTEN-FREE OPTION: Mix 2 tbsp cornflour with a splash of the broth. Then add it into the saucepan with the rest
   of the broth and the pan juices, per recipe. As it simmers, it will thicken into a gravy consistency.'
-- 6. DIFFERENT PORK SIZES – The cook times below are based on pork that is around 5-8 cm thick, including skin. I don’t recommend
-  using this recipe for pork less than 1.5kg.
-- '- 1.5kg: Reduce slow cook time by 30 minutes, and check at 1 hour to ensure it’s level'
-- '- 2 – 3kg: Cook times per recipe'
-- '- 3.5 – 4.5kg: Add 30 – 45 minutes to the slow cook time and add 1 cup extra liquid (helps keep the flesh more moist +
-  ensures pan doesn’t dry out)'
-- 7. Salt – must use coarse salt here, not table salt and not sea salt flakes. Table salt is too fine, flakes don’t work
-  as well. Coarse salt has larger grains and makes the best bubbly crispy crackling.
-- 8. Reheating leftovers – Separate meat from crackling, cool crackling uncovered. Store separately. Reheat meat in microwave
+- 'DIFFERENT PORK SIZES – The cook times below are based on pork that is around 5-8 cm thick, including skin. I don’t recommend
+  using this recipe for pork less than 1.5kg. 1.5kg: Reduce slow cook time by 30 minutes, and check at 1 hour to ensure it’s
+  level. 2 – 3kg: Cook times per recipe. 3.5 – 4.5kg: Add 30 – 45 minutes to the slow cook time and add 1 cup extra liquid
+  (helps keep the flesh more moist + ensures pan doesn’t dry out)'
+- Salt – must use coarse salt here, not table salt and not sea salt flakes. Table salt is too fine, flakes don’t work as well.
+  Coarse salt has larger grains and makes the best bubbly crispy crackling.
+- Reheating leftovers – Separate meat from crackling, cool crackling uncovered. Store separately. Reheat meat in microwave
   and crackling in oven at 160C for 5 to 8 minutes. Making ahead – Best served freshly cooked, the meat is just not as juicy
   if reheated. If you want crackling pork roast that can be made ahead, I recommend pork belly (fattier meat = reheats near
   perfectly next day with 100% perfect crispy crackling).
