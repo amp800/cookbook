@@ -5,7 +5,6 @@ title: Pistachio Shortbread Cookies
 image: pistachio-shortbread-cookie-recipe.jpg
 # ---
 tags:
-- to_check
 - baking
 - cookies
 - dessert
@@ -17,10 +16,10 @@ cook_time: 20 mins
 total_time: 1 hr 25 mins
 ingredients:
 - 230 g salted butter, (room temperature)
-- 100 g (1/2 cup) white sugar
+- 100 g (1/2 cup) caster sugar
 - 250 g (2 cups) plain flour
-- 120 g (1 cup) Pistachios, (without shells)
-- 113 g Dark Chocolate
+- 120 g (1 cup) Pistachios (without shell)
+- 120 g Dark Chocolate
 # ---
 directions:
 - Put the room-temperature butter in a mixing bowl and beat it lightly with a wooden spoon to soften some more.
@@ -48,6 +47,4 @@ directions:
 notes:
 - Make sure you use real chocolate and not chocolate chips - chocolate chips contain extra ingredients to make them bake stable,
   which stops them from melting properly.
-- On melting the chocolate - For a more professional finish, you can temper your chocolate. Did you know you can easily temper
-  chocolate in the microwave without a thermometer? See my blog post on how to temper chocolate to find out how.
 ---
