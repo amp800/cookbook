@@ -6,7 +6,8 @@ image: lemon-crinkle-cookies.webp
 original_url: https://sallysbakingaddiction.com/lemon-crinkle-cookies/
 # ---
 tags:
-- to_check
+- cookies
+- lemon
 description: This citrus spin on a crinkle cookie is a lemon lover's delight. Chilling the cookie dough is important because
   it helps the flavors to develop, prevents spreading, and makes the otherwise sticky cookie dough easy to handle. Make sure
   you have a citrus juicer and zester.
@@ -15,41 +16,43 @@ prep_time: '200'
 cook_time: '15'
 total_time: '215'
 ingredients:
-- 2 and 1/2 cups (313g) plain flour (spooned & leveled)
-- 1 tsp cornflour*
+- 2 and 1/2 cups plain flour (spooned & leveled)
+- 1 tsp cornflour - note 1
 - 1 tsp bicarbonate of soda
 - 1/2 tsp salt
-- 3/4 cup (12 Tbsp; 170g) unsalted butter, softened to room temperature
+- 3/4 cup (170g) unsalted butter, at room temperature
 - 1 cup + 2 tbsp (225g) white sugar
 - 1 large egg, at room temperature
-- 1/4 cup (60ml) fresh or bottled lemon juice, at room temperature*
-- 1 tbsp lemon zest* (packed tbsp, it’s a lot of zest!)
+- 1/4 cup (60ml) fresh or bottled lemon juice, at room temperature
+- 1 tbsp lemon zest (packed tbsp, it’s a lot of zest!)
 - 1 tsp vanilla extract
-- 3 tbsp (35g) white sugar (optional, see step 6)
-- 1 cup (120g) icing sugar
+- 3 tbsp white sugar (optional)
+- 1 cup icing sugar
 # ---
 directions:
 - Whisk the flour, cornstarch, baking soda, and salt together in a medium bowl. Set aside.
 - In a large bowl using a hand mixer or a stand mixer fitted with a paddle attachment, beat the butter and granulated sugar
-  together on medium-high speed until creamed, about 3 minutes. (Here’s a helpful tutorial if you need guidance on how to
-  cream butter and sugar.) Add the egg, lemon juice, lemon zest, and vanilla extract and beat on high speed until combined,
-  about 1 minute. Mixture will appear curdled and that’s ok. Scrape down the sides and up the bottom of the bowl. Add the
-  flour mixture and beat on low speed until combined. Dough is thick, creamy, and sticky.
+  together on medium-high speed until creamed, about 3 minutes. Add the egg, lemon juice, lemon zest, and vanilla extract
+  and beat on high speed until combined, about 1 minute. Mixture will appear curdled and that’s ok. Scrape down the sides
+  and up the bottom of the bowl. Add the flour mixture and beat on low speed until combined. Dough is thick, creamy, and sticky.
 - Cover dough tightly and chill in the refrigerator for at least 3 hours and up to 3 days. Chilling is mandatory for this
   sticky cookie dough.
 - Remove cookie dough from the refrigerator. If the cookie dough chilled longer than 3 hours, let it sit at room temperature
   for about 10 minutes. This makes the chilled cookie dough easier to scoop and roll.
 - Preheat oven to 180°C. Line baking sheets with parchment paper or silicone baking mats. Set aside.
 - Roll in sugar
-- Scoop and roll balls of dough, about 1 tbsp of dough each, into balls. (Each dough ball should weigh about 20g.) Some
-  readers have had trouble with the confectioners’ sugar melting/absorbing into the cookie dough balls, so to prevent that,
-  you can roll the balls in the granulated sugar first. And then roll each ball very generously in the confectioners’ sugar.
-  If you want lots of confectioners’ sugar to show on the baked cookies, roll 2-3x in sugar! Place 3 inches apart on the baking
-  sheets.
+- Scoop and roll balls of dough, about 1 tbsp of dough each, into balls. (Each dough ball should weigh about 20g.) Some readers
+  have had trouble with the confectioners’ sugar melting/absorbing into the cookie dough balls, so to prevent that, you can
+  roll the balls in the granulated sugar first. And then roll each ball very generously in the confectioners’ sugar. If you
+  want lots of confectioners’ sugar to show on the baked cookies, roll 2-3x in sugar! Place 3 inches apart on the baking sheets.
 - 'Bake the cookies for 12–13 minutes or until the edges appear set and the centers still look soft. Tip: If they aren’t really
   spreading by minute 9, remove them from the oven and lightly bang the baking sheet on the counter 2–3x. This helps initiate
   that spread. Return to the oven to continue baking.'
 - Cool cookies for 5 minutes on the baking sheet, and then transfer to a cooling rack to cool completely. The cookies will
   slightly deflate as they cool.
+# ---
+notes:
+- If you don’t have cornflour, you can leave it out. It helps maintain a thicker, softer cookie but test batches without it
+  were still intact and delicious.
 - Cookies stay fresh covered at room temperature for up to 1 week.
 ---
