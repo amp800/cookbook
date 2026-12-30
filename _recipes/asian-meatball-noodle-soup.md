@@ -6,7 +6,6 @@ image: asian-meatball-noodle-soup.webp
 original_url: https://www.tastyeverafter.com/asian-meatball-noodle-soup/
 # ---
 tags:
-- to_check
 - mains
 description: Pork meatballs simmer in chicken broth with cabbage, topped with delicious rice noodles, chili garlic hot sauce,
   and fresh cilantro for a deliciously healthy and easy soup.
@@ -15,18 +14,18 @@ prep_time: '10'
 cook_time: '15'
 total_time: '25'
 ingredients:
-- 'FOR THE MEATBALLS:'
+- 'MEATBALLS:'
 - 500 g pork mince
-- 150 g cabbage finely shredded and chopped
-- 2 spring onion finely minced
+- 2 cups cabbage, finely shredded
+- 2 spring onion ,finely minced
 - 2 tbsp crushed ginger
 - 2 tbsp soy sauce
 - 2 tbsp shaoxing wine
 - 1 tbsp crushed garlic
 - 1 tsp sesame oil
 - white pepper
-- 'FOR THE SOUP:'
-- 150 g cabbage chopped
+- 'SOUP:'
+- 2 cups cabbage, chopped
 - 2 L chicken stock
 - 1 tbsp soy sauce
 - 250 g rice noodles cooked according to package directions and rinsed well.
@@ -42,4 +41,7 @@ directions:
   are fully cooked.
 - When ready to serve, place desired amount of cooked noodles in a bowl and ladle the broth and meatballs over them. Drizzle
   a small amount of sesame oil on top.
+# ---
+notes:
+- Can top soup with a little fish sauce too!
 ---
