@@ -1,7 +1,7 @@
 ---
 date_added: 2026-12-26
 layout: recipe
-title: Homemade Chicken Pot Pie
+title: '[MD] Homemade Chicken Pot Pie'
 image: homemade-chicken-pot-pie.jpg
 original_url: https://nickskitchen.com/homemade-chicken-pot-pie/
 # ---
